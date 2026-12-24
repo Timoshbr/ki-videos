@@ -36,7 +36,7 @@ def anfrage(prompt, modell):
         f"https://generativelanguage.googleapis.com/v1beta/models/{modell}:generateContent",
         data=json.dumps(daten).encode(),
         headers={"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
-    with urllib.request.urlopen(req, timeout=180) as antwort:
+    with urllib.request.urlopen(req, timeout=300) as antwort:
         roh = json.loads(antwort.read())
     return json.loads(roh["candidates"][0]["content"]["parts"][0]["text"])
 
@@ -52,6 +52,10 @@ def frage_ki(prompt, modell):
                 raise
             print(f"{name}: HTTP {fehler.code}, neuer Versuch")
             time.sleep(20)
+        except (TimeoutError, urllib.error.URLError) as fehler:
+            if versuch == len(modelle) * 2 - 1:
+                raise
+            print(f"{name}: keine Antwort ({fehler}), neuer Versuch")
 
 
 def lies(name, grenze):
