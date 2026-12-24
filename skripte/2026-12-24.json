@@ -1,77 +1,60 @@
 {
-  "thema": "Faszinierende Fakten über Elefanten und historische Vergleiche",
-  "warum": "Das Format greift das beliebte Thema Tieranatomie und historische Fakten auf, vermittelt fundierte Allgemeinbildung und korrigiert gängige Mythen rund um die größten Landsäugetiere der Erde.",
-  "titel": "Warum Elefanten niemals springen können! 🐘 #Wissen #Fakten #Shorts",
-  "beschreibung": "Wusstest du das schon? Erstaunliche Fakten über die Anatomie, das Gewicht und die Sinnesleistungen der größten Landsäugetiere kurz und verständlich erklärt.",
+  "thema": "Faszinierende und kuriose deutsche Wörter",
+  "warum": "Das Thema greift virale Formate über deutsche Sprache und Wortzusammensetzungen auf, die auf Plattformen wie Instagram und YouTube Shorts extrem hohe Aufrufzahlen generieren.",
+  "titel": "Kuriose deutsche Wörter, die perfekt beschreiben, was du fühlst!",
+  "beschreibung": "Manchmal gibt es Gefühle oder Situationen, für die andere Sprachen ganze Sätze brauchen. Die deutsche Sprache hat dafür oft ein einzigartiges Wort. Kennst du sie alle?",
   "hashtags": [
-    "wissen",
-    "fakten",
-    "tiere",
-    "elefanten",
-    "biologie",
-    "shorts"
+    "#deutsch",
+    "#wissen",
+    "#sprache",
+    "#fakten",
+    "#lernen"
   ],
   "szenen": [
     {
-      "sprechtext": "Hast du dich jemals gefragt, warum ausgewachsene Elefanten anatomisch überhaupt nicht springen können?",
-      "bild": "Eine animierte 3D-Silhouette eines afrikanischen Elefanten in der Savanne, mit einer grafischen Einblendung eines durchgestrichenen Sprungsymbols."
+      "sprechtext": "Kennst du dieses bestimmte Gefühl, für das es in vielen anderen Sprachen einfach kein einzelnes Wort gibt?",
+      "bild": "Eine minimalistische Animation einer Person, die ratlos vor einem großen Fragezeichen steht."
     },
     {
-      "sprechtext": "Ihre schweren Beinknochen sind wie massive Säulen aufgebaut, um das gewaltige Körpergewicht stabil zu tragen.",
-      "bild": "Röntgen-ähnliche 3D-Grafik der Elefantenbeine, die die säulenartige Anordnung von Femur und Tibia ohne ausgeprägte Hebelwirkung hervorhebt."
+      "sprechtext": "Im Deutschen baut man sich die Begriffe oft einfach zusammen. Ein bekanntes Beispiel ist das Wort Fernweh.",
+      "bild": "Der Schriftzug FERNWEH erscheint groß in der Mitte, im Hintergrund bewegt sich langsam eine animierte Weltkarte."
     },
     {
-      "sprechtext": "Dazu fehlen ihnen elastische Sprunggelenke und Sehnen, die für einen kräftigen Absprung zwingend erforderlich wären.",
-      "bild": "Detailansicht des Fußgelenks eines Elefanten mit schematischer Hervorhebung des dämpfenden Fettpolsters anstelle elastischer Sprungsehnen."
+      "sprechtext": "Das beschreibt exakt die Sehnsucht nach der Ferne und den Wunsch, dem Alltag zu entfliehen und neue Orte zu entdecken.",
+      "bild": "Die Weltkarte zoomt auf eine einsame Küste, darüber legt sich ein sanftes blaues Licht."
     },
     {
-      "sprechtext": "Ein ausgewachsener afrikanischer Steppenelefant bringt als Bulle schließlich bis zu sechs Tonnen auf die Waage.",
-      "bild": "Eine digitale Industrie-Waage, deren Anzeige dynamisch auf 6.000 Kilogramm ansteigt, während ein majestätischer Elefantenbulle darauf steht."
+      "sprechtext": "Ein weiteres sprachliches Meisterwerk ist die Schnapsidee. Damit bezeichnet man einen unvernünftigen, absurden Einfall.",
+      "bild": "Ein Comic-Glühbirnen-Symbol leuchtet auf, fängt an zu wackeln und platzt in kleine, bunte Punkte."
     },
     {
-      "sprechtext": "Dieses enorme Gewicht entspricht ziemlich genau dem Leergewicht von rund drei großen modernen Mittelklassewagen.",
-      "bild": "Drei stilisierte PKW auf einer Seite einer riesigen Hebelwaage, die von einem einzelnen Elefanten auf der Gegenseite ausbalanciert werden."
+      "sprechtext": "Der Begriff leitet sich vermutlich davon ab, dass solche Pläne oft im alkoholisierten Zustand und nicht bei klarem Verstand entstehen.",
+      "bild": "Ein Glas mit perlender Flüssigkeit und kleinen Schaumblasen wird eingeblendet."
     },
     {
-      "sprechtext": "Selbst beim schnellen Laufen mit rund zwanzig Stundenkilometern berührt stets mindestens ein Fuß sicher den Erdboden.",
-      "bild": "Zeitlupenaufnahme eines schnell gehenden Elefanten mit farblichen Markierungen an den Füßen, die den kontinuierlichen Bodenkontakt verdeutlichen."
+      "sprechtext": "Fast jeder von uns hatte in seinem Leben schon mindestens einmal so eine völlig verrückte Idee.",
+      "bild": "Ein Daumen-nach-oben-Symbol erscheint kurz und verwandelt sich in ein laughing-face-Symbol."
     },
     {
-      "sprechtext": "Der bewegliche Rüssel ist ein anatomisches Wunderwerk und besteht aus über vierzigtausend einzelnen Muskeln ohne jegliche Knochen.",
-      "bild": "Anatomischer Querschnitt eines Elefantenrüssels, der die dichte Struktur der zahlreichen ring- und längsverlaufenden Muskelbündel visualisiert."
+      "sprechtext": "Und dann gibt es noch das Wort Torschlusspanik. Historisch bedeutete dies tatsächlich die Angst, dass abends die Stadttore geschlossen werden.",
+      "bild": "Eine historische Stadtmauer mit einem großen Holztor, das sich langsam schließt."
     },
     {
-      "sprechtext": "Damit stemmen sie mühelos schwere Baumstämme oder greifen einen einzelnen Grashalm mit feiner Präzision.",
-      "bild": "Split-Screen: Links hebt ein Rüssel kraftvoll einen massiven Ast an; rechts greift die Rüsselspitze behutsam nach einem zarten Halm."
+      "sprechtext": "Wer zu spät kam, musste draußen bleiben und war den Gefahren der Nacht ausgesetzt. Daher stammt dieser spannende Ausdruck.",
+      "bild": "Eine alte Steinmauer im abendlichen Schatten mit einer Laterne."
     },
     {
-      "sprechtext": "Über ihre empfindlichen Fußsohlen spüren Elefanten zudem Infraschall-Vibrationen von Artgenossen aus mehreren Kilometern Entfernung.",
-      "bild": "Visualisierung seismischer Wellen, die sich konzentrisch durch den Boden ausbreiten und von den Fußsohlen eines lauschenden Elefanten absorbiert werden."
+      "sprechtext": "Heute nutzen wir das Wort für die Sorge, im Leben eine wichtige Chance zu verpassen, während unerbittlich die Zeit vergeht.",
+      "bild": "Eine minimalistische Sanduhr, bei der der Sand schnell nach unten rieselt."
     },
     {
-      "sprechtext": "Historisch wurden asiatische Elefanten schon vor rund viertausend Jahren im alten Industal als zuverlässige Arbeitstiere eingesetzt.",
-      "bild": "Künstlerische Rekonstruktion einer antiken Siedlung der Indus-Kultur mit einem gezähmten asiatischen Elefanten beim Transport von Baumaterial."
-    },
-    {
-      "sprechtext": "Mit rund fünf Kilogramm besitzen sie das schwerste Gehirn aller Landsäugetiere und ein verblüffend treues Langzeitgedächtnis.",
-      "bild": "Vergleichsgrafik eines menschlichen Gehirns neben dem massiven Gehirn eines Elefanten mit eingeblendeter Gewichtsangabe von fünf Kilogramm."
-    },
-    {
-      "sprechtext": "Sie erinnern sich selbst nach Jahrzehnten präzise an weit entfernte Wasserstellen sowie an längst verlorene Gruppenmitglieder.",
-      "bild": "Eine Elefantenherde zieht angeführt von einer erfahrenen Leitkuh zielsicher durch eine staubige Wüstenlandschaft direkt zu einer Oase."
-    },
-    {
-      "sprechtext": "Welcher Fakt über diese Riesen hat dich am meisten fasziniert? Schreib deine Meinung jetzt direkt in die Kommentare!",
-      "bild": "Nahaufnahme der ausdrucksstarken Augen eines Elefanten, übergehend in ein animiertes Kommentarfeld mit aufforderndem Icon."
+      "sprechtext": "Welches dieser drei deutschen Wörter beschreibt deinen aktuellen Alltag am besten? Schreib es unbedingt in die Kommentare.",
+      "bild": "Zwei animierte Sprechblasen tauchen auf, umrahmt von einem dezenten Like-Button."
     }
   ],
   "zu_pruefen": [
-    "Elefanten besitzen keine Flugphase beim Laufen und können anatomisch bedingt nicht springen.",
-    "Afrikanische Elefantenbullen erreichen typischerweise ein Gewicht von bis zu sechs Tonnen.",
-    "Drei durchschnittliche Mittelklassewagen wiegen zusammen rund sechs Tonnen (ca. 1,8 bis 2,0 Tonnen Leergewicht pro Fahrzeug).",
-    "Der Elefantenrüssel besteht aus mehr als 40.000 einzelnen Muskeln und enthält kein Skelett.",
-    "Elefanten nehmen seismische Infraschallsignale über Mechanorezeptoren (Pacini-Körperchen) in ihren Füßen wahr.",
-    "Die Zähmung asiatischer Elefanten lässt sich bis in die Harappa- bzw. Indus-Kultur vor etwa 4.000 Jahren zurückverfolgen.",
-    "Das Gehirn eines ausgewachsenen Elefanten wiegt durchschnittlich 4,5 bis 5,5 Kilogramm und ist das massereichste aller Landsäugetiere."
+    "Das Wort Fernweh beschreibt die Sehnsucht nach der Ferne.",
+    "Das Wort Schnapsidee bezeichnet einen unvernünftigen, absurden Einfall.",
+    "Das Wort Torschlusspanik leitet sich historisch von geschlossenen Stadttoren ab."
   ]
 }
