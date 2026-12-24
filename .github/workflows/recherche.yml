@@ -3,8 +3,14 @@ on:
   schedule:
     - cron: "17 */4 * * *"   # alle 4 Stunden
   workflow_dispatch:          # Knopf "Run workflow" zum Testen
+  issue_comment:              # startet, sobald du einen Link einwirfst
+    types: [created]
+permissions:
+  contents: read
+  issues: read
 jobs:
   recherche:
+    if: github.event_name != 'issue_comment' || github.event.comment.user.login == github.repository_owner
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -14,6 +20,7 @@ jobs:
       - run: python recherche.py
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
       - uses: actions/upload-artifact@v4
         with:
           name: trends

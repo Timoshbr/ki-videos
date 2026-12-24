@@ -64,20 +64,59 @@ def shorts(jetzt):
     return sorted(videos, key=lambda x: x["pro_stunde"], reverse=True)[:20]
 
 
+def tiktok_links():
+    """Liest die TikTok-Links, die der Besitzer als Kommentar in das Eingangs-Issue geschrieben hat."""
+    repo, token = os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_TOKEN"]
+    besitzer = repo.split("/")[0].lower()
+    links = []
+    for seite in range(1, 11):
+        req = urllib.request.Request(
+            f"https://api.github.com/repos/{repo}/issues/comments?per_page=100&sort=created&direction=desc&page={seite}",
+            headers={"Authorization": "Bearer " + token, "User-Agent": "trend-recherche"})
+        with urllib.request.urlopen(req, timeout=30) as antwort:
+            kommentare = json.loads(antwort.read())
+        for k in kommentare:
+            if k["user"]["login"].lower() == besitzer:
+                links += re.findall(r"https://(?:www\.|vm\.|vt\.)?tiktok\.com/[^\s)\]>]+", k["body"] or "")
+        if len(kommentare) < 100:
+            break
+    return list(dict.fromkeys(links))[:30]
+
+
+def tiktok():
+    ergebnis = []
+    for link in tiktok_links():
+        eintrag = {"link": link, "titel": "(nicht lesbar)", "kanal": "?"}
+        try:
+            ziel = link
+            if "/video/" not in ziel:  # Kurzlinks aus der Teilen-Funktion auflösen
+                req = urllib.request.Request(link, headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(req, timeout=30) as antwort:
+                    ziel = antwort.geturl()
+            info = json.loads(lade("https://www.tiktok.com/oembed?url=" + urllib.parse.quote(ziel.split("?")[0], safe="")))
+            eintrag.update(titel=" ".join(info.get("title", "").split()), kanal=info.get("author_name", "?"))
+        except Exception as fehler:
+            eintrag["titel"] = f"(nicht lesbar: {type(fehler).__name__})"
+        ergebnis.append(eintrag)
+    return ergebnis
+
+
 def bericht(daten):
     zeilen = ["# Trends vom " + daten["zeit"], "", "## Google-Suchtrends"]
     zeilen += [f"- {t['begriff']} ({t['suchen']})" for t in daten["google"]] or ["- keine Daten"]
     zeilen += ["", "## Shorts mit den meisten Aufrufen pro Stunde"]
     zeilen += [f"- {v['pro_stunde']}/h: [{v['titel'].replace('[', '(').replace(']', ')')}]({v['link']}) von {v['kanal']}"
                for v in daten["shorts"]] or ["- keine Daten"]
+    zeilen += ["", "## Deine TikTok-Links"]
+    zeilen += [f"- {t['titel']} von {t['kanal']}: {t['link']}" for t in daten["tiktok"]] or ["- noch keine Links"]
     zeilen += [""] + ["**Fehler:** " + f for f in daten["fehler"]]
     return "\n".join(zeilen)
 
 
 def main():
     jetzt = dt.datetime.now(dt.timezone.utc)
-    daten = {"zeit": jetzt.strftime("%d.%m.%Y %H:%M UTC"), "google": [], "shorts": [], "fehler": []}
-    for name, funktion in (("google", google_trends), ("shorts", lambda: shorts(jetzt))):
+    daten = {"zeit": jetzt.strftime("%d.%m.%Y %H:%M UTC"), "google": [], "shorts": [], "tiktok": [], "fehler": []}
+    for name, funktion in (("google", google_trends), ("shorts", lambda: shorts(jetzt)), ("tiktok", tiktok)):
         try:
             daten[name] = funktion()
         except Exception as fehler:  # eine Quelle darf ausfallen, ohne die andere zu stoppen
