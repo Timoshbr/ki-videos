@@ -16,7 +16,7 @@ PLAN = """Du bist Motion-Designer. Wähle für jede Szene des Videos eine Animat
 Arten: symbol (ein großes Objekt), verbot (etwas geht nicht), zahl (eine Zahl zählt hoch), menge (2 bis 12 gleiche Objekte),
 schwarm (sehr viele Teilchen), welle (Schall, Schwingung, Signal), zeitleiste (Vergangenheit), frage (Schlussfrage).
 Regeln: nie zweimal hintereinander dieselbe Art. "zahl" und "anzahl" nur mit Werten, die im Sprechtext stehen.
-"kicker" sind 1 bis 3 Wörter Überschrift. "emoji" ist genau ein passendes Emoji.
+Bei "zeitleiste" ist "einheit" die ganze Zeitangabe, zum Beispiel "vor 4.000 Jahren". "kicker" sind 1 bis 3 Wörter Überschrift. "emoji" ist genau ein passendes Emoji.
 Antworte als JSON: {"szenen": [{"art": str, "emoji": str, "kicker": str, "zahl": number, "einheit": str, "anzahl": number}]}
 mit genau einem Eintrag je Szene."""
 
