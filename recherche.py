@@ -2,6 +2,7 @@
 import datetime as dt
 import json
 import os
+import re
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -29,16 +30,31 @@ def youtube(pfad, **parameter):
     return json.loads(lade(API + pfad + "?" + urllib.parse.urlencode(parameter)))
 
 
+def ist_deutsch(snippet):
+    sprache = snippet.get("defaultAudioLanguage") or snippet.get("defaultLanguage")
+    if sprache:
+        return sprache.lower().startswith("de")
+    text = (snippet["title"] + " " + snippet.get("description", "")).lower()
+    woerter = set(re.findall(r"[a-zäöüß]+", text))
+    return len(woerter & {"der", "das", "und", "ist", "nicht", "ich", "du", "ein", "eine", "mit", "warum", "wie"}) >= 2
+
+
 def shorts(jetzt):
     seit = (jetzt - dt.timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    treffer = youtube("search", part="id", type="video", q="#shorts", videoDuration="short",
-                      order="viewCount", publishedAfter=seit, regionCode="DE",
-                      relevanceLanguage="de", maxResults=50)
-    ids = ",".join(t["id"]["videoId"] for t in treffer.get("items", []))
-    if not ids:
-        return []
+    gefunden = {}
+    for suche in ("deutsch #shorts", "wusstest du #shorts", "erklärt #shorts"):
+        treffer = youtube("search", part="id", type="video", q=suche, videoDuration="short",
+                          order="viewCount", publishedAfter=seit, regionCode="DE",
+                          relevanceLanguage="de", maxResults=50)
+        gefunden.update({t["id"]["videoId"]: None for t in treffer.get("items", [])})
+    alle = list(gefunden)
+    eintraege = []
+    for i in range(0, len(alle), 50):
+        eintraege += youtube("videos", part="snippet,statistics", id=",".join(alle[i:i + 50])).get("items", [])
     videos = []
-    for v in youtube("videos", part="snippet,statistics", id=ids).get("items", []):
+    for v in eintraege:
+        if not ist_deutsch(v["snippet"]):
+            continue
         start = dt.datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
         stunden = max((jetzt - start).total_seconds() / 3600, 1)
         aufrufe = int(v["statistics"].get("viewCount", 0))
