@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: "41 9 * * *"   # einmal am Tag
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   social:
     runs-on: ubuntu-latest
@@ -18,3 +20,8 @@ jobs:
         with:
           name: social
           path: social.md
+      - run: |
+          git config user.name "ki-video-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add social.md
+          git diff --cached --quiet || { git commit -m "Neue TikTok-/Instagram-Trends" && git pull --rebase && git push; }

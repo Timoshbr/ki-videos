@@ -1,0 +1,28 @@
+name: Skript
+on:
+  schedule:
+    - cron: "30 11 * * *"   # täglich nach der TikTok-/Instagram-Suche
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: read
+jobs:
+  skript:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python recherche.py
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: python skript.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: |
+          git config user.name "ki-video-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add skripte
+          git diff --cached --quiet || { git commit -m "Neues Skript" && git pull --rebase && git push; }
