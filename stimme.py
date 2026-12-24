@@ -28,6 +28,7 @@ def main():
         raise SystemExit("ELEVENLABS_API_KEY fehlt: bitte als GitHub-Secret eintragen.")
     with open(sorted(glob.glob("skripte/*.json"))[-1], encoding="utf-8") as datei:
         texte = [z["sprechtext"] for z in json.load(datei)["szenen"]]
+    texte = texte[:int(os.environ.get("SZENEN") or len(texte))]
     os.makedirs("audio", exist_ok=True)
     for i, text in enumerate(texte):
         try:

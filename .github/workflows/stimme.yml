@@ -2,7 +2,7 @@ name: Stimme
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   stimme:
     runs-on: ubuntu-latest
@@ -14,6 +14,12 @@ jobs:
       - run: python stimme.py
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          SZENEN: "5"
+      - run: |
+          mkdir -p hoerprobe && cat audio/*.mp3 > hoerprobe/probe.mp3
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add hoerprobe && git commit -m "Hoerprobe" && git pull --rebase && git push
       - uses: actions/upload-artifact@v4
         with:
           name: stimme
