@@ -1,0 +1,20 @@
+name: TikTok und Instagram
+on:
+  schedule:
+    - cron: "41 9 * * *"   # einmal am Tag
+  workflow_dispatch:
+jobs:
+  social:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python social.py
+        env:
+          VIDIQ_API_KEY: ${{ secrets.VIDIQ_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: social
+          path: social.md
