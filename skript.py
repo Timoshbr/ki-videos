@@ -80,7 +80,7 @@ def main():
     except urllib.error.HTTPError as fehler:
         raise SystemExit(f"Gemini antwortet mit HTTP {fehler.code}: {fehler.read().decode()[:300]}")
     text = [f"# {s['titel']}", "", f"**Thema:** {s['thema']}", f"**Warum:** {s['warum']}", "",
-            s["beschreibung"], " ".join(s["hashtags"]), "", "## Szenen"]
+            s["beschreibung"], " ".join("#" + h.lstrip("#") for h in s["hashtags"]), "", "## Szenen"]
     text += [f"{i}. {z['sprechtext']}\n   *Bild: {z['bild']}*" for i, z in enumerate(s["szenen"], 1)]
     text += ["", "## Noch zu prüfen"] + ["- " + p for p in s["zu_pruefen"]]
     os.makedirs("skripte", exist_ok=True)
