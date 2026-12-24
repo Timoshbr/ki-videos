@@ -2,11 +2,13 @@
 import datetime as dt
 import json
 import os
+import time
 import urllib.error
 import urllib.request
 
 MODELL = "gemini-3.5-flash-lite"
 PRUEFMODELL = "gemini-3.8-flash"  # gründlicher, nur für die Kontrolle
+ERSATZ = ["gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
 
 PRUEFUNG = """Du bist ein strenger Faktenprüfer. Prüfe jedes Detail dieses Video-Skripts, auch Vergleiche und Bildbeschreibungen.
 Rechne jede Zahl und jeden Vergleich selbst nach. Ersetze Falsches oder Unsicheres und streiche es, wenn du es nicht sicher weißt.
@@ -27,7 +29,7 @@ Antworte als JSON: {"thema": str, "warum": str, "titel": str, "beschreibung": st
 "bild" beschreibt eine selbst animierbare Szene oder Simulation. "zu_pruefen" listet jede Tatsachenbehauptung."""
 
 
-def frage_ki(prompt, modell):
+def anfrage(prompt, modell):
     daten = {"contents": [{"parts": [{"text": prompt}]}],
              "generationConfig": {"responseMimeType": "application/json"}}
     req = urllib.request.Request(
@@ -37,6 +39,19 @@ def frage_ki(prompt, modell):
     with urllib.request.urlopen(req, timeout=180) as antwort:
         roh = json.loads(antwort.read())
     return json.loads(roh["candidates"][0]["content"]["parts"][0]["text"])
+
+
+def frage_ki(prompt, modell):
+    """Wiederholt bei Überlastung und weicht dann auf ein anderes Modell aus."""
+    modelle = [modell] + [m for m in ERSATZ if m != modell]
+    for versuch, name in enumerate(modelle * 2):
+        try:
+            return anfrage(prompt, name)
+        except urllib.error.HTTPError as fehler:
+            if fehler.code not in (404, 429, 500, 503) or versuch == len(modelle) * 2 - 1:
+                raise
+            print(f"{name}: HTTP {fehler.code}, neuer Versuch")
+            time.sleep(20)
 
 
 def lies(name, grenze):
