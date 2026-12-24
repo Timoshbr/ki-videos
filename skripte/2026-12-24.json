@@ -1,0 +1,38 @@
+{
+  "thema": "Die Wahrscheinlichkeit beim Lotto",
+  "warum": "Das Thema greift das hohe Suchvolumen nach Lottozahlen auf, bleibt aber komplett neutral, faktenbasiert und frei von Glücksspiel-Empfehlungen oder Finanztipps.",
+  "titel": "Wie schwer ist ein Sechser im Lotto wirklich?",
+  "beschreibung": "Eine kurze, mathematische Veranschaulichung, wie gering die Wahrscheinlichkeit beim klassischen Lotto tatsächlich ist. Völlig ohne Finanztipps oder Glücksspielwerbung!",
+  "hashtags": [
+    "mathematik",
+    "fakten",
+    "wissen",
+    "lotto",
+    "statistik"
+  ],
+  "szenen": [
+    {
+      "sprechtext": "Ein Sechser im Lotto ist der Traum von vielen Menschen. Doch wie unwahrscheinlich ist dieser Gewinn mathematisch gesehen?",
+      "bild": "Eine digitale Animation von einer durchsichtigen Lostrommel, in der weiße Kugeln mit Nummern wirbeln."
+    },
+    {
+      "sprechtext": "Die Wahrscheinlichkeit für sechs Richtige ohne Superzahl liegt bei etwa eins zu vierzehn Millionen.",
+      "bild": "Die Zahl Eins geteilt durch vierzehn Millionen erscheint groß auf dem Bildschirm, daneben blinkt ein rotes Warnsymbol."
+    },
+    {
+      "sprechtext": "Um sich das vorzustellen: Das ist ungefähr so, als würdest du eine bestimmte Münze aus einem Stapel ziehen, der hoch genug ist, um die Erde mehrfach zu umkreisen.",
+      "bild": "Eine grafische Simulation zeigt einen riesigen Münzstapel, der sich um einen animierten Globus windet."
+    },
+    {
+      "sprechtext": "Statistisch gesehen müsstest du über Jahrtausende jede Woche tippen, um rein mathematisch einmal statistisch dran zu sein.",
+      "bild": "Ein Zeitstrahl läuft rasant durch, während Kalenderblätter im Hintergrund wegfliegen."
+    },
+    {
+      "sprechtext": "Zahlen sind faszinierend. Hättest du gedacht, dass die Chance so gering ist?",
+      "bild": "Ein minimalistisches Fragezeichen pulsiert in der Mitte des Bildschirms vor dunklem Hintergrund."
+    }
+  ],
+  "zu_pruefen": [
+    "Die mathematische Wahrscheinlichkeit für sechs Richtige im klassischen deutschen Lotto (sechs aus neunundvierzig) beträgt exakt eins zu vierzehn Millionen achtzigtausendzweitweihundertachtundfünfzig (1 : 14.004.016)."
+  ]
+}
