@@ -1,38 +1,77 @@
 {
-  "thema": "Die Wahrscheinlichkeit beim Lotto",
-  "warum": "Das Thema greift das hohe Suchvolumen nach Lottozahlen auf, bleibt aber komplett neutral, faktenbasiert und frei von Glücksspiel-Empfehlungen oder Finanztipps.",
-  "titel": "Wie schwer ist ein Sechser im Lotto wirklich?",
-  "beschreibung": "Eine kurze, mathematische Veranschaulichung, wie gering die Wahrscheinlichkeit beim klassischen Lotto tatsächlich ist. Völlig ohne Finanztipps oder Glücksspielwerbung!",
+  "thema": "Faszinierende Fakten über Elefanten und historische Vergleiche",
+  "warum": "Das Format greift das beliebte Thema Tieranatomie und historische Fakten auf, vermittelt fundierte Allgemeinbildung und korrigiert gängige Mythen rund um die größten Landsäugetiere der Erde.",
+  "titel": "Warum Elefanten niemals springen können! 🐘 #Wissen #Fakten #Shorts",
+  "beschreibung": "Wusstest du das schon? Erstaunliche Fakten über die Anatomie, das Gewicht und die Sinnesleistungen der größten Landsäugetiere kurz und verständlich erklärt.",
   "hashtags": [
-    "mathematik",
-    "fakten",
     "wissen",
-    "lotto",
-    "statistik"
+    "fakten",
+    "tiere",
+    "elefanten",
+    "biologie",
+    "shorts"
   ],
   "szenen": [
     {
-      "sprechtext": "Ein Sechser im Lotto ist der Traum von vielen Menschen. Doch wie unwahrscheinlich ist dieser Gewinn mathematisch gesehen?",
-      "bild": "Eine digitale Animation von einer durchsichtigen Lostrommel, in der weiße Kugeln mit Nummern wirbeln."
+      "sprechtext": "Hast du dich jemals gefragt, warum ausgewachsene Elefanten anatomisch überhaupt nicht springen können?",
+      "bild": "Eine animierte 3D-Silhouette eines afrikanischen Elefanten in der Savanne, mit einer grafischen Einblendung eines durchgestrichenen Sprungsymbols."
     },
     {
-      "sprechtext": "Die Wahrscheinlichkeit für sechs Richtige ohne Superzahl liegt bei etwa eins zu vierzehn Millionen.",
-      "bild": "Die Zahl Eins geteilt durch vierzehn Millionen erscheint groß auf dem Bildschirm, daneben blinkt ein rotes Warnsymbol."
+      "sprechtext": "Ihre schweren Beinknochen sind wie massive Säulen aufgebaut, um das gewaltige Körpergewicht stabil zu tragen.",
+      "bild": "Röntgen-ähnliche 3D-Grafik der Elefantenbeine, die die säulenartige Anordnung von Femur und Tibia ohne ausgeprägte Hebelwirkung hervorhebt."
     },
     {
-      "sprechtext": "Um sich das vorzustellen: Das ist ungefähr so, als würdest du eine bestimmte Münze aus einem Stapel ziehen, der hoch genug ist, um die Erde mehrfach zu umkreisen.",
-      "bild": "Eine grafische Simulation zeigt einen riesigen Münzstapel, der sich um einen animierten Globus windet."
+      "sprechtext": "Dazu fehlen ihnen elastische Sprunggelenke und Sehnen, die für einen kräftigen Absprung zwingend erforderlich wären.",
+      "bild": "Detailansicht des Fußgelenks eines Elefanten mit schematischer Hervorhebung des dämpfenden Fettpolsters anstelle elastischer Sprungsehnen."
     },
     {
-      "sprechtext": "Statistisch gesehen müsstest du über Jahrtausende jede Woche tippen, um rein mathematisch einmal statistisch dran zu sein.",
-      "bild": "Ein Zeitstrahl läuft rasant durch, während Kalenderblätter im Hintergrund wegfliegen."
+      "sprechtext": "Ein ausgewachsener afrikanischer Steppenelefant bringt als Bulle schließlich bis zu sechs Tonnen auf die Waage.",
+      "bild": "Eine digitale Industrie-Waage, deren Anzeige dynamisch auf 6.000 Kilogramm ansteigt, während ein majestätischer Elefantenbulle darauf steht."
     },
     {
-      "sprechtext": "Zahlen sind faszinierend. Hättest du gedacht, dass die Chance so gering ist?",
-      "bild": "Ein minimalistisches Fragezeichen pulsiert in der Mitte des Bildschirms vor dunklem Hintergrund."
+      "sprechtext": "Dieses enorme Gewicht entspricht ziemlich genau dem Leergewicht von rund drei großen modernen Mittelklassewagen.",
+      "bild": "Drei stilisierte PKW auf einer Seite einer riesigen Hebelwaage, die von einem einzelnen Elefanten auf der Gegenseite ausbalanciert werden."
+    },
+    {
+      "sprechtext": "Selbst beim schnellen Laufen mit rund zwanzig Stundenkilometern berührt stets mindestens ein Fuß sicher den Erdboden.",
+      "bild": "Zeitlupenaufnahme eines schnell gehenden Elefanten mit farblichen Markierungen an den Füßen, die den kontinuierlichen Bodenkontakt verdeutlichen."
+    },
+    {
+      "sprechtext": "Der bewegliche Rüssel ist ein anatomisches Wunderwerk und besteht aus über vierzigtausend einzelnen Muskeln ohne jegliche Knochen.",
+      "bild": "Anatomischer Querschnitt eines Elefantenrüssels, der die dichte Struktur der zahlreichen ring- und längsverlaufenden Muskelbündel visualisiert."
+    },
+    {
+      "sprechtext": "Damit stemmen sie mühelos schwere Baumstämme oder greifen einen einzelnen Grashalm mit feiner Präzision.",
+      "bild": "Split-Screen: Links hebt ein Rüssel kraftvoll einen massiven Ast an; rechts greift die Rüsselspitze behutsam nach einem zarten Halm."
+    },
+    {
+      "sprechtext": "Über ihre empfindlichen Fußsohlen spüren Elefanten zudem Infraschall-Vibrationen von Artgenossen aus mehreren Kilometern Entfernung.",
+      "bild": "Visualisierung seismischer Wellen, die sich konzentrisch durch den Boden ausbreiten und von den Fußsohlen eines lauschenden Elefanten absorbiert werden."
+    },
+    {
+      "sprechtext": "Historisch wurden asiatische Elefanten schon vor rund viertausend Jahren im alten Industal als zuverlässige Arbeitstiere eingesetzt.",
+      "bild": "Künstlerische Rekonstruktion einer antiken Siedlung der Indus-Kultur mit einem gezähmten asiatischen Elefanten beim Transport von Baumaterial."
+    },
+    {
+      "sprechtext": "Mit rund fünf Kilogramm besitzen sie das schwerste Gehirn aller Landsäugetiere und ein verblüffend treues Langzeitgedächtnis.",
+      "bild": "Vergleichsgrafik eines menschlichen Gehirns neben dem massiven Gehirn eines Elefanten mit eingeblendeter Gewichtsangabe von fünf Kilogramm."
+    },
+    {
+      "sprechtext": "Sie erinnern sich selbst nach Jahrzehnten präzise an weit entfernte Wasserstellen sowie an längst verlorene Gruppenmitglieder.",
+      "bild": "Eine Elefantenherde zieht angeführt von einer erfahrenen Leitkuh zielsicher durch eine staubige Wüstenlandschaft direkt zu einer Oase."
+    },
+    {
+      "sprechtext": "Welcher Fakt über diese Riesen hat dich am meisten fasziniert? Schreib deine Meinung jetzt direkt in die Kommentare!",
+      "bild": "Nahaufnahme der ausdrucksstarken Augen eines Elefanten, übergehend in ein animiertes Kommentarfeld mit aufforderndem Icon."
     }
   ],
   "zu_pruefen": [
-    "Die mathematische Wahrscheinlichkeit für sechs Richtige im klassischen deutschen Lotto (sechs aus neunundvierzig) beträgt exakt eins zu vierzehn Millionen achtzigtausendzweitweihundertachtundfünfzig (1 : 14.004.016)."
+    "Elefanten besitzen keine Flugphase beim Laufen und können anatomisch bedingt nicht springen.",
+    "Afrikanische Elefantenbullen erreichen typischerweise ein Gewicht von bis zu sechs Tonnen.",
+    "Drei durchschnittliche Mittelklassewagen wiegen zusammen rund sechs Tonnen (ca. 1,8 bis 2,0 Tonnen Leergewicht pro Fahrzeug).",
+    "Der Elefantenrüssel besteht aus mehr als 40.000 einzelnen Muskeln und enthält kein Skelett.",
+    "Elefanten nehmen seismische Infraschallsignale über Mechanorezeptoren (Pacini-Körperchen) in ihren Füßen wahr.",
+    "Die Zähmung asiatischer Elefanten lässt sich bis in die Harappa- bzw. Indus-Kultur vor etwa 4.000 Jahren zurückverfolgen.",
+    "Das Gehirn eines ausgewachsenen Elefanten wiegt durchschnittlich 4,5 bis 5,5 Kilogramm und ist das massereichste aller Landsäugetiere."
   ]
 }
