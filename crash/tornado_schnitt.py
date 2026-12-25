@@ -7,7 +7,7 @@ import wave
 import numpy as np
 
 HZ = 44100
-with open("bilder/ereignisse.json") as datei:
+with open("bilder/ereignisse.json", encoding="utf-8") as datei:
     e = json.load(datei)
 FPS, DAUER = e["fps"], e["dauer"]
 N = HZ * DAUER
@@ -80,19 +80,21 @@ with wave.open("ton.wav", "wb") as datei:
     datei.setframerate(HZ)
     datei.writeframes((ton * 30000).astype("<i2").tobytes())
 
-SCHRIFT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+# auf dem eigenen PC setzt studio.py Schrift und ffmpeg
+SCHRIFT = os.environ.get("SCHRIFT", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
+FFMPEG = os.environ.get("FFMPEG", "ffmpeg")
 
 
 def text(inhalt, y, groesse, farbe):
     deck = "if(lt(t\\,3.6)\\,1\\,max(0\\,(4.2-t)/0.6))"
-    return (f"drawtext=fontfile={SCHRIFT}:text='{inhalt}':fontcolor={farbe}:fontsize={groesse}:borderw=8:"
+    return (f"drawtext=fontfile='{SCHRIFT}':text='{inhalt}':fontcolor={farbe}:fontsize={groesse}:borderw=8:"
             f"bordercolor=black:x=(w-tw)/2:y={y}:alpha='{deck}':enable='lt(t,4.2)'")
 
 
 filter_ = ",".join(["scale=1080:1920:flags=lanczos", "unsharp=5:5:0.5",
                     text("Ein Tornado trifft", 250, 92, "white"), text("die Vorstadt", 370, 92, "0xFFD21A")])
 os.makedirs("video", exist_ok=True)
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", "bilder/%05d.jpg", "-i", "ton.wav",
+subprocess.run([FFMPEG, "-v", "error", "-y", "-framerate", str(FPS), "-i", "bilder/%05d.jpg", "-i", "ton.wav",
                 "-vf", filter_, "-af", "loudnorm=I=-14:TP=-1.5", "-c:v", "libx264", "-preset", "slow", "-crf", "19",
                 "-maxrate", "11M", "-bufsize", "22M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "44100", "-b:a", "192k",
                 "-t", str(DAUER), "-movflags", "+faststart", "video/video.mp4"], check=True)
