@@ -42,20 +42,23 @@ const FORMATE={
    const summe=576;let px=60;S.zahl.forEach((z,f)=>{const b=960*z/summe;x.fillStyle=FARBEN[f];x.fillRect(px,1480,b,54);if(b>90){x.fillStyle='#000';x.font=`900 32px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText(Math.round(100*z/summe)+'%',px+b/2,1508)}px+=b})},
   stand(){return[T<64?`Noch ${Math.ceil(64-T)} Sekunden`:'Zeit um!',T/64]},ende(){if(T>=64&&!S.aus){S.aus=1;melde('finale',0)}return T>68},erfolg(){return true},
   schluss(){const g=S.zahl.indexOf(Math.max(...S.zahl));return['ROT','BLAU','GELB','GRÜN'][g]+' GEWINNT!'}},
- // 3: Eine Kugel zerschlägt immer härtere Platten
+ // 3: Immer mehr Kugeln zerschlagen immer härtere Platten
  platten:{
-  start(){S={zahl:55,weg:0,k:kugel(540,500,160+zufall()*120,0,38,'#e8eefc'),platten:[],ton:0,fertig:0};for(let i=0;i<S.zahl;i++){const hp=1+Math.floor(i/14)+(zufall()<.25?1:0);S.platten.push({y:900+i*230,hp,max:hp})}kamera=0},
-  schritt(){const k=S.k,p=S.platten[S.weg];k.vy+=2600*DT;k.x+=k.vx*DT;k.y+=k.vy*DT;if(k.x<150||k.x>930){k.vx*=-1;k.x=Math.max(150,Math.min(930,k.x));melde('tick',2)}
-   if(p&&k.y+k.r>=p.y&&k.vy>0){p.hp--;k.y=p.y-k.r;ruettel=6;if(p.hp<=0){S.weg++;melde('bruch',S.weg);for(let px=140;px<940;px+=60)splitter(px,p.y,FARBEN[(S.weg-1)%6],3,340);k.vy=260;
-       if(S.weg==S.zahl){S.fertig=T;melde('finale',0);for(let i=0;i<6;i++)splitter(540,p.y,FARBEN[i],90,900);k.vy=-900}}
-     else{k.vy=-(560+zufall()*120);melde('tick',(p.max-p.hp)*3+S.weg%5);splitter(k.x,p.y,'#fff',9,220)}}
-   if(S.fertig&&k.y>900+S.zahl*230){k.y=900+S.zahl*230;k.vy=-Math.abs(k.vy)*.8}
-   kamera+=(Math.max(0,k.y-800)-kamera)*DT*5},
+  start(){S={zahl:55,weg:0,kugeln:[kugel(540,500,160+zufall()*120,0,36,'#e8eefc')],platten:[],fertig:0};for(let i=0;i<S.zahl;i++){const hp=2+Math.floor(i/4)+(zufall()<.25?2:0);S.platten.push({y:900+i*230,hp,max:hp})}kamera=0},
+  schritt(){let tief=0;for(const k of S.kugeln){const p=S.platten[S.weg];k.vy+=2600*DT;k.x+=k.vx*DT;k.y+=k.vy*DT;tief=Math.max(tief,k.y);
+     if(k.x<150||k.x>930){k.vx*=-1;k.x=Math.max(150,Math.min(930,k.x));melde('tick',2)}
+     if(p&&k.y+k.r>=p.y&&k.vy>0){p.hp--;k.y=p.y-k.r;ruettel=7;
+       if(p.hp<=0){S.weg++;melde('bruch',S.weg);for(let px=140;px<940;px+=45)splitter(px,p.y,FARBEN[(S.weg-1)%6],4,420);k.vy=240;ruettel=16;
+         if(S.weg%9==0&&S.kugeln.length<6)S.kugeln.push(kugel(200+zufall()*680,k.y-500,(zufall()-.5)*500,0,36,FARBEN[S.kugeln.length-1]));
+         if(S.weg==S.zahl){S.fertig=T;melde('finale',0);for(let i=0;i<6;i++)splitter(540,p.y,FARBEN[i],90,900);k.vy=-900}}
+       else{k.vy=-(480+zufall()*260);k.vx=Math.max(-420,Math.min(420,k.vx+(zufall()-.5)*240));melde('tick',(p.max-p.hp)%15);splitter(k.x,p.y,k.f,9,240)}}
+     const boden=900+S.zahl*230;if(S.fertig&&k.y>boden){k.y=boden;k.vy=-Math.abs(k.vy)*.8}}
+   kamera+=(Math.max(0,tief-800)-kamera)*DT*5},
   male(){x.save();x.beginPath();x.rect(0,450,B,1110);x.clip();x.translate(0,-kamera);x.fillStyle='#ffffff22';x.fillRect(100,kamera,10,H);x.fillRect(970,kamera,10,H);
-   S.platten.forEach((p,i)=>{if(i<S.weg||p.y>kamera+H)return;const f=FARBEN[i%6];x.fillStyle=f;x.globalAlpha=.35+.6*p.hp/p.max;x.shadowColor=f;x.shadowBlur=i==S.weg?36:0;x.fillRect(110,p.y,860,44);x.globalAlpha=1;x.shadowBlur=0;
-     x.strokeStyle='#fff';x.lineWidth=3;for(let r=0;r<(p.max-p.hp)*4;r++){const px=150+((i*97+r*233)%780);x.beginPath();x.moveTo(px,p.y);x.lineTo(px+((r*53)%70)-35,p.y+44);x.stroke()}
-     x.fillStyle='#fff';x.font=`900 34px ${F}`;x.textAlign='center';x.textBaseline='middle';x.fillText(p.hp,540,p.y+23)});
-   maleKugel(S.k);for(const t of teile){x.globalAlpha=t.l;x.fillStyle=t.f;x.fillRect(t.x,t.y,t.g,t.g)}x.globalAlpha=1;x.restore()},
+   S.platten.forEach((p,i)=>{if(i<S.weg||p.y>kamera+H)return;const f=FARBEN[i%6];x.fillStyle=f;x.globalAlpha=.35+.6*p.hp/p.max;x.shadowColor=f;x.shadowBlur=i==S.weg?36:0;x.fillRect(110,p.y,860,58);x.globalAlpha=1;x.shadowBlur=0;
+     x.strokeStyle='#fff';x.lineWidth=3;for(let r=0;r<Math.min(40,p.max-p.hp)*2;r++){const px=150+((i*97+r*233)%780);x.beginPath();x.moveTo(px,p.y);x.lineTo(px+((r*53)%70)-35,p.y+58);x.stroke()}
+     x.fillStyle='#fff';x.font=`900 46px ${F}`;x.textAlign='center';x.textBaseline='middle';x.strokeStyle='#000';x.lineWidth=7;x.strokeText(p.hp,540,p.y+30);x.fillText(p.hp,540,p.y+30)});
+   S.kugeln.forEach(maleKugel);for(const t of teile){x.globalAlpha=t.l;x.fillStyle=t.f;x.fillRect(t.x,t.y,t.g,t.g)}x.globalAlpha=1;x.restore()},
   eigeneTeile:true,stand(){return[`${S.weg} / ${S.zahl} Platten`,S.weg/S.zahl]},ende(){return S.fertig?T-S.fertig>3.5:T>85},erfolg(){return S.fertig>0},schluss(){return'ALLE ZERSTÖRT!'}}};
 function maleKugel(k){k.spur.forEach((p,i)=>{x.globalAlpha=i/k.spur.length*.35;x.fillStyle=k.f;x.beginPath();x.arc(p[0],p[1],k.r*i/k.spur.length,0,TAU);x.fill()});x.globalAlpha=1;
  const g=x.createRadialGradient(k.x-k.r*.35,k.y-k.r*.35,2,k.x,k.y,k.r);g.addColorStop(0,'#fff');g.addColorStop(.35,k.f);g.addColorStop(1,k.f);x.shadowColor=k.f;x.shadowBlur=32;x.fillStyle=g;x.beginPath();x.arc(k.x,k.y,k.r,0,TAU);x.fill();x.shadowBlur=0;x.strokeStyle='#ffffffaa';x.lineWidth=2;x.stroke()}
@@ -64,7 +67,7 @@ function starte(name,seed){fmt=FORMATE[name];zufall=mulberry(seed);T=0;ereigniss
 // Ein Videobild = 8 Physikschritte
 function weiter(){for(let i=0;i<8;i++){T+=DT;fmt.schritt()}
  for(const t of teile){t.vy+=900/30;t.x+=t.vx/30;t.y+=t.vy/30;t.l-=1.3/30}teile=teile.filter(t=>t.l>0);ruettel*=.8;
- for(const k of S.kugeln||[S.k]){k.spur.push([k.x,k.y]);if(k.spur.length>12)k.spur.shift()}}
+ for(const k of S.kugeln){k.spur.push([k.x,k.y]);if(k.spur.length>12)k.spur.shift()}}
 // Schneller Probelauf ohne Zeichnen: taugt dieser Startwert?
 function probe(name,seed){starte(name,seed);let bilder=0;while(!fmt.ende()&&bilder<2700){weiter();bilder++}
  let luecke=0,alt=0;for(const e of ereignisse){luecke=Math.max(luecke,e[0]-alt);alt=e[0];if(e[1]==='finale')break}

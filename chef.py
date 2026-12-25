@@ -10,7 +10,7 @@ import urllib.request
 LOG = "daten/chef.json"
 NOTE = """Du bist der strenge Chef eines Studios für Simulations-Kurzvideos ohne Sprecher. Der Entwurf ist nur Material.
 Bewerte ihn von 1 bis 10: Stoppt der "hook" das Weiterwischen? Ist er kurz, neugierig und passt er zum Format?
-Lädt "frage" zum Kommentieren ein? Sind Titel und Beschreibung gut? Fehlerfreies Deutsch?
+Lädt "frage" zum Kommentieren ein? Sind Titel und Beschreibung gut? Passen alle Hashtags zum Video? Fehlerfreies Deutsch?
 Antworte als JSON: {"note": int, "kritik": str}. "kritik" sind höchstens zwei deutsche Sätze, was besser werden muss."""
 
 
