@@ -1,73 +1,67 @@
 {
-  "thema": "Faszination der Schwerkraft-Simulation",
-  "warum": "Befriedigende 3D-Physik-Simulationen mit fallenden Kugeln und Kettenreaktionen erzielen plattformübergreifend extrem hohe Aufrufzahlen und lange Watchtime durch visuelle Hypnose.",
-  "titel": "Wenn eine Kugel alles verändert",
-  "beschreibung": "Eine faszinierende 3D-Physiksimulation zeigt, wie exakte mathematische Berechnungen und Gravitation rein optisch ein hypnotisierendes Erlebnis schaffen. Komplett selbst animiert.",
+  "thema": "Fahrzeugstabilität",
+  "warum": "Das Format der physikalischen Simulation und des Aufschneidens von Objekten erzielt enorme Aufmerksamkeit. Die Kombination aus Symmetrie und physikalischer Erklärung fesselt den Zuschauer von Sekunde eins an.",
+  "titel": "Warum kippt ein halbes Auto nicht um?",
+  "beschreibung": "Eine physikalisch fundierte 3D-Simulation erklärt, warum ein längs halbiertes Auto normalerweise sofort umkippt und wie Schwerpunktverlagerung sowie aktive Gyroskope es stabil halten.",
   "hashtags": [
     "#physik",
-    "#simulation",
     "#3danimation",
-    "#satisfying",
-    "#foryou"
+    "#wissenschaft",
+    "#simulation",
+    "#technik"
   ],
   "szenen": [
     {
-      "sprechtext": "Warum faszinieren uns Online-Videos so sehr, in denen Tausende kleine Kugeln perfekt nach unten rollen?",
-      "bild": "Eine 3D-Simulation zeigt Tausende glänzende, metallische Kugeln, die flüssig durch ein buntes Hindernis-Labyrinth fallen."
+      "sprechtext": "Schneide ein Auto exakt der Länge nach in zwei Hälften. Was passiert?",
+      "bild": "Fotorealistische 3D-Animation: Eine Laserebene trennt ein modernes Auto sauber in der Längsachse."
     },
     {
-      "sprechtext": "Hinter diesem faszinierenden optischen Phänomen steckt harte Physik und extrem präzise Mathematik.",
-      "bild": "Die Kamera führt nah an die Partikel heran; mathematische Formeln und Vektorpfeile werden transparent eingeblendet."
+      "sprechtext": "Die Hälfte kippt sofort um. Ohne Gegenstück liegt der Schwerpunkt unweigerlich weit neben den zwei Reifen.",
+      "bild": "Die abgetrennte Fahrzeughälfte sackt zur Seite weg und schlägt auf dem Asphalt auf; ein roter Punkt markiert den Schwerpunkt im leeren Raum."
     },
     {
-      "sprechtext": "Leistungsstarke Computer berechnen in Echtzeit für jeden einzelnen Körper Schwerkraft, Masse und Beschleunigung.",
-      "bild": "Ein Kugelstrom trifft auf ein Hindernis, wo sich die Flugbahnen exakt in verschiedene Richtungen aufspalten."
+      "sprechtext": "In faszinierenden Simulationen rollen halbe Autos jedoch kerzengerade weiter. Ist das reine Zauberei oder echte Physik?",
+      "bild": "Die Szene friert ein und spult zurück. Die Fahrzeughälfte richtet sich auf und fährt stabil auf zwei Rädern weiter."
     },
     {
-      "sprechtext": "In der digitalen Simulation gilt meist eine ideale Erdbeschleunigung von genau neun Komma acht eins Metern pro Quadratsekunde.",
-      "bild": "Die Zeitlupe zeigt, wie eine einzelne Kugel in perfekter Parabelform nach unten beschleunigt."
+      "sprechtext": "Zuerst muss die Statik stimmen: Der Massenschwerpunkt des Fahrzeugs muss exakt über die Aufstandslinie der Räder wandern.",
+      "bild": "Schnittbild durch das Chassis. Ein Vektorpfeil wandert von der Außenseite exakt auf die vertikale Linie über den Reifen."
     },
     {
-      "sprechtext": "Anders als in der realen Welt fehlen hier störender Luftwiderstand und mikroskopische Unebenheiten der Kontakte.",
-      "bild": "Im direkten Vergleich zeigt die linke Hälfte eine vergrößerte raue Realoberfläche, die rechte eine makellos glatte 3D-Ebene."
+      "sprechtext": "Durch schwere Akkus oder Gegenblöcke tief an der Schnittkante zieht die Erdanziehungskraft das Chassis senkrecht nach unten.",
+      "bild": "Ein schwerer Akkublock an der Schnittkante wird blau hervorgehoben; die Schwerkraftlinie zeigt nun direkt mittig durch die Reifenkontaktfläche."
     },
     {
-      "sprechtext": "Spezielle Algorithmen zur Kollisionserkennung prüfen in Millisekunden hunderte Berührungen zwischen den vielen Objekten.",
-      "bild": "Drahtgitter-Ansicht (Wireframe), in der Berührungspunkte zwischen den Kugeln als rote und grüne Kontaktpunkte aufleuchten."
+      "sprechtext": "Doch im Stand oder bei Fahrt reicht Balance allein nicht aus, denn Wind und Unebenheiten stören das Gleichgewicht.",
+      "bild": "Seitliche Pfeile simulieren Windböen, die gegen die Karosserie drücken und das Fahrzeug leicht ins Schwanken bringen."
     },
     {
-      "sprechtext": "Rechnet der Prozessor auch nur minimal anders, entsteht durch chaotische Dynamik ein völlig neues Gesamtbild.",
-      "bild": "Zwei identische Kugelströme fallen nebeneinander, weichen aber nach wenigen Hindernissen komplett voneinander ab."
+      "sprechtext": "Zweiräder wie Motorräder stabilisieren sich dynamisch durch Lenkkorrekturen und den geometrischen Nachlauf der Vordergabel.",
+      "bild": "Kurzer visueller Vergleich mit einer Motorradgabel, die automatische Mikro-Lenkbewegungen zur Stabilisierung ausführt."
     },
     {
-      "sprechtext": "Dieser Effekt zeigt eindrucksvoll die mathematische Vorhersagbarkeit im Zusammenspiel mit sensibler Chaosforschung.",
-      "bild": "Eine Infografik visualisiert den Schmetterlingseffekt mit sich verästelnden Flugbahnen der Kugeln."
+      "sprechtext": "Bei einer starren Autohälfte funktioniert das nicht. Hier kommt ein Gyroskop zum Einsatz: ein schnell rotierendes Schwungrad.",
+      "bild": "Röntgenblick ins Innere der Autohälfte. Eine massive, kreisförmige Scheibe rotiert mit mehreren tausend Umdrehungen pro Minute."
     },
     {
-      "sprechtext": "Trotz des Chaos sortieren sich dicht gepackte Kugeln unten überraschend oft in symmetrischen Gittern an.",
-      "bild": "Am Wannenboden ordnen sich die untersten Kugelreihen automatisch in ein dichtes, regelmäßiges Gittermuster ein."
+      "sprechtext": "Dieser Kreisel besitzt einen enormen Drehimpuls. Kippt der Wagen zur Seite, erzeugt die physikalische Kreiselpräzession eine Gegenkraft.",
+      "bild": "Vektoren verdeutlichen den Drehimpuls: Sobald das Fahrzeug kippen will, neigt sich der Kreiselrahmen und erzeugt ein starkes Gegenmoment."
     },
     {
-      "sprechtext": "Das menschliche Gehirn empfindet diese harmonischen Bewegungen und physikalischen Muster als extrem beruhigend.",
-      "bild": "Eine kontinuierliche Schleife zeigt, wie Kugeln in ein rotierendes Trichterrad fließen und sanft weitergleiten."
+      "sprechtext": "Präzise Sensoren erfassen jede Neigung im Bruchteil einer Sekunde und steuern Stellmotoren an, die das System blitzschnell aufrichten.",
+      "bild": "Elektronische Impulse visualisieren den Datenfluss von Lagesensoren zu den schnellen Stellmotoren des Kreiselrahmens."
     },
     {
-      "sprechtext": "So verwandelt moderne 3D-Software komplexe physikalische Differentialgleichungen in ein faszinierendes, hypnotisches Kunstwerk.",
-      "bild": "Die Perspektive dreht sich um eine riesige Kaskade bunt herausfallender Glaskugeln, die Licht bündeln."
-    },
-    {
-      "sprechtext": "Es ist die perfekte Synthese aus exakter Naturwissenschaft und visueller Entspannung für deinen Alltag.",
-      "bild": "Die Animation schließt mit einer weichen Gesamtaufnahme ab, während die Kugelwellen sanft ausklingen."
+      "sprechtext": "So wird aus einer scheinbar unvollständigen Karosserie durch exakte Massenverteilung und angewandte Kreiselmechanik ein stabiles Hightech-Gefährt.",
+      "bild": "Die Kamera zoomt heraus. Die halbe Karosserie fährt souverän und perfekt ausbalanciert über eine Teststrecke dem Horizont entgegen."
     }
   ],
   "zu_pruefen": [
-    "Physikalische Simulationen basieren auf mathematischen Algorithmen zur Kollisionserkennung.",
-    "Virtuelle Partikel können in Simulationen ohne realen Reibungsverlust konfiguriert werden.",
-    "Die Standard-Erdbeschleunigung g beträgt gerundet 9,81 m/s².",
-    "Kollisionserkennung nutzt Broadphase- und Narrowphase-Algorithmen."
+    "Ein längs halbiertes Auto kippt ohne Verlagerung des Schwerpunkts unweigerlich um, da der Massenmittelpunkt außerhalb der Radaufstandslinie liegt.",
+    "Zweiräder stabilisieren sich primär durch Lenkgeometrie (Nachlauf) und aktive/passive Lenkkorrekturen, nicht allein durch den Kreiseleffekt der Räder.",
+    "Für starre Einspurfahrzeuge ohne Zweiradlenkung ist ein aktives Gyroskopsystem (Control Moment Gyroscope) erforderlich, um Störungen auszugleichen."
   ],
   "vorbilder": [
-    "https://www.instagram.com/reel/DhISR9atjpS",
-    "https://www.tiktok.com/@the.viral.potato/video/7714348704014060822"
+    "https://www.tiktok.com/@batmenlondon/video/7720715340438637846"
   ]
 }
