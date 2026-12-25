@@ -557,35 +557,36 @@ The last one wraps aroun..."
      audience_is_global: true
      demographics: Broad audience interested in satisfying visuals, digital art, and motion graphics.
 
-**@matteratlas.cg** — "Can a 4 g ball move 8.6 tonnes? Guess what happens when the cradle scales up.
-
-3D simulation. #Matte..."
-   148.7K views (6.9x their median of 21.7K) · 520 followers · posted 2026-11-25
-   https://www.instagram.com/reel/DgKRCQ4s3Zf
-   **reel_concept**: A 3D physics simulation demonstrating the impact of progressively larger spheres in a Newton's Cradle sequence.
-   **niche**: Education & Science
+**@brimburst** — "Merry Christmas 🎄 Wait for the explosion 💥
+📲 Download Brimburst on the App Store
+⚠️ Flashing lights
+..."
+   117.6K views (3.1x their median of 38.5K) · 5.9K followers · posted 2026-12-24
+   https://www.instagram.com/reel/DhWYzklsdEb
+   **reel_concept**: A 3D animated simulation of a rotating gear mixing colored balls inside a ring until they explode.
+   **niche**: Satisfying / ASMR
    **hook_0_3s**:
-     visual: A series of silver spheres colliding with satisfying, high-quality physics animation.
-     text: WILL THE GIANT MOVE?
-     audio: A sharp, rhythmic metal clacking sound.
+     visual: Sudden movement of a red gear rotating inside a static ring, immediately drawing the eye.
+     audio: A rhythmic mechanical clicking sound that matches the gear rotation.
    **format**:
-     style: CGI / 3D Animation
-     intended_value: Education
-     template: This is a physics simulation video presenting an extreme hypothetical experiment. It poses a counter-intuitive question, cycles through the demonstration with quantitative on-screen data overlays, and concludes with the measured result and a teaser for the next experiment.
+     style: 3D Animation
+     intended_value: Entertainment
+     is_looped: true
+     template: A physics simulation shows an object interacting with a confined space, accumulating items over time. The process concludes with a dramatic, high-energy event that clears the space and resets the cycle.
    **effort**:
-     time: more than a week
-     barrier: Requires high-level proficiency in 3D modeling and physics engine simulation software.
+     time: within a week
+     barrier: requires 3D animation software and rendering skills
    **execution**:
      pacing: Moderate
-     text_overlays: Static text
+     text_overlays: Guiding text
      visual_changes: Moderate
    **audio**:
      audio_mix: Raw/Ambient
      sfx_present: true
    **audience**:
-     culture_region: Global/English-speaking
+     culture_region: Global
      audience_is_global: true
-     demographics: Teens and adults aged 18-35 interested in science, technology, and satisfying visual media.
+     demographics: Broad audience interested in satisfying visual content; no specific age or gender skew.
 
 **@theaiclip** — "Deer live wallpaper 🦌 
 Created using @syntx_ai @syntx_global
@@ -1205,7 +1206,7 @@ Three towers climb one floor at a time in this code..."
      demographics: Broad audience, skewed towards younger demographics interested in gaming/animation/satisfying content.
 
 **@clipperke254** — "⚪ This "circle" is a polygon with 100 sides 📐, humming at 440 hits per second 🎵 Every hit merges two... #satisfying #geometry #circle #star #physics"
-   278.3K views (4.0x their median of 68.8K) · 33.8K followers · 11s · posted 2026-12-17
+   282.9K views (4.1x their median of 69.3K) · 34.8K followers · 11s · posted 2026-12-17
    https://www.tiktok.com/@clipperke254/video/7720116190428843295
    **tiktok_concept**: An animated coin with 100 sides rolls down a ramp, progressively losing sides until it transforms into a star.
    **niche**: Entertainment
@@ -1234,7 +1235,7 @@ Three towers climb one floor at a time in this code..."
      demographics: Broad, all ages and genders interested in visual satisfaction or animation.
 
 **@fightermechanics** — "A fast-paced showdown comparing #1 through striking, evasion, and counter mechanics across 3D breakd... #boxing #striking #workout #punch"
-   220.4K views (8.5x their median of 26K) · 393.5K followers · 10s · posted 2026-12-01
+   220.4K views (7.2x their median of 30.6K) · 410.7K followers · 10s · posted 2026-12-01
    https://www.tiktok.com/@fightermechanics/video/7714379484497022229
    **tiktok_concept**: The video compares a 3D animated boxer's specific movements against real-life clips of the same fighting technique.
    **niche**: Sports
@@ -1261,6 +1262,35 @@ Three towers climb one floor at a time in this code..."
      culture_region: Global
      audience_is_global: true
      demographics: Males 13-35 interested in combat sports and animation
+
+**@studiowema** — "WEDNESDAY 23rd DECEMBER THE PILOT EPISODE RELEASES"
+   106.5K views (27.8x their median of 3.8K) · 365K followers · 21s · posted 2026-12-21
+   https://www.tiktok.com/@studiowema/video/7721540184071736597
+   **tiktok_concept**: Two animators introduce a short 3D animation clip they created and ask viewers if it is high-quality enough to share.
+   **niche**: Animation & Art
+   **hook_0_3s**:
+     visual: Two creators standing side-by-side waving at the camera.
+     text: We are animators. Be honest. Is this scene worth copying the link?
+     audio: Chill, lo-fi beat starts immediately.
+   **format**:
+     style: talking head + b-roll
+     intended_value: Aspiration
+     is_looped: false
+     template: work-in-progress portfolio showcase
+   **effort**:
+     time: within an hour
+     barrier: requires high-skill 3D animation ability
+   **execution**:
+     pacing: Moderate
+     text_overlays: Static text
+     visual_changes: Low
+   **audio**:
+     audio_mix: Voice + Background Music
+     sfx_present: true
+   **audience**:
+     culture_region: Global
+     audience_is_global: true
+     demographics: 18-30, creative individuals and animation enthusiasts
 
 **@sagmatejer** — "Physics Are Amazing. #physics #fisica #Science #physicsexperiment #fypviral"
    453.8K views (3.1x their median of 146.3K) · 11.5K followers · 53s · posted 2026-12-11
@@ -1318,7 +1348,7 @@ Three towers climb one floor at a time in this code..."
      demographics: Broad, likely younger audience interested in satisfying content.
 
 **@dailywhydose** — "They stab the river while you hide under a crocodile 😳 How a crocodile hides you from a whole army #... #hideout #crocodile #survival #howitworks #fyp"
-   3.9M views (7.4x their median of 528.4K) · 27.3K followers · 73s · posted 2026-12-09
+   3.9M views (7.4x their median of 528.5K) · 27.5K followers · 73s · posted 2026-12-09
    https://www.tiktok.com/@dailywhydose/video/7717236466245504270
    **tiktok_concept**: A 3D animated video demonstrating the mechanics of hiding underwater inside a fake crocodile to evade soldiers.
    **niche**: Infotainment
@@ -1345,6 +1375,35 @@ Three towers climb one floor at a time in this code..."
      culture_region: Global (English speaking)
      audience_is_global: true
      demographics: Teens and young adults interested in animation and curious facts.
+
+**@redbatanimation** — "Part 2: What If You Grew Up in 1 Septillion Times Gravity? #whatif #storytimes"
+   230.6K views (7.8x their median of 29.7K) · 17.4K followers · 186s · posted 2026-12-24
+   https://www.tiktok.com/@redbatanimation/video/7722786634625846559
+   **tiktok_concept**: This is an animated storytelling video narrating the life of a character surviving in an environment with extreme gravity.
+   **niche**: Entertainment
+   **hook_0_3s**:
+     visual: A blue animated character appears to be crushed by gravity in a dark, alien-like environment.
+     text: What If You Grew Up In 1 Septillion Times Gravity?
+     audio: A dramatic narrator begins the story immediately.
+   **format**:
+     style: animated narrative
+     intended_value: Entertainment
+     is_looped: false
+     template: animated narrative with text overlay
+   **effort**:
+     time: within a week
+     barrier: requires skilled animation/motion graphics capabilities
+   **execution**:
+     pacing: Fast
+     text_overlays: Dynamic captions
+     visual_changes: High
+   **audio**:
+     audio_mix: Voice + Background Music
+     sfx_present: true
+   **audience**:
+     culture_region: Global/English-speaking
+     audience_is_global: true
+     demographics: Teens and young adults interested in animation and curious storytelling.
 
 **@dlg5163** — "#ImpossibleJump"
    412.2K views (20.6x their median of 20K) · 2.3K followers · 10s · posted 2026-11-30
@@ -1405,7 +1464,7 @@ Three towers climb one floor at a time in this code..."
 **@xbongobeatsx** — "Run
 
 #phonk #oddlysatisfyingvideo #fyp #satisfyingvideo #animation"
-   126.4K views (6.3x their median of 19.9K) · 61.4K followers · 25s · posted 2026-12-12
+   126.4K views (6.2x their median of 20.5K) · 62.1K followers · 25s · posted 2026-12-12
    https://www.tiktok.com/@xbongobeatsx/video/7718428040912473375
    **tiktok_concept**: A 3D simulation video where two rotating arms clear colored spheres out of a circular container.
    **niche**: Satisfying / ASMR
@@ -1488,7 +1547,7 @@ Three towers climb one floor at a time in this code..."
      demographics: Likely Gen Z and younger Millennials (13-25) interested in animation and creative storytelling.
 
 **@roadanimations** — "Would you have dared to fold your ballot under Saddam Hussein? 🗳️ #saddamhussein #iraq #history #dic... #dictator #historytok #scarystories #creepy"
-   2M views (8.0x their median of 248.5K) · 23.8K followers · 72s · posted 2026-12-20
+   2.1M views (8.2x their median of 256.8K) · 25.2K followers · 72s · posted 2026-12-20
    https://www.tiktok.com/@roadanimations/video/7721401815182413089
    **tiktok_concept**: An interactive 3D animated scenario placing the viewer in the role of a citizen during a historical dictatorship referendum.
    **niche**: Education
@@ -1517,7 +1576,7 @@ Three towers climb one floor at a time in this code..."
      demographics: General interest, ages 16-35
 
 **@onewildstoryofficial** — "How Does a Turtle Flip Back Over? 🐢"
-   186K views (11.6x their median of 16K) · 22.3K followers · 40s · posted 2026-12-13
+   186K views (11.6x their median of 16K) · 23K followers · 40s · posted 2026-12-13
    https://www.tiktok.com/@onewildstoryofficial/video/7718341513280769301
    **tiktok_concept**: A 3D animated simulation of a turtle flipping itself over after being stuck on its back.
    **niche**: Educational
@@ -1546,7 +1605,7 @@ Three towers climb one floor at a time in this code..."
      demographics: General audience interested in science, nature, and animation; likely teens to young adults.
 
 **@songhyekyo.0202** — "#whatif #science #physics #maths"
-   147.9K views (205.1x their median of 721) · 10.4K followers · 85s · posted 2026-12-17
+   148.1K views (205.4x their median of 721) · 10.4K followers · 85s · posted 2026-12-17
    https://www.tiktok.com/@songhyekyo.0202/video/7720072636088208662
    **tiktok_concept**: This video uses 3D animation to illustrate a hypothetical scenario where a single person is '3D' while everyone else in the world is flattened into a 1D line, exploring the bizarre consequences of that physical discrepancy.
    **niche**: Entertainment
@@ -1575,7 +1634,7 @@ Three towers climb one floor at a time in this code..."
      demographics: Gen Z and younger Millennials (teens to 30s) who engage with quick, high-concept, short-form animation.
 
 **@batmenlondon** — "Why doesn't half a car fall over? Why doesn't half a car fall over? 🚗 Saw your car in half lengthwis... #gyroscope #3danimation #usa"
-   511.5K views (397.4x their median of 1.3K) · 8.2K followers · 61s · posted 2026-12-18
+   570.9K views (566.9x their median of 1K) · 9.8K followers · 61s · posted 2026-12-18
    https://www.tiktok.com/@batmenlondon/video/7720715340438637846
    **tiktok_concept**: This is a 3D animated simulation video demonstrating a fictional engineering concept of how a car cut in half length-wise could technically operate as a two-wheeled vehicle using gyroscopes.
    **niche**: Technology & Engineering
@@ -1604,7 +1663,7 @@ Three towers climb one floor at a time in this code..."
      demographics: General interest, likely males 18-35 interested in tech, animation, and engineering concepts.
 
 **@army.top.10** — "What If You Were Born With 1,000 KG Weights?  #animation #storytime #strength #weights #whatif"
-   134.7K views (255.7x their median of 526.8) · 16.8K followers · 83s · posted 2026-12-21
+   142.8K views (267.8x their median of 533.3) · 17K followers · 83s · posted 2026-12-21
    https://www.tiktok.com/@army.top.10/video/7721749604206742815
    **tiktok_concept**: A 2D animated storytelling video depicting a hypothetical scenario where a character carrying 1,000kg weights encounters a mysterious woman who manipulates objects.
    **niche**: Animation
@@ -1691,7 +1750,7 @@ Three towers climb one floor at a time in this code..."
      demographics: Broad audience, typically teens and young adults interested in satisfying visuals and digital art.
 
 **@3dmultiverse.off** — "German people.. #OnRegardeQuoi"
-   1.4M views (4.6x their median of 301.8K) · 778.6K followers · 75s · posted 2026-12-10
+   1.4M views (4.6x their median of 304.2K) · 861K followers · 75s · posted 2026-12-10
    https://www.tiktok.com/@3dmultiverse.off/video/7717780226457029927
    **tiktok_concept**: A 3D animated sketch featuring characters in a car debating German driving etiquette and social hierarchies.
    **niche**: Entertainment
@@ -1778,7 +1837,7 @@ Three towers climb one floor at a time in this code..."
      demographics: Broad, likely 15-35, gender neutral
 
 **@safetensors3d** — "This burger so jelly #oddlysatisfyingvideos #satisfying #asmr #animation #3d"
-   11.2M views (58.1x their median of 192.8K) · 9.8K followers · 28s · posted 2026-12-17
+   11.6M views (59.9x their median of 193.8K) · 10.4K followers · 28s · posted 2026-12-17
    https://www.tiktok.com/@safetensors3d/video/7720415886355582247
    **tiktok_concept**: This video uses 3D animation to demonstrate a physics-based stacking challenge of burger ingredients being dropped and assembled.
    **niche**: Animation
@@ -1806,35 +1865,8 @@ Three towers climb one floor at a time in this code..."
      audience_is_global: true
      demographics: General audience, primarily youth interested in satisfying visuals and digital art.
 
-**@ketsking** — "Steam happity squish #blender #render #realism #steamhappy"
-   185.4K views (3.5x their median of 53.3K) · 3.4K followers · 9s · posted 2026-12-05
-   https://www.tiktok.com/@ketsking/video/7715683795596332301
-   **tiktok_concept**: A stop-motion animation showing small smiling emoji-like objects falling into a glass bowl and spilling out.
-   **niche**: Animation
-   **hook_0_3s**:
-     visual: Small animated objects immediately start falling into the frame into a glass bowl.
-     audio: Upbeat, lighthearted, jazzy background music starts immediately.
-   **format**:
-     style: Stop-motion animation
-     intended_value: Entertainment
-     is_looped: true
-     template: stop-motion object manipulation sequence
-   **effort**:
-     time: within a day
-     barrier: requires patience and time for frame-by-frame animation
-   **execution**:
-     pacing: Moderate
-     visual_changes: High (frame-by-frame movement)
-   **audio**:
-     audio_mix: Music only
-     sfx_present: false
-   **audience**:
-     culture_region: Global
-     audience_is_global: true
-     demographics: General audience, likely skewed towards younger demographics who enjoy satisfying or animated content.
-
 **@bounce_harmony** — "129 balls weld onto a double pendulum A double pendulum swings to a melody, and every ball it hits s... #bounceharmony #physics #simulation #doublependulum #weld"
-   477.6K views (32.6x their median of 14.6K) · 27.1K followers · 62s · posted 2026-12-17
+   477.6K views (32.6x their median of 14.6K) · 27.6K followers · 62s · posted 2026-12-17
    https://www.tiktok.com/@bounce_harmony/video/7720329171783781662
    **tiktok_concept**: A physics simulation video showing a pendulum arm picking up stationary balls to form a circular ring.
    **niche**: Satisfying Content
@@ -1919,7 +1951,7 @@ Three towers climb one floor at a time in this code..."
      demographics: General audience interested in creative arts, design, and animation, typically aged 18-35.
 
 **@0312_eric_b** — "What If You Lived at 10% Gravity for 10 Years? Part4  #whatif #infiniteiq #genius"
-   103.4K views (191.1x their median of 541.3) · 13.9K followers · 157s · posted 2026-12-19
+   105.7K views (195.3x their median of 541.3) · 13.9K followers · 157s · posted 2026-12-19
    https://www.tiktok.com/@0312_eric_b/video/7721104803971009814
    **tiktok_concept**: An animated video explaining the physical effects of living in 10% gravity for 10 years as part of a series.
    **niche**: Education
@@ -1975,34 +2007,6 @@ Three towers climb one floor at a time in this code..."
      audience_is_global: true
      demographics: Broad audience, including fans of 3D animation and AI content, typically ages 18-35.
 
-**@phyicxkxj64** — "Strongest Bite Force vs. Prince Rupert's Drop#fyp#viral#Hotspot"
-   531.8K views (328.1x their median of 1.6K) · 2.5K followers · 22s · posted 2026-12-01
-   https://www.tiktok.com/@phyicxkxj64/video/7714350781985557774
-   **tiktok_concept**: This video features a 2D animation sequence testing the bite force of various creatures as they attempt to crush different objects.
-   **niche**: Education/Entertainment
-   **hook_0_3s**:
-     visual: A cartoon human face appearing on the left side of the screen, biting down on a small piece of candy, while a vertical force meter on the right indicates rising pressure.
-     audio: A rhythmic, high-energy beat starts immediately, accompanied by a cartoonish crunching sound effect.
-   **format**:
-     style: 2D Animation
-     intended_value: Entertainment
-     is_looped: true
-     template: animated comparative scale visualization
-   **effort**:
-     time: within a week
-     barrier: requires advanced 2D animation skills and software proficiency
-   **execution**:
-     pacing: Fast
-     text_overlays: Static text
-     visual_changes: Moderate
-   **audio**:
-     audio_mix: Music + SFX
-     sfx_present: true
-   **audience**:
-     culture_region: Global
-     audience_is_global: true
-     demographics: General audience, skews younger due to animation style
-
 **@infotainment784** — "**How to Build an Underwater Hotel Room (Engineering Breakdown) 🌊🏨** Ever wondered how underwater ho... #underwaterhotel #engineering #oceanlife #deepsea #architecture"
    184.9K views (196.3x their median of 941.8) · 2.1K followers · 67s · posted 2026-12-08
    https://www.tiktok.com/@infotainment784/video/7716985332243238151
@@ -2032,6 +2036,34 @@ Three towers climb one floor at a time in this code..."
      audience_is_global: true
      demographics: Age 18-35, primarily male-skewed, interested in engineering and satisfying animations
 
+**@phyicxkxj64** — "Strongest Bite Force vs. Prince Rupert's Drop#fyp#viral#Hotspot"
+   531.8K views (328.1x their median of 1.6K) · 2.9K followers · 22s · posted 2026-12-01
+   https://www.tiktok.com/@phyicxkxj64/video/7714350781985557774
+   **tiktok_concept**: This video features a 2D animation sequence testing the bite force of various creatures as they attempt to crush different objects.
+   **niche**: Education/Entertainment
+   **hook_0_3s**:
+     visual: A cartoon human face appearing on the left side of the screen, biting down on a small piece of candy, while a vertical force meter on the right indicates rising pressure.
+     audio: A rhythmic, high-energy beat starts immediately, accompanied by a cartoonish crunching sound effect.
+   **format**:
+     style: 2D Animation
+     intended_value: Entertainment
+     is_looped: true
+     template: animated comparative scale visualization
+   **effort**:
+     time: within a week
+     barrier: requires advanced 2D animation skills and software proficiency
+   **execution**:
+     pacing: Fast
+     text_overlays: Static text
+     visual_changes: Moderate
+   **audio**:
+     audio_mix: Music + SFX
+     sfx_present: true
+   **audience**:
+     culture_region: Global
+     audience_is_global: true
+     demographics: General audience, skews younger due to animation style
+
 **@theirstoriesrecap** — "#fyp #3danimation #creatorsearchinsights #theirstoriesrecap #zackdfilms"
    166.4K views (39.5x their median of 4.2K) · 9.2K followers · 59s · posted 2026-11-25
    https://www.tiktok.com/@theirstoriesrecap/video/7712207868577025298
@@ -2060,7 +2092,7 @@ Three towers climb one floor at a time in this code..."
      demographics: Broad appeal: Gen Z and Gen Alpha, gender neutral.
 
 **@brado.animations** — "No AI. I made this 3d animation in Blender. This scene is a snippet from one of the Divergent Misfit... #blender #fantasy #artistsoftiktok #original #informative"
-   292.4K views (5.0x their median of 58.8K) · 32.6K followers · 12s · posted 2026-12-04
+   294.5K views (5.0x their median of 58.8K) · 32.8K followers · 12s · posted 2026-12-04
    https://www.tiktok.com/@brado.animations/video/7715328027126680846
    **tiktok_concept**: A 3D artist displays a sequence from their original animation and asks for engagement from the viewer.
    **niche**: Digital Art
@@ -2118,7 +2150,7 @@ Three towers climb one floor at a time in this code..."
      demographics: Broad audience, skewed towards younger demographics interested in animation and curious facts
 
 **@eskullzcrusher** — "Hopefully, I’m bout to get millions of views… AGAIN!!! (Btw, this isn’t my toy)             #tweensl... #tweenslop #spinnerball #school #fyp"
-   2.7M views (269.3x their median of 10K) · 4.9K followers · 7s · posted 2026-12-19
+   2.8M views (279.3x their median of 10K) · 5.1K followers · 7s · posted 2026-12-19
    https://www.tiktok.com/@eskullzcrusher/video/7720827318867971359
    **tiktok_concept**: A creator uses a fidget toy to physically demonstrate the difference between a smooth animation style and a 'tweened' (computer-generated) style.
    **niche**: Animation
@@ -2260,7 +2292,7 @@ Three towers climb one floor at a time in this code..."
      demographics: General audience, skewing younger (Gen Z/Alpha) due to satisfying visual stimulation preference.
 
 **@satisfying.race** — "Follow for more 🤯💫 #satisfyingvideos #asmr #blowup #viral"
-   5.5M views (43.9x their median of 125.2K) · 42.4K followers · 50s · posted 2026-12-09
+   5.5M views (43.3x their median of 127.2K) · 44.5K followers · 51s · posted 2026-12-09
    https://www.tiktok.com/@satisfying.race/video/7717412200142490913
    **tiktok_concept**: A screen recording showing a geometric physics simulation where the number of balls doubles in each step, creating complex, colorful patterns within an oval.
    **niche**: Technology/Digital Art
@@ -2286,32 +2318,3 @@ Three towers climb one floor at a time in this code..."
      culture_region: Global
      audience_is_global: true
      demographics: Broad, likely younger demographic interested in relaxing, visual-heavy content.
-
-**@smartnonsense** — "That’s NOT Water on the Road.."
-   145.1K views (4.7x their median of 31.1K) · 728K followers · 47s · posted 2026-11-27
-   https://www.tiktok.com/@smartnonsense/video/7712866899066932494
-   **tiktok_concept**: A creator uses green screen and animations to explain the physics behind road mirages appearing on hot days.
-   **niche**: Education
-   **hook_0_3s**:
-     visual: Creator points at a video of a road mirage, then gestures to the screen.
-     text: EVER SEE THIS WEIRD THING ON THE ROAD?
-     audio: Ever see this weird thing on the road? Is that water?
-   **format**:
-     style: Green screen
-     intended_value: Education
-     is_looped: false
-     template: green screen educational explanation
-   **effort**:
-     time: within a day
-     barrier: requires green screen editing and motion graphic overlays
-   **execution**:
-     pacing: Fast
-     text_overlays: Dynamic captions
-     visual_changes: High
-   **audio**:
-     audio_mix: Voice + Background Music
-     sfx_present: true
-   **audience**:
-     culture_region: English-speaking global audience
-     audience_is_global: true
-     demographics: General, ages 16-35
