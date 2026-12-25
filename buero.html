@@ -431,7 +431,7 @@ function zeichneSchirme(){const L=lage,jetzt=Date.now(),lek=Object.values(lektio
  const v=L.video;
  if(!L.live)tafel(schirme[0],'Video in Arbeit',[['Noch nicht verbunden','#ffd23f',40],['Klick unten auf „Mit GitHub verbinden“,'],['dann siehst du hier den echten Stand.']]);
  else if(!v)tafel(schirme[0],'Video in Arbeit',[['Gerade wird kein Video erstellt','#8ff0c0',38],['Die tägliche Erstellung ist ausgeschaltet.']]);
- else{const min=(jetzt-v.start)/60000,rest=v.fertig?min/v.fertig*(v.alle-v.fertig):null,dauer=m=>m<60?Math.ceil(m)+' Min':(m/60).toFixed(1).replace('.',',')+' Std';
+ else{const min=(jetzt-v.start)/60000,rest=v.fertig?v.je*Math.max(1,Math.ceil((v.alle-v.fertig)/v.zugleich)):null,dauer=m=>m<60?Math.ceil(m)+' Min':(m/60).toFixed(1).replace('.',',')+' Std';
   tafel(schirme[0],'Video in Arbeit',[[v.name,'#ffffff',44],[`${v.fertig} von ${v.alle} Teilen fertig`],[`läuft seit ${dauer(min)}`],[rest==null?'Restzeit: ab dem ersten fertigen Teil':`noch ungefähr ${dauer(rest)}`,'#ffd23f',38]],v.fertig/v.alle)}
  const c=L.check;tafel(schirme[1],'Unsere Nische',[[L.nische,'#ffffff',40],c?.besser?['🔥 Besser: '+c.besser.name,'#ffd23f',36]:c?.warnung?['⚠ '+c.warnung,'#ff8095']:c?['✓ Noch aktuell','#8ff0c0',44]:['Erste Prüfung steht noch aus','#ffd23f'],[c?'Geprüft: '+c.stand:'Prüfung täglich um 9:00 Uhr']]);
  tafel(schirme[2],'Das System',[[L.live?(L.arbeit.length?'Läuft: '+L.arbeit.join(', '):'Gerade läuft nichts'):'Demo-Ablauf','#8ff0c0',36],...L.laeufe.slice(0,3).map(l=>[l,'#c6d2f2']),[`Gelernt aus deinem Feedback: ${lek.length}`,'#ffd23f'],...(lek.length?[['Zuletzt: '+lek.sort((a,b)=>a.zeit<b.zeit?-1:1).at(-1).grund]]:[])])}
@@ -441,7 +441,7 @@ async function thronStand(runs){const namen={tornado:'Tornado-Video',video:'Vide
  lage.laeufe=runs.filter(r=>r.status==='completed'&&namen[n(r)]).slice(0,4).map(r=>`${r.conclusion==='success'?'✓':'✗'} ${namen[n(r)]} · ${uhr(r.updated_at)}`);
  const v=runs.find(r=>r.status!=='completed'&&['tornado','video','probe','tagesvideo'].includes(n(r)));
  if(!v)lage.video=null;else if(Date.now()-videoGeholt>55000){videoGeholt=Date.now();const jobs=(await hole('/actions/runs/'+v.id+'/jobs?per_page=100')).jobs,teile=jobs.filter(j=>j.strategy||/\(\d+/.test(j.name)),l=teile.length?teile:jobs;
-  lage.video={name:namen[n(v)],start:Date.parse(v.run_started_at||v.created_at),fertig:l.filter(j=>j.conclusion==='success').length,alle:l.length}}
+  lage.video={name:namen[n(v)],start:Date.parse(v.run_started_at||v.created_at),fertig:l.filter(j=>j.conclusion==='success').length,alle:l.length,zugleich:Math.max(1,l.filter(j=>j.status==='in_progress').length),je:(d=>d.reduce((a,b)=>a+b,0)/(d.length||1))(l.filter(j=>j.conclusion==='success').map(j=>(Date.parse(j.completed_at)-Date.parse(j.started_at))/60000||0))}}
  lage.check=await datei('daten/nische_check.json').then(JSON.parse).catch(()=>null);
  lage.nische=(await datei('daten/nische.json').then(JSON.parse).catch(()=>null))?.nische||lage.nische;zeichneSchirme()}
 // ---------- Menschen ----------
