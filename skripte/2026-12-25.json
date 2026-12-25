@@ -1,68 +1,71 @@
 {
-  "thema": "Fahrrad-Wohnwagen",
-  "warum": "Innovative und kompakte Outdoor-Trends faszinieren das Publikum auf YouTube Shorts und TikTok durch visuellen Erfindungsreichtum.",
-  "titel": "Der Mini-Wohnwagen für dein Fahrrad!",
-  "beschreibung": "Ein faktengeprüfter Einblick in Fahrrad-Wohnwagen: Wie die ultrakompakten Camper funktionieren, was sie wiegen und wie autark man damit reist.",
+  "thema": "Physikalischer Energieverlust bei durchschlagenden Objekten",
+  "warum": "Visuell befriedigende 3D-Physiksimulationen („Satisfying Content“) erzielen hohe Klickzahlen und Bindung. Die verständliche Erklärung physikalischer Grundprinzipien wie kinetischer Energie und Brucharbeit liefert echten Mehrwert.",
+  "titel": "Wie viele Glasplatten stoppen eine Stahlkugel?",
+  "beschreibung": "Eine 3D-Simulation zeigt, wie eine fallende Stahlkugel durch mehrere Glasplatten bricht. Wir klären, wie schnell sie durch Brucharbeit und Impulsübertragung gebremst wird.",
   "hashtags": [
-    "#fahrrad",
-    "#camping",
-    "#ebike",
-    "#outdoor",
-    "#innovation"
+    "3dsimulation",
+    "physik",
+    "satisfying",
+    "wissenschaft",
+    "animation"
   ],
   "szenen": [
     {
-      "sprechtext": "Stell dir vor, du hast dein eigenes Hotelzimmer immer dabei, ganz ohne Auto oder teures Wohnmobil.",
-      "bild": "Eine fotorealistische 3D-Animation zeigt eine malerische Küstenstraße, auf der ein Fahrrad einen winzigen, modernen Anhänger zieht."
+      "sprechtext": "Stell dir vor, eine schwere Stahlkugel fällt aus großer Höhe auf eine Reihe dünner Glasplatten.",
+      "bild": "Eine glänzende Stahlkugel schwebt in einem schlichten 3D-Raum über der ersten transparenten Glasplatte."
     },
     {
-      "sprechtext": "Fahrrad-Wohnwagen machen genau das möglich. Diese kompakten Mini-Camper sind der neueste Trend für nachhaltige Mikroabenteuer.",
-      "bild": "Das Fahrradgespann hält auf einer idyllischen Wiese an, der Fahrer steigt ab und betrachtet den Anhänger."
+      "sprechtext": "Beim ersten Aufprall passiert genau das, was wir erwarten: Das Glas zerspringt augenblicklich in unzählige Teile.",
+      "bild": "Die Kugel trifft das Glas, welches mit detaillierter Bruchphysik in viele scharfe Scherben zersplittert."
     },
     {
-      "sprechtext": "Dank modernem Leichtbau aus Verbundstoffen oder Hartschaum wiegen die leichtesten Modelle oft nur dreißig bis vierzig Kilogramm.",
-      "bild": "Nahaufnahme der Außenwand mit grafischen Einblendungen der Leichtbau-Schichten aus Faserverbund und Isolationsschaum."
+      "sprechtext": "Die Kugel fliegt fast ungebremst weiter, doch physikalisch hat sie bereits einen Teil ihrer kinetischen Energie eingebüßt.",
+      "bild": "Zeitlupe zeigt, wie die Kugel nach dem Durchschlagen der ersten Platte nur minimal langsamer wird."
     },
     {
-      "sprechtext": "Gezogen werden sie meist per Deichsel an der Hinterradachse, was für einen sicheren und stabilen Schwerpunkt sorgt.",
-      "bild": "Detaillierte Makro-Ansicht der stabilen Tiefdeichsel-Kupplung, die sicher an der Hinterachse des Fahrrads verankert ist."
+      "sprechtext": "Verdoppeln wir nun die Hindernisse und schicken die Kugel durch zwei hintereinander montierte Glasschichten.",
+      "bild": "Die Kugel durchschlägt schnell nacheinander zwei parallele Glasplatten, Scherben spritzen zur Seite."
     },
     {
-      "sprechtext": "Besonders mit einem E-Bike spürt man die zusätzliche Last bei Steigungen kaum noch im Tritt.",
-      "bild": "Schnitt auf das Cockpit eines E-Bikes, das mühelos eine sanfte Steigung hinaufrollt, während der Motor leise unterstützt."
+      "sprechtext": "Ein Teil der Bewegungsenergie wird bei jedem Kontakt in Brucharbeit, Schall und Wärme umgewandelt.",
+      "bild": "Eine schematische Energie-Einblendung zeigt den Verlust von kinetischer Energie in Form kleiner Wärmewellen und Schallwellen."
     },
     {
-      "sprechtext": "Trotz der extrem kleinen Abmessungen steckt im Innenraum erstaunlich viel Komfort für eine erwachsene Person.",
-      "bild": "Der Mini-Wohnwagen öffnet sich der Länge nach im Querschnitt und gibt den Blick auf das durchdachte Interieur frei."
+      "sprechtext": "Außerdem überträgt die Kugel beim Aufprall einen Impuls auf die zersplitternden Bruchstücke der Platten.",
+      "bild": "Die Bruchstücke fliegen beschleunigt nach unten, während die Hauptkugel sichtbare Geschwindigkeit verliert."
     },
     {
-      "sprechtext": "Du findest darin eine isolierte Liegefläche, Belüftungsklappen gegen Kondenswasser und clevere Fächer für Kleidung und Proviant.",
-      "bild": "Kamerafahrt durch den Innenraum: Eine bequeme Matratze, geschickt eingepasste Staufächer und ein geöffnetes Ausstellfenster."
+      "sprechtext": "Was passiert nun, wenn wir den Turm auf insgesamt acht Glasplatten aufstocken?",
+      "bild": "Eine vertikale Anordnung von acht gleichmäßig beabstandeten Glasplatten wird im Raum aufgebaut."
     },
     {
-      "sprechtext": "Viele Bastler und Hersteller montieren zusätzlich eine flexible Solarzelle auf das aerodynamische Dach.",
-      "bild": "Draufsicht auf das abgerundete Dach des Campers, auf dem ein flaches, biegsames Solarmodul in der Sonne glänzt."
+      "sprechtext": "Die ersten Platten durchschlägt die Kugel problemlos, aber mit jedem Hindernis sinkt ihre Geschwindigkeit drastisch.",
+      "bild": "Die Kugel rast durch Platte eins bis vier, verlangsamt sich jedoch sichtbar ab der fünften Ebene."
     },
     {
-      "sprechtext": "Damit lädst du tagsüber während der Fahrt deine Powerbank, das Smartphone oder die Beleuchtung völlig autark auf.",
-      "bild": "Im Inneren leuchtet eine dezente LED-Leiste auf, während ein Smartphone über eine USB-Buchse geladen wird."
+      "sprechtext": "Da die kinetische Energie quadratisch von der Geschwindigkeit abhängt, verliert sie mit jedem Treffer viel Tempo.",
+      "bild": "Eine Formel-Einblendung hebt den mathematischen Zusammenhang zwischen Tempo und kinetischer Energie hervor."
     },
     {
-      "sprechtext": "In Deutschland gelten sie rechtlich als normale Fahrradanhänger, solange vorgeschriebene Reflektoren und Lichter montiert sind.",
-      "bild": "Heckansicht des Fahrrad-Wohnwagens in der Dämmerung mit deutlich sichtbaren roten Rückstrahlern und aktiver Beleuchtung."
+      "sprechtext": "Bei sechzehn Platten reicht die verbleibende Restenergie schließlich nicht mehr aus, um ein weiteres Glas zu zerbrechen.",
+      "bild": "Die Kugel durchschlägt etliche Schichten, wird extrem langsam und stoppt schließlich auf der zwölften Platte."
     },
     {
-      "sprechtext": "Sie bieten echten Schutz vor Regen und Sturm, ohne dass du nachts ein nasses Zelt abbauen musst.",
-      "bild": "Regentropfen prasseln an die feste Außenhülle des Campers, während im Inneren durch das Fenster ein warmes Licht scheint."
+      "sprechtext": "Die Kugel bleibt stecken, weil das Material ihre gesamte anfängliche Bewegungsenergie vollständig absorbiert hat.",
+      "bild": "Nahaufnahme der ruhenden Kugel auf der intakten Glasplatte, umgeben von Scherben der oberen Ebenen."
     },
     {
-      "sprechtext": "Würdest du damit eine Tour wagen oder bleibt dir das Ganze doch eine Spur zu eng?",
-      "bild": "Der Camper schließt sich wieder und das Gespann fährt dem Sonnenuntergang auf einem Schotterweg entgegen."
+      "sprechtext": "So stoppt selbst ein massives Objekt, sobald die aufgewendete Brucharbeit seine Energie komplett aufzehrt.",
+      "bild": "Die Gesamtansicht zeigt den durchbrochenen Glas-Turm und das schlussendliche Hindernis."
     }
   ],
   "zu_pruefen": [
-    "Tiefdeichsel an der Hinterachse ist fahrphysikalisch der Standard für schwere Lasten, um die Kippgefahr gegenüber Hochdeichseln an der Sattelstütze zu minimieren.",
-    "Das Leergewicht typischer Mini-Fahrradwohnwagen liegt im Bereich von etwa 30 bis 45 kg.",
-    "Rechtliche Einordnung in Deutschland nach StVO/StVZO als Anhänger mit entsprechenden Anforderungen an Licht und Reflektoren."
+    "Kinetische Energie wandelt sich beim Durchschlagen in Brucharbeit (Erzeugung neuer Oberflächen), Impulsübertragung auf Fragmente sowie Wärme und Schall um.",
+    "Der Energieverlust pro Platte verringert die Geschwindigkeit der Kugel sukzessive bis zum Stillstand."
+  ],
+  "vorbilder": [
+    "https://www.instagram.com/reel/DgKRCQ4s3Zf",
+    "https://www.tiktok.com/@tricks.ma/video/7717421949877570855"
   ]
 }
