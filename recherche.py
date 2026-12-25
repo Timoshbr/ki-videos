@@ -7,10 +7,9 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
+import auswahl
+
 API = "https://www.googleapis.com/youtube/v3/"
-MAX_ABOS = 100_000
-# Politik und Zusammenschnitte fremden Materials lassen sich nicht sauber nachmachen
-UNGEEIGNET = re.compile(r"\b(politik|afd|spd|cdu|csu|merz|twitch|leak|clips?|memes?|gta6?|realitytv|trashtv)\b", re.I)
 
 
 def lade(url):
@@ -45,10 +44,10 @@ def ist_deutsch(snippet):
 def shorts(jetzt):
     seit = (jetzt - dt.timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M:%SZ")
     gefunden = {}
-    for suche in ("deutsch #shorts", "wusstest du #shorts", "erklärt #shorts"):
+    for suche in ("3d simulation #shorts", "animation erklärt #shorts", "size comparison animation #shorts"):
         treffer = youtube("search", part="id", type="video", q=suche, videoDuration="short",
                           order="viewCount", publishedAfter=seit, regionCode="DE",
-                          relevanceLanguage="de", maxResults=50)
+                          relevanceLanguage="de", maxResults=25)
         gefunden.update({t["id"]["videoId"]: None for t in treffer.get("items", [])})
     alle = list(gefunden)
     eintraege = []
@@ -61,9 +60,6 @@ def shorts(jetzt):
             abos[k["id"]] = int(k["statistics"].get("subscriberCount", 0))
     videos = []
     for v in eintraege:
-        # Nur Nischen-Kanäle: große Kanäle und Prominente lassen sich nicht nachmachen
-        if abos.get(v["snippet"]["channelId"], MAX_ABOS + 1) > MAX_ABOS or UNGEEIGNET.search(v["snippet"]["title"]) or not ist_deutsch(v["snippet"]):
-            continue
         start = dt.datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
         stunden = max((jetzt - start).total_seconds() / 3600, 1)
         aufrufe = int(v["statistics"].get("viewCount", 0))
@@ -72,7 +68,15 @@ def shorts(jetzt):
                        "likes": v["statistics"].get("likeCount"), "kommentare": v["statistics"].get("commentCount"),
                        "aufrufe": aufrufe, "pro_stunde": round(aufrufe / stunden),
                        "link": "https://www.youtube.com/shorts/" + v["id"]})
-    return sorted(videos, key=lambda x: x["pro_stunde"], reverse=True)[:20]
+    videos = sorted(videos, key=lambda x: x["pro_stunde"], reverse=True)[:50]
+    return auswahl.pruefe(videos, vorschaubild)[:20]
+
+
+def vorschaubild(video):
+    try:
+        return lade("https://i.ytimg.com/vi/" + video["link"].rsplit("/", 1)[1] + "/mqdefault.jpg")
+    except OSError:
+        return None
 
 
 def tiktok_links():

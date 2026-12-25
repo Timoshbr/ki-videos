@@ -18,6 +18,7 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - run: python skript.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
