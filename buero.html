@@ -23,6 +23,7 @@ button:hover,button[aria-selected=true],#klappe{border-color:var(--akzent)}butto
 .karte{border:1px solid var(--linie);border-radius:10px;padding:10px;margin-bottom:10px;overflow-wrap:anywhere}
 .karte.wahl{border-color:var(--gut)}
 .zahlen{display:flex;flex-wrap:wrap;gap:6px 14px;margin:6px 0;font-variant-numeric:tabular-nums}
+.bild{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;margin:8px 0}.rahmen{display:block;width:100%;height:560px;border:0;border-radius:8px;margin:8px 0;background:#fff}
 .leise{opacity:.65;font-size:12px}a{color:var(--akzent)}h2{font-size:15px;margin:14px 0 8px}video{width:100%;max-height:60vh;border-radius:8px}
 #hinweis{position:fixed;left:50%;top:60px;transform:translateX(-50%);background:var(--gut);color:#10231a;padding:10px 16px;border-radius:10px;font-weight:600;z-index:6}#hinweis[hidden]{display:none}
 #dialog{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--panel);border:2px solid var(--akzent);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px;width:min(360px,90vw);z-index:5}
@@ -188,12 +189,17 @@ async function datei(pfad,ref,art){const r=await fetch(`https://api.github.com/r
 function ausSocial(md){const liste=[];let netzwerk='';for(const block of md.split(/\n(?=\*\*@|## )/)){const kopf=block.match(/^## (\w+)/);if(kopf){netzwerk=kopf[1];continue}
  const w=block.match(/^\*\*(@[^*]+)\*\* — "([\s\S]*?)"\n\s+(\S+) views \(([\d.]+)x[^)]*\) · (\S+) followers(?: · (\d+s))? · posted (\S+)\s+(https:\S+)/);if(!w)continue;
  const idee=block.match(/_concept\*\*: (.+)/);liste.push({netz:netzwerk,konto:w[1],titel:w[2],aufrufe:w[3],faktor:w[4],follower:w[5],dauer:w[6],datum:w[7].split('-').reverse().join('.'),url:w[8],idee:idee?idee[1]:''})}return liste}
+function vorschau(u){let m;
+ if(m=u.match(/^https:\/\/www\.youtube\.com\/shorts\/([\w-]+)/))return link(u,`<img class="bild" loading="lazy" alt="Vorschaubild" src="https://i.ytimg.com/vi/${m[1]}/hqdefault.jpg">`);
+ if(m=u.match(/^https:\/\/www\.tiktok\.com\/@[\w.-]+\/video\/(\d+)/))return `<iframe class="rahmen" loading="lazy" title="TikTok-Vorschau" src="https://www.tiktok.com/embed/v2/${m[1]}"></iframe>`;
+ if(m=u.match(/^https:\/\/www\.instagram\.com\/(?:reel|p)\/([\w-]+)/))return `<iframe class="rahmen" loading="lazy" title="Instagram-Vorschau" src="https://www.instagram.com/reel/${m[1]}/embed/"></iframe>`;
+ return ''}
 function karte(v,wahl){const zahlen=v.netz==='YouTube'?`<span>👁 ${zahl(v.aufrufe)} Aufrufe</span><span>❤ ${zahl(v.likes)}</span><span>💬 ${zahl(v.kommentare)}</span><span>📈 ${zahl(v.pro_stunde)}/Stunde</span>`:`<span>👁 ${sicher(v.aufrufe)} Aufrufe</span><span>👥 ${sicher(v.follower)} Follower</span><span>🚀 ${sicher(v.faktor)}-fach über normal</span>`;
- return `<div class="karte${wahl?' wahl':''}">${wahl?'<b>✅ Vorbild für das aktuelle Skript</b><br>':''}<b>${sicher(v.netz)} · ${sicher(v.konto)}</b><div>${sicher(v.titel).slice(0,160)}</div><div class="zahlen">${zahlen}</div>${v.idee?`<div class="leise">${sicher(v.idee)}</div>`:''}<div class="leise">${sicher([v.datum,v.dauer].filter(Boolean).join(' · '))} ${link(v.url,'Video ansehen')}</div></div>`}
+ return `<div class="karte${wahl?' wahl':''}">${wahl?'<b>✅ Vorbild für das aktuelle Skript</b><br>':''}<b>${sicher(v.netz)} · ${sicher(v.konto)}</b>${vorschau(v.url)}<div>${sicher(v.titel).slice(0,160)}</div><div class="zahlen">${zahlen}</div>${v.idee?`<div class="leise">${sicher(v.idee)}</div>`:''}<div class="leise">${sicher([v.datum,v.dauer].filter(Boolean).join(' · '))} ${link(v.url,'Video ansehen')}</div></div>`}
 async function neuestesSkript(){const namen=JSON.parse(await datei('skripte')).map(f=>f.name).filter(n=>n.endsWith('.json')).sort();return{name:namen.at(-1),s:JSON.parse(await datei('skripte/'+namen.at(-1)))}}
 async function zeigeTafel(){clearTimeout(tafelUhr);document.getElementById('t1').setAttribute('aria-selected',reiter===1);document.getElementById('t2').setAttribute('aria-selected',reiter===2);
  if(!token){inhalt.innerHTML='<p>Verbinde zuerst unten rechts mit GitHub. Dann erscheinen hier deine echten Daten.</p>';return}
- const oben=inhalt.scrollTop,nr=reiter;if(!inhalt.dataset.r||inhalt.dataset.r!=nr)inhalt.innerHTML='<p>Lädt …</p>';
+ const oben=inhalt.scrollTop,nr=reiter;if(!inhalt.dataset.r||inhalt.dataset.r!=nr){inhalt.innerHTML='<p>Lädt …</p>';delete inhalt.dataset.r}
  try{let h='';const skript=await neuestesSkript().catch(e=>{if(e.message==='404')return null;throw e}),vor=skript?.s.vorbilder||[];
   if(nr===1){const social=await datei('social.md').then(ausSocial).catch(()=>[]);
    const yt=await datei('daten/trends.json').then(x=>JSON.parse(x).shorts.map(v=>({...v,netz:'YouTube',konto:v.kanal,url:v.link}))).catch(()=>[]);
@@ -202,7 +208,7 @@ async function zeigeTafel(){clearTimeout(tafelUhr);document.getElementById('t1')
   else{h='<h2>Neuestes Skript</h2>';if(skript){const s=skript.s;h+=`<div class="karte"><b>${sicher(s.titel)}</b><div class="leise">${sicher(skript.name.replace('.json',''))} · ${s.szenen.length} Szenen</div><p>${sicher(s.warum)}</p><ol>${s.szenen.map(z=>`<li>${sicher(z.sprechtext)}</li>`).join('')}</ol></div>`}else h+='<p>Noch kein Skript.</p>';
    h+='<h2>Letztes Video</h2><div class="karte" id="vid"><button id="laden">▶ Video hier abspielen</button></div><h2>Letzte Läufe</h2>';
    const runs=(await hole('/actions/runs?per_page=12')).workflow_runs;h+=runs.map(r=>`<div class="karte">${r.status!=='completed'?'⏳ läuft':r.conclusion==='success'?'✅ fertig':'⚠ '+sicher(r.conclusion)} · <b>${sicher(r.name)}</b><div class="leise">${uhr(r.updated_at)} · ${link(r.html_url,'Protokoll auf GitHub')}</div></div>`).join('')}
-  if(nr!==reiter)return;if(nr===2&&videoUrl&&inhalt.querySelector('video'))return;inhalt.innerHTML=h;inhalt.dataset.r=nr;inhalt.scrollTop=oben;
+  if(nr!==reiter)return;if(nr===2&&videoUrl&&inhalt.querySelector('video'))return;if(inhalt.dataset.r==nr&&inhalt.dataset.h===h)return;inhalt.innerHTML=h;inhalt.dataset.r=nr;inhalt.dataset.h=h;inhalt.scrollTop=oben;
   const l=document.getElementById('laden');if(l)l.onclick=async()=>{l.textContent='Lädt …';try{const b=await datei('video.mp4','ausgabe','blob');URL.revokeObjectURL(videoUrl);videoUrl=URL.createObjectURL(new Blob([b],{type:'video/mp4'}));document.getElementById('vid').innerHTML=`<video controls src="${videoUrl}"></video>`}catch(e){l.textContent='Video konnte nicht geladen werden'}}}
  catch(e){inhalt.innerHTML=['401','403','404'].includes(e.message)?'<p>Deinem Token fehlt eine Berechtigung. Öffne auf GitHub dein Token <b>KI-Büro</b> und füge <b>Contents: Read-only</b> hinzu. Das Token selbst bleibt gleich.</p>':'<p>Daten gerade nicht erreichbar.</p>'}
  if(offen)tafelUhr=setTimeout(zeigeTafel,60000)}
