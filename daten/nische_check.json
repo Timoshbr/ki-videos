@@ -1,0 +1,122 @@
+{
+ "stand": "25.12.2026, 23:53 Uhr",
+ "aktuell": "Katastrophen-Simulationen",
+ "besser": null,
+ "beobachtet": {
+  "name": "Kettenreaktionen",
+  "punkte": 66597,
+  "starke_videos": 11,
+  "beispiel": {
+   "titel": "Tiny Padlock vs GIANT Padlock 🔒 Big Domino Effect",
+   "konto": "Domino Object",
+   "aufrufe": 4516538,
+   "url": "https://www.youtube.com/shorts/W5cLhn0b_ik"
+  }
+ },
+ "warnung": "",
+ "rang": [
+  {
+   "name": "Kettenreaktionen",
+   "punkte": 66597,
+   "starke_videos": 11,
+   "beispiel": {
+    "titel": "Tiny Padlock vs GIANT Padlock 🔒 Big Domino Effect",
+    "konto": "Domino Object",
+    "aufrufe": 4516538,
+    "url": "https://www.youtube.com/shorts/W5cLhn0b_ik"
+   }
+  },
+  {
+   "name": "Crashtest-Simulationen",
+   "punkte": 51461,
+   "starke_videos": 7,
+   "beispiel": {
+    "titel": "Tailgating: The 1-Second Mistake That Causes Crashes | 3D Animation #facts #3danimation #trending",
+    "konto": "RAKX FILMS",
+    "aufrufe": 525057,
+    "url": "https://www.youtube.com/shorts/pnQ9d5kv0ps"
+   }
+  },
+  {
+   "name": "Größenvergleiche in 3D",
+   "punkte": 44847,
+   "starke_videos": 8,
+   "beispiel": {
+    "titel": "Whose Mouth Is the Biggest? Monster Size Comparison #Shorts",
+    "konto": " Data science",
+    "aufrufe": 1438744,
+    "url": "https://www.youtube.com/shorts/8ucjvdpG4KY"
+   }
+  },
+  {
+   "name": "Weltraum-Kollisionen",
+   "punkte": 28258,
+   "starke_videos": 6,
+   "beispiel": {
+    "titel": "Bricks Click Around a Black Hole — Can You Catch the Loop? ⬜💙🖤 #shorts",
+    "konto": "Loop Verse ",
+    "aufrufe": 2125816,
+    "url": "https://www.youtube.com/shorts/T9X2ZAKQCuQ"
+   }
+  },
+  {
+   "name": "Katastrophen-Simulationen",
+   "punkte": 11689,
+   "starke_videos": 3,
+   "beispiel": {
+    "titel": "What If NASA Got It Wrong About Apophis? #shorts",
+    "konto": "Blue Earth Journal ",
+    "aufrufe": 764821,
+    "url": "https://www.youtube.com/shorts/YOUTQridS0M"
+   }
+  },
+  {
+   "name": "Flut- und Damm-Simulationen",
+   "punkte": 3904,
+   "starke_videos": 2,
+   "beispiel": {
+    "titel": "😱 What Happens When You Fill an Entire House With Water?!",
+    "konto": "SohagXen",
+    "aufrufe": 200725,
+    "url": "https://www.youtube.com/shorts/BZztxqlXXoo"
+   }
+  },
+  {
+   "name": "Schiffe im Sturm",
+   "punkte": 1031,
+   "starke_videos": 1,
+   "beispiel": {
+    "titel": "Why Don't Heavy Steel Ships Sink? 🚢 #3danimation #animation #engeenering",
+    "konto": "Its Atul Explains",
+    "aufrufe": 48556,
+    "url": "https://www.youtube.com/shorts/E-ZtEMRDc1I"
+   }
+  },
+  {
+   "name": "Abriss und Zerstörung",
+   "punkte": 914,
+   "starke_videos": 2,
+   "beispiel": {
+    "titel": "SHREDDER VS TRYPOPHOBIA TRUCKS! TOXIC FROZEN FIRE GMOD 3D ANIMATION Garry’s Mod #shorts",
+    "konto": "SLAVIKMAST v2.0",
+    "aufrufe": 794758,
+    "url": "https://www.youtube.com/shorts/HrodDemF8Ts"
+   }
+  }
+ ],
+ "verlauf": [
+  {
+   "datum": "2026-12-25",
+   "punkte": {
+    "Kettenreaktionen": 66597,
+    "Crashtest-Simulationen": 51461,
+    "Größenvergleiche in 3D": 44847,
+    "Weltraum-Kollisionen": 28258,
+    "Katastrophen-Simulationen": 11689,
+    "Flut- und Damm-Simulationen": 3904,
+    "Schiffe im Sturm": 1031,
+    "Abriss und Zerstörung": 914
+   }
+  }
+ ]
+}
