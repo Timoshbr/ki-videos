@@ -4,85 +4,112 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>body{margin:0}</style>
 <title>KI-Videostudio Büro</title>
-<meta name="claude:search" content="Kleines 3D-Büro von schräg oben, in dem Spielfiguren die Schritte eines automatischen KI-Videosystems spielen: Trends suchen, Skript schreiben, prüfen, vertonen, schneiden, planen. Demo-Ansicht, man kann drehen und zoomen.">
+<meta name="claude:search" content="3D-Büro von schräg oben, in dem Figuren die Schritte eines automatischen KI-Videosystems spielen. Aufklappbare Seitenleiste mit Video-Auswahl und Ergebnissen. Man kann drehen und zoomen.">
 <style>
-/* Layout: Vollbild-Büro, Statusleiste unten */
-:root{--bg:#1b2140;--fg:#f4f1ff;--panel:#252d55;--akzent:#ffd23f;--gut:#5ef2a0;--fehler:#ff5d6c;color-scheme:dark}
+:root{--bg:#171b2e;--fg:#f2f1f7;--panel:#222842;--linie:#39406a;--akzent:#ffcb47;--gut:#5ee0a0;--fehler:#ff6474;color-scheme:dark}
 html,body{height:100%}body{background:var(--bg);color:var(--fg);font:14px system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden}
-header{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 16px;flex-wrap:wrap}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 16px;flex-wrap:wrap}
 h1{font-size:18px;margin:0}small{opacity:.7}
-#welt{flex:1;position:relative;min-height:0;touch-action:none;cursor:grab}canvas{display:block}
-.schild{position:absolute;transform:translate(-50%,-100%);background:var(--panel);border-radius:8px;padding:3px 8px;font-size:12px;white-space:nowrap;pointer-events:none;text-align:center;border:2px solid transparent}
+#welt{flex:1;position:relative;min-height:0;touch-action:none;cursor:grab;overflow:hidden}canvas{display:block}
+.schild{position:absolute;transform:translate(-50%,-100%);background:rgba(34,40,66,.92);border-radius:8px;padding:3px 9px;font-size:12px;white-space:nowrap;pointer-events:none;text-align:center;border:1.5px solid var(--linie)}
 .schild.an{border-color:var(--akzent)}.schild.weh{border-color:var(--fehler)}
-footer{padding:10px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}
 #meld{flex:1;min-width:200px}
-button{background:var(--panel);color:var(--fg);border:1px solid var(--akzent);border-radius:8px;padding:8px 12px;font:inherit;cursor:pointer}
+button{background:var(--panel);color:var(--fg);border:1px solid var(--linie);border-radius:8px;padding:8px 12px;font:inherit;cursor:pointer}
+button:hover,button[aria-selected=true],#klappe{border-color:var(--akzent)}button:focus-visible,a:focus-visible{outline:3px solid var(--akzent)}
+#tafel{position:fixed;top:0;bottom:0;right:0;width:min(420px,100%);background:var(--panel);border-left:1px solid var(--linie);display:flex;flex-direction:column;z-index:4;box-shadow:-12px 0 30px rgba(0,0,0,.35)}
+#tafel[hidden],#dialog[hidden]{display:none}
+#tafel nav{display:flex;gap:8px;padding:12px;flex-wrap:wrap;border-bottom:1px solid var(--linie)}
+#inhalt{overflow-y:auto;padding:12px;min-height:0;line-height:1.45}
+.karte{border:1px solid var(--linie);border-radius:10px;padding:10px;margin-bottom:10px;overflow-wrap:anywhere}
+.karte.wahl{border-color:var(--gut)}
+.zahlen{display:flex;flex-wrap:wrap;gap:6px 14px;margin:6px 0;font-variant-numeric:tabular-nums}
+.leise{opacity:.65;font-size:12px}a{color:var(--akzent)}h2{font-size:15px;margin:14px 0 8px}video{width:100%;max-height:60vh;border-radius:8px}
+#hinweis{position:fixed;left:50%;top:60px;transform:translateX(-50%);background:var(--gut);color:#10231a;padding:10px 16px;border-radius:10px;font-weight:600;z-index:6}#hinweis[hidden]{display:none}
 #dialog{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--panel);border:2px solid var(--akzent);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px;width:min(360px,90vw);z-index:5}
-#dialog[hidden]{display:none}#token{font:inherit;padding:8px;border-radius:8px;border:0}
-button:focus-visible{outline:3px solid var(--akzent)}
+#token{font:inherit;padding:8px;border-radius:8px;border:0}
 </style>
-<header><h1>KI-Videostudio</h1><small id="stand">Demo-Ablauf · ziehen = drehen</small></header>
+<header><h1>KI-Videostudio</h1><small id="stand">Demo-Ablauf · ziehen = drehen, Doppelklick = näher ran</small><button id="klappe" aria-expanded="false">📂 Videos &amp; Ergebnisse</button></header>
 <div id="welt"></div>
 <footer><div id="meld" aria-live="polite"></div><span><button id="verbinden">Mit GitHub verbinden</button> <button id="knopf">Fehler vorspielen</button></span></footer>
+<aside id="tafel" hidden><nav><button id="t1" aria-selected="true">Auswahl</button><button id="t2" aria-selected="false">Ergebnisse</button><button id="weg" style="margin-left:auto">✕ Zuklappen</button></nav><div id="inhalt"></div></aside>
+<div id="hinweis" role="status" hidden></div>
 <form id="dialog" hidden><b>Mit deinem System verbinden</b><label for="token">GitHub-Token (nur Lesen, bleibt in diesem Browser)</label><input id="token" type="password" autocomplete="off" placeholder="github_pat_…"><span><button type="submit">Verbinden</button> <button type="button" id="zu">Abbrechen</button></span></form>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 const welt=document.getElementById('welt'),meld=document.getElementById('meld');
 const R=new THREE.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;welt.appendChild(R.domElement);
-const S=new THREE.Scene(),K=new THREE.PerspectiveCamera(35,1,1,200);
-S.add(new THREE.HemisphereLight(0xdfe6ff,0x50406a,.75));
-const sonne=new THREE.DirectionalLight(0xfff0d8,.7);sonne.position.set(8,18,10);sonne.castShadow=true;sonne.shadow.mapSize.set(2048,2048);
-Object.assign(sonne.shadow.camera,{left:-16,right:16,top:16,bottom:-16});S.add(sonne);
-const mat={};const M=f=>mat[f]||(mat[f]=new THREE.MeshLambertMaterial({color:f}));
-function box(b,h,t,f,x,y,z,eltern=S){const m=new THREE.Mesh(new THREE.BoxGeometry(b,h,t),M(f));m.position.set(x,y,z);m.castShadow=m.receiveShadow=true;eltern.add(m);return m}
-function rund(r,h,f,x,y,z,eltern=S,r2=r){const m=new THREE.Mesh(new THREE.CylinderGeometry(r,r2,h,20),M(f));m.position.set(x,y,z);m.castShadow=true;eltern.add(m);return m}
-// Raum
-for(let i=-10;i<10;i++)for(let j=-7;j<7;j++)box(1,.2,1,(i+j)&1?0xc99a6b:0xbd8d5f,i+.5,-.1,j+.5);
-box(20,3,.3,0x6d78b8,0,1.5,-7.15);box(.3,3,14,0x5c66a3,-10.15,1.5,0);
-for(const x of[-6,0,6]){box(3,1.5,.05,0xbfe3ff,x,1.8,-6.97);box(3.2,.1,.15,0xffffff,x,1,-6.93);box(.08,1.5,.08,0xffffff,x,1.8,-6.93)}
-function pflanze(x,z){rund(.35,.6,0xd9713f,x,.3,z,S,.25);for(const[a,b,c,r]of[[0,1,0,.45],[.25,1.3,.1,.3],[-.2,1.35,-.1,.28]]){const m=new THREE.Mesh(new THREE.IcosahedronGeometry(r,0),M(0x3fae6b));m.position.set(x+a,b,z+c);m.castShadow=true;S.add(m)}}
-pflanze(9.2,-6.2);pflanze(-9.2,6);
-// Kaffee-Ecke und Sofa
-box(3.2,.5,1.2,0xe0607a,-7,.35,5.6);box(3.2,.9,.35,0xc94c68,-7,.75,6.2);
-// Deko
-for(const x of[-6,0,6]){box(3.6,.04,3.2,0x4b5594,x,.02,-2.4);box(3.6,.04,3.2,0x7a4b86,x,.02,3.1)}
-for(const z of[-3.5,1.5]){box(.5,2.4,2.2,0x8a5a3b,9.75,1.2,z);for(let r=0;r<3;r++){box(.55,.08,2.1,0x6b432b,9.7,.45+r*.75,z);for(let k=0;k<8;k++)box(.35,.4+(k*7+r*3)%3*.08,.18,[0xff6b6b,0xffd23f,0x4ecdc4,0x6c8cff][(k+r)%4],9.6,.75+r*.75,z-.85+k*.24)}}
-for(const[x,f]of[[-3,0xff8a5b],[3,0x4ecdc4]]){box(1.5,1.1,.06,0x22252f,x,1.9,-6.97);box(1.3,.9,.08,f,x,1.9,-6.96);box(.5,.5,.1,0xfff3c4,x+.2,1.95,-6.95)}
-box(2.6,1.4,.08,0xffffff,0,1.2,6.4);for(let k=0;k<5;k++)box(.3,.3+k*.18,.1,0x3b82f6,-.8+k*.4,.75+k*.09,6.45);box(.1,.6,.1,0x555b6e,-1.1,.3,6.4);box(.1,.6,.1,0x555b6e,1.1,.3,6.4);
-rund(.28,1.3,0xdfefff,9.3,.65,-3.6);rund(.3,.5,0x66c7ff,9.3,1.55,-3.6);
-pflanze(9.2,5.8);pflanze(3,-6.2);pflanze(-3,-6.2);
-box(1.6,.4,1,0x8a5a3b,-7,.25,4);rund(.12,.2,0xffffff,-7.3,.55,4);
-// Pausenbank mit Kaffeeautomat
-box(.9,.14,9,0xb07a48,-9.4,.64,0);box(.14,.7,9,0x9a673b,-9.86,1.15,0);for(let k=-3;k<=3;k++)box(.7,.57,.14,0x555b6e,-9.4,.29,k*1.45);
-box(.9,2.2,1.1,0xc0392b,-9.5,1.1,-5.3);box(.06,.5,.8,0x1b1b22,-9.03,1.7,-5.3);box(.06,.6,.6,0x2b2b35,-9.03,.85,-5.3);rund(.11,.22,0xffffff,-8.98,.7,-5.3);box(.07,.1,.1,0x5ef2a0,-9.02,1.35,-5);
+const S=new THREE.Scene(),K=new THREE.PerspectiveCamera(30,1,1,200),V=(x,y,z)=>new THREE.Vector3(x,y,z);
+S.add(new THREE.HemisphereLight(0xe8edff,0x6a5340,.72));
+const sonne=new THREE.DirectionalLight(0xffedd2,.62);sonne.position.set(9,17,9);sonne.castShadow=true;sonne.shadow.mapSize.set(2048,2048);sonne.shadow.bias=-.0004;sonne.shadow.radius=4;
+Object.assign(sonne.shadow.camera,{left:-15,right:15,top:15,bottom:-15});S.add(sonne);
+const mat={};const M=(f,r=.75,m=0)=>mat[f+'_'+r+'_'+m]||(mat[f+'_'+r+'_'+m]=new THREE.MeshStandardMaterial({color:f,roughness:r,metalness:m}));
+function netz(geo,m,x,y,z,e=S){const n=new THREE.Mesh(geo,typeof m==='number'?M(m):m);n.position.set(x,y,z);n.castShadow=n.receiveShadow=true;e.add(n);return n}
+const box=(b,h,t,m,x,y,z,e)=>netz(new THREE.BoxGeometry(b,h,t),m,x,y,z,e);
+const rund=(r,h,m,x,y,z,e,r2=r,s=24)=>netz(new THREE.CylinderGeometry(r,r2,h,s),m,x,y,z,e);
+const kugel=(r,m,x,y,z,e)=>netz(new THREE.SphereGeometry(r,24,18),m,x,y,z,e);
+const gruppe=(x,y,z,e=S)=>{const g=new THREE.Group();g.position.set(x,y,z);e.add(g);return g};
+function textur(b,h,mal){const c=document.createElement('canvas');c.width=b;c.height=h;mal(c.getContext('2d'));const t=new THREE.CanvasTexture(c);t.anisotropy=8;return t}
+const zuf=n=>{const s=Math.sin(n*91.7)*43758.5;return s-Math.floor(s)};
+// Boden: Dielen
+const dielen=textur(1024,768,x=>{for(let r=0;r<16;r++)for(let k=-1;k<5;k++){const l=256,px=k*l+(r%3)*90,h=zuf(r*17+k);x.fillStyle=`hsl(${27+h*6},${38+h*10}%,${50+h*10}%)`;x.fillRect(px,r*48,l,48);x.strokeStyle='rgba(60,35,15,.35)';x.strokeRect(px,r*48,l,48);x.strokeStyle='rgba(70,40,20,.13)';for(let m=0;m<5;m++){x.beginPath();x.moveTo(px,r*48+6+m*9);x.bezierCurveTo(px+80,r*48+m*9,px+170,r*48+14+m*9,px+l,r*48+6+m*9);x.stroke()}}});
+const boden=netz(new THREE.BoxGeometry(20,.3,14),new THREE.MeshStandardMaterial({map:dielen,roughness:.6}),0,-.15,0);boden.castShadow=false;
+// Wände, Sockel, Fenster mit Stadt
+box(20.3,3.6,.3,0xd9d3c7,0,1.8,-7.15);box(.3,3.6,14,0xc9c2b4,-10.15,1.8,0);box(20,.18,.06,0x6e6458,0,.09,-6.97);box(.06,.18,14,0x6e6458,-9.97,.09,0);
+const stadt=textur(512,300,x=>{const g=x.createLinearGradient(0,0,0,300);g.addColorStop(0,'#7fb4ee');g.addColorStop(1,'#ffe1bd');x.fillStyle=g;x.fillRect(0,0,512,300);for(let i=0;i<16;i++){const h=60+zuf(i)*150;x.fillStyle=`hsl(225,22%,${32+zuf(i+3)*22}%)`;x.fillRect(i*33,300-h,30,h);x.fillStyle='rgba(255,230,160,.8)';for(let a=0;a<3;a++)for(let b=0;b<h/22-1;b++)if(zuf(i*31+a*7+b)>.6)x.fillRect(i*33+5+a*8,300-h+10+b*20,4,8)}});
+for(const x of[-6,0,6]){netz(new THREE.PlaneGeometry(3.4,2),new THREE.MeshBasicMaterial({map:stadt}),x,2.1,-6.98);for(const a of[-1.75,0,1.75])box(.09,2.1,.1,0xf4f1ea,x+a,2.1,-6.95);for(const b of[1.05,3.15])box(3.6,.1,.18,0xf4f1ea,x,b,-6.92)}
+function bild(x,f1,f2){const t=textur(128,160,c=>{c.fillStyle=f1;c.fillRect(0,0,128,160);c.fillStyle=f2;c.beginPath();c.arc(64,62,34,0,7);c.fill();c.fillRect(20,112,88,10);c.fillRect(34,132,60,8)});box(1,1.25,.07,0x3a3128,x,2.15,-6.97);netz(new THREE.PlaneGeometry(.88,1.12),new THREE.MeshStandardMaterial({map:t}),x,2.15,-6.93)}
+bild(-3,'#e8765a','#ffe2b8');bild(3,'#2f8f86','#d8f3dd');
+function pflanze(x,z,g=1){const p=gruppe(x,0,z);p.scale.setScalar(g);rund(.34,.55,0xb8603a,0,.28,0,p,.24);rund(.31,.04,0x3b2a1c,0,.55,0,p);for(let i=0;i<26;i++){const w=i*2.4,r=.08+zuf(i)*.34,b=kugel(.2,M([0x2f7d4f,0x3f9a5f,0x276b45][i%3],.9),Math.cos(w)*r,.78+zuf(i+9)*.85,Math.sin(w)*r,p);b.scale.set(.55,.18,1.1);b.rotation.set(zuf(i+2)-.5,w,.5*(zuf(i+4)-.5))}}
+pflanze(9.2,-6.2,1.2);pflanze(9.1,5.9);pflanze(3,-6.3,.9);pflanze(-3,-6.3,.9);pflanze(-9.2,6);
+for(const z of[-3.2,1.8]){const g=gruppe(9.7,0,z);box(.5,2.5,.08,0x7a4f32,0,1.25,-1.2,g);box(.5,2.5,.08,0x7a4f32,0,1.25,1.2,g);for(let r=0;r<4;r++){box(.5,.07,2.4,0x8a5c3a,0,.1+r*.78,0,g);if(r<3){let pz=-1.08;for(let k=0;pz<1;k++){const b=.08+zuf(k+r*30+z)*.09,h=.4+zuf(k*3+r)*.25;box(.32,h,b,[0xc8554f,0xe0b04a,0x3f8f8a,0x5570b8,0xd9d0bd][(k+r*2)%5],-.02,.14+r*.78+h/2,pz+b/2,g);pz+=b+.015}}}}
+rund(.3,1.25,M(0xe9eef3,.4),9.3,.63,-4.9);rund(.27,.55,M(0x7cc6ef,.15,.1),9.3,1.53,-4.9);
+// Pausenecke: gepolsterte Bank, Stehtisch, Kaffeemaschine
+box(1.15,.3,9.4,0x6e4a30,-9.35,.28,0);for(let k=-3;k<3.5;k++){box(1.08,.2,1.4,M(0x2f6f73,.95),-9.3,.51,k*1.45+.72);box(.28,.85,1.4,M(0x35797d,.95),-9.82,1.02,k*1.45+.72)}
+const theke=gruppe(-9.35,0,-5.7);box(1.1,1,1.5,0x7a5236,0,.5,0,theke);box(1.2,.08,1.6,M(0xded8cc,.3),0,1.04,0,theke);box(.7,.75,.6,M(0xb9bec6,.3,.8),-.1,1.45,0,theke);box(.1,.3,.4,M(0x14161c,.2),.28,1.55,0,theke);rund(.05,.14,M(0x444b55,.3,.8),.3,1.32,0,theke);rund(.08,.15,0xf5f2ea,.3,1.16,0,theke);rund(.02,.02,M(0x5ee0a0,.3),.34,1.73,.12,theke);for(let i=0;i<3;i++)rund(.08,.16,0xf5f2ea,.25,1.16,.35+i*.17,theke);
+const dampf=[0,1,2,3,4].map(i=>{const d=kugel(.06,new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.3}),-9.05,1.3,-5.7);d.castShadow=false;return d});
+box(2.2,.7,.08,0xf7f6f2,0,.95,6.5);for(let k=0;k<5;k++)box(.26,.14+k*.1,.1,0x4f7fe0,-.7+k*.35,.72+k*.05,6.54);for(const a of[-.9,.9])box(.08,.62,.08,0x555b6e,a,.31,6.5);
+// Teppiche
+const teppich=(x,z,b,t,f)=>{const n=box(b,.03,t,M(f,1),x,.015,z);n.castShadow=false};
+for(const x of[-6,0,6]){teppich(x,-2.5,3.8,3.4,0x56608f);teppich(x,3,3.8,3.4,0x7d5a78)}
+// Menschen
+function mensch(hemd,haar,haut,lang,brille){const g=gruppe(0,0,0);g.scale.setScalar(1.22);const huefte=gruppe(0,.99,0,g),hose=M(0x34405e,.9),h=M(haut,.65),st=M(hemd,.85);
+ const beine=[-.13,.13].map(a=>{const p=gruppe(a,0,0,huefte);rund(.11,.45,hose,0,-.22,0,p,.085);const knie=gruppe(0,-.45,0,p);kugel(.087,hose,0,0,0,knie);rund(.085,.46,hose,0,-.23,0,knie,.062);const fuss=box(.13,.09,.27,M(0x201c1c,.5),0,-.48,.06,knie);return{p,knie,fuss}});
+ const rumpf=gruppe(0,0,0,huefte);const b=rund(.19,.2,hose,0,.03,0,rumpf,.18);b.scale.z=.72;const t=rund(.27,.5,st,0,.36,0,rumpf,.2);t.scale.z=.64;const s=kugel(.27,st,0,.6,0,rumpf);s.scale.set(1,.42,.64);
+ rund(.07,.12,h,0,.74,0,rumpf);const kopf=gruppe(0,.92,0,rumpf);const k=kugel(.18,h,0,0,0,kopf);k.scale.set(.93,1.08,.95);
+ for(const a of[-.062,.062]){kugel(.026,M(0xffffff,.3),a,.02,.158,kopf);kugel(.014,M(0x23201f,.3),a,.02,.181,kopf);box(.07,.014,.02,M(haar,.8),a,.07,.17,kopf)}
+ const nase=kugel(.025,h,0,-.025,.172,kopf);nase.scale.set(.8,1.1,1);box(.07,.012,.012,M(0x8a3f3c,.7),0,-.082,.158,kopf);for(const a of[-.168,.168]){const o=kugel(.035,h,a,0,0,kopf);o.scale.set(.5,1,.8)}
+ const schopf=netz(new THREE.SphereGeometry(.192,24,16,0,6.283,0,1.45),M(haar,.85),0,.025,-.008,kopf);schopf.rotation.x=-.38;
+ if(lang){const l=kugel(.17,M(haar,.85),0,-.08,-.09,kopf);l.scale.set(1.15,1.35,.65)}
+ if(brille){const br=M(0x1a1c22,.3,.5);for(const a of[-.065,.065])netz(new THREE.TorusGeometry(.043,.007,8,20),br,a,.02,.186,kopf);box(.045,.008,.008,br,0,.03,.188,kopf)}
+ const arme=[-.31,.31].map(a=>{const p=gruppe(a,.57,0,rumpf);kugel(.085,st,0,0,0,p);rund(.072,.3,st,0,-.15,0,p,.056);const ell=gruppe(0,-.31,0,p);kugel(.056,st,0,0,0,ell);rund(.052,.27,h,0,-.14,0,ell,.038);const hand=kugel(.055,h,0,-.31,0,ell);hand.scale.set(.85,1.15,.6);return{p,ell}});
+ return{g,huefte,beine,rumpf,kopf,arme}}
+function schirmtextur(i){const c=document.createElement('canvas');c.width=256;c.height=150;const t=new THREE.CanvasTexture(c);return{c:c.getContext('2d'),t}}
+function male(sch,i,z,t){const x=sch.c;x.fillStyle=z==='fehler'?'#4a1219':z==='arbeit'?'#10172b':'#0b0d13';x.fillRect(0,0,256,150);
+ if(z==='arbeit'){x.fillStyle='#ffcb47';x.fillRect(10,9,90,9);for(let k=0;k<9;k++){const b=40+zuf(k+Math.floor(t*2)+i*7)*180;x.fillStyle=['#69c6ff','#7eeec0','#c9b4ff'][(k+i)%3];x.fillRect(10+(k%3)*8,28+k*13,Math.min(b,236-(k%3)*8),6)}}
+ if(z==='fehler'){x.fillStyle='#ff6474';x.font='bold 84px sans-serif';x.textAlign='center';x.fillText('!',128,105)}sch.t.needsUpdate=true}
 const leute=[
- ['Forscher','sucht virale Trends',0x3b82f6,0x4a2f1d,-6,-3],
- ['Autorin','schreibt das Skript',0xa855f7,0xc7461f,0,-3],
- ['Prüfer','checkt die Fakten',0x10b981,0x222222,6,-3],
- ['Sprecher','vertont den Text',0xf59e0b,0xf1c75b,-6,2.5],
- ['Cutterin','baut das Video',0xef4466,0x2c1a10,0,2.5],
- ['Planer','plant den Upload',0x14b8c4,0x8d8d99,6,2.5]].map(([name,tut,hemd,haar,x,z],i)=>{
+ ['Forscher','sucht virale Trends',0x3b74d9,0x3d2616,0xe8b48c,false,true,-6,-3],
+ ['Autorin','schreibt das Skript',0x9455d9,0x8a3a1c,0xf2c5a0,true,false,0,-3],
+ ['Prüfer','checkt die Fakten',0x1f9e76,0x17130f,0x9c6440,false,true,6,-3],
+ ['Sprecher','vertont den Text',0xd98a1f,0xcfa254,0xf0bd95,false,false,-6,2.5],
+ ['Cutterin','baut das Video',0xd2455f,0x1d120c,0xc98f66,true,false,0,2.5],
+ ['Planer','plant den Upload',0x1f9bad,0x77777f,0xe6b18a,false,false,6,2.5]].map(([name,tut,hemd,haar,haut,lang,brille,x,z],i)=>{
  // Arbeitsplatz
- box(2.6,.15,1.2,0xf2e6d0,x,1,z);for(const a of[-1.2,1.2])for(const b of[-.5,.5])box(.12,1,.12,0x555b6e,x+a,.5,z+b);
- box(1.3,.8,.08,0x22252f,x,1.65,z-.3);const schirm=new THREE.Mesh(new THREE.PlaneGeometry(1.18,.68),new THREE.MeshBasicMaterial({color:0x111522}));schirm.position.set(x,1.65,z-.255);S.add(schirm);
- box(.1,.25,.1,0x22252f,x,1.17,z-.3);box(.9,.05,.3,0x3a3f52,x,1.1,z+.2);rund(.1,.2,hemd,x+1,1.18,z+.1);
- box(.8,.12,.8,0x343a52,x,.65,z+1.15);box(.8,.9,.12,0x343a52,x,1.05,z+1.6);rund(.08,.6,0x222222,x,.33,z+1.15);
- if(i==3){rund(.14,.3,0x222222,x-.8,1.5,z);rund(.03,.4,0x555555,x-.8,1.25,z)}
- const g=new THREE.Group();S.add(g);
- const beine=[-.17,.17].map(a=>{const p=new THREE.Group();p.position.set(a,.7,0);g.add(p);box(.24,.7,.26,0x2f3550,0,-.35,0,p);return p});
- box(.7,.75,.42,hemd,0,1.08,0,g);
- const arme=[-.46,.46].map(a=>{const p=new THREE.Group();p.position.set(a,1.38,0);g.add(p);box(.18,.6,.2,hemd,0,-.25,0,p);box(.18,.16,.2,0xf1c29b,0,-.62,0,p);return p});
- box(.6,.56,.55,0xf1c29b,0,1.76,0,g);box(.66,.2,.62,haar,0,2.1,0,g);box(.66,.45,.14,haar,0,1.88,-.27,g);
- for(const a of[-.13,.13])box(.08,.1,.02,0x1b1b22,a,1.78,.285,g);
- if(i==3){box(.76,.08,.1,0x111111,0,2.22,0,g);for(const a of[-.36,.36])box(.12,.26,.26,0x111111,a,1.78,0,g)}
- const zeichen=new THREE.Group();g.add(zeichen);box(.16,.5,.16,0xff3b4e,0,2.95,0,zeichen);box(.16,.16,.16,0xff3b4e,0,2.55,0,zeichen);
+ box(2.6,.09,1.25,M(0xe9ddc6,.45),x,1.04,z);for(const a of[-1.18,1.18])for(const b of[-.5,.5])rund(.045,1,M(0x3c4150,.35,.7),x+a,.5,z+b);box(.6,.8,1,M(0xd5c9b2,.6),x-.95,.6,z);
+ box(1.32,.8,.06,M(0x15171e,.3,.4),x,1.74,z-.32);const schirm=schirmtextur(i);netz(new THREE.PlaneGeometry(1.24,.72),new THREE.MeshBasicMaterial({map:schirm.t}),x,1.74,z-.287);box(.09,.28,.05,M(0x3c4150,.3,.8),x,1.22,z-.35);box(.45,.025,.26,M(0x3c4150,.3,.8),x,1.095,z-.34);
+ box(.8,.035,.27,M(0x2b2f3b,.5),x,1.103,z+.28);for(let r=0;r<3;r++)for(let k=0;k<11;k++)box(.052,.012,.055,0xaab0c0,x-.32+k*.064,1.125,z+.21+r*.07);const maus=kugel(.06,M(0x2b2f3b,.3),x+.62,1.11,z+.3);maus.scale.set(.8,.45,1.2);
+ rund(.08,.17,hemd,x+1,1.17,z+.05);netz(new THREE.TorusGeometry(.055,.016,8,16),M(hemd),x+1.09,1.17,z+.05);box(.36,.06,.48,0xf4f1ea,x-.95,1.11,z+.2).rotation.y=.2;rund(.11,.04,M(0x333844,.4,.6),x-1,1.105,z-.3);rund(.02,.5,M(0x333844,.4,.6),x-1,1.35,z-.3);rund(.13,.16,M(0xffcb47,.5),x-.9,1.6,z-.25,S,.19);
+ // Bürostuhl
+ const cz=z+1.05,leder=M(0x262b3c,.6);box(.72,.11,.68,leder,x,.54,cz);box(.66,.8,.1,leder,x,1.12,cz+.4);rund(.05,.4,M(0x8b919f,.3,.8),x,.29,cz);for(let k=0;k<5;k++){const w=k*1.2566;const a=box(.4,.05,.07,M(0x3c4150,.4,.6),x+Math.cos(w)*.2,.1,cz+Math.sin(w)*.2);a.rotation.y=-w;kugel(.05,0x15171e,x+Math.cos(w)*.4,.05,cz+Math.sin(w)*.4)}
+ if(i==3){rund(.09,.24,M(0x2a2d36,.3,.7),x-.6,1.5,z+.15);rund(.02,.4,M(0x555b6e,.3,.8),x-.6,1.25,z+.15)}
+ const m=mensch(hemd,haar,haut,lang,brille);
+ if(i==3){const kh=M(0x14161c,.4);netz(new THREE.TorusGeometry(.2,.025,8,24,3.1416),kh,0,.02,0,m.kopf);for(const a of[-.2,.2])box(.07,.13,.11,kh,a,0,0,m.kopf)}
+ const tasse=gruppe(0,-.33,.06,m.arme[1].ell);rund(.055,.11,0xf5f2ea,0,0,0,tasse);rund(.046,.01,0x4a2a15,0,.056,0,tasse);
+ const zeichen=gruppe(0,2.3,0,m.g);rund(.07,.3,M(0xff4556,.4),0,.12,0,zeichen,.04);kugel(.065,M(0xff4556,.4),0,-.14,0,zeichen);
  const schild=document.createElement('div');schild.className='schild';welt.appendChild(schild);
- const sitz=new THREE.Vector3(x,0,z+1.15),gang=new THREE.Vector3(x+1.9,0,z+1.6);
- const tasse=new THREE.Group();arme[1].add(tasse);rund(.11,.22,0xffffff,0,-.68,.14,tasse);rund(.09,.02,0x5b3418,0,-.56,.14,tasse);
- // Weg vom Schreibtisch zur Bank, immer durch den freien Mittelgang
- const bz=-3.6+i*1.45,route=[sitz,gang,new THREE.Vector3(gang.x,0,.3),new THREE.Vector3(-8.2,0,.3),new THREE.Vector3(-8.2,0,bz),new THREE.Vector3(-9.3,0,bz)];
- const laenge=route.slice(1).reduce((l,v,k)=>l+v.distanceTo(route[k]),0);
- g.position.copy(route[5]);return{name,tut,g,beine,arme,schirm,zeichen,schild,tasse,sitz,route,laenge,d:laenge}});
+ const bz=-3.5+i*1.45,route=[V(x,0,cz),V(x+1.75,0,cz+.15),V(x+1.75,0,.25),V(-8,0,.25),V(-8,0,bz),V(-9.22,0,bz)];
+ const laenge=route.slice(1).reduce((l,v,k)=>l+v.distanceTo(route[k]),0);m.g.position.copy(route[5]);
+ return{...m,name,tut,schirm,zeichen,schild,tasse,route,laenge,d:laenge,z:'frei',info:''}});
 // Ablauf: Demo oder echter Stand aus GitHub
 const REPO='Timoshbr/ki-videos';
 let token='',zeit=0,aktiv=0,fertig=0,fehler=false;
@@ -90,7 +117,7 @@ try{token=localStorage.getItem('kiToken')||''}catch(e){}
 const setze=(i,z,text)=>{leute[i].z=z;leute[i].info=text};
 const knopf=document.getElementById('knopf'),stand=document.getElementById('stand'),dialog=document.getElementById('dialog');
 knopf.onclick=()=>{fehler=!fehler;knopf.textContent=fehler?'Fehler beheben':'Fehler vorspielen'};
-function demo(dt){const p=leute[aktiv];if(!fehler&&p.g.position.distanceTo(p.sitz)<.1&&(zeit+=dt)>7){zeit=0;aktiv=(aktiv+1)%6;if(!aktiv)fertig++}
+function demo(dt){const p=leute[aktiv];if(!fehler&&p.d<.01&&(zeit+=dt)>7){zeit=0;aktiv=(aktiv+1)%6;if(!aktiv)fertig++}
  leute.forEach((p,i)=>setze(i,i==aktiv?(fehler?'fehler':'arbeit'):'frei',i==aktiv?p.tut:''));
  meld.textContent=fehler?`⚠ Schritt „${leute[aktiv].tut}“ ist fehlgeschlagen. (Demo)`:`Demo: ${leute[aktiv].name} ${leute[aktiv].tut}. Fertige Demo-Videos: ${fertig}`}
 // Welche Figuren gehören zu welchem Programm
@@ -114,45 +141,88 @@ async function pruefe(){clearTimeout(timer);const meine=++runde;let laeuft=false
     else if(neu[i].z!=='arbeit')neu[i]={z:'fehler',info:'Fehler am '+uhr(r.updated_at)}}
    texte.push(an?`Läuft gerade: ${n}`:`⚠ Letzter Lauf „${n}“ ist fehlgeschlagen`)}
   if(meine!==runde)return;
+  melde(runs);
   neu[5]={z:'frei',info:'Upload noch nicht eingebaut'};neu.forEach((x,i)=>setze(i,x.z,x.info));
   meld.textContent=texte.join(' · ')||'Gerade läuft nichts. Alle warten auf den nächsten Start.';
-  stand.textContent='Echter Stand von '+new Date().toLocaleTimeString('de-DE')+' · ziehen = drehen'}
+  stand.textContent='Echter Stand von '+new Date().toLocaleTimeString('de-DE')+' · ziehen = drehen, Doppelklick = näher ran'}
  catch(e){if(meine!==runde)return;stand.textContent='Keine Verbindung';meld.textContent=['401','403','404'].includes(e.message)?'GitHub lehnt das Token ab. Prüfe Repository und Berechtigung „Actions: Read“.':'GitHub ist gerade nicht erreichbar, neuer Versuch folgt.';leute.forEach((p,i)=>setze(i,'frei','unbekannt'))}
  timer=setTimeout(pruefe,laeuft?10000:30000)}
-function modus(){const live=!!token;knopf.hidden=live;document.getElementById('verbinden').textContent=live?'Trennen':'Mit GitHub verbinden';
- if(live){leute.forEach((p,i)=>setze(i,'frei','wird geladen'));pruefe()}else{clearTimeout(timer);runde++;stand.textContent='Demo-Ablauf · ziehen = drehen'}}
+function modus(){const live=!!token;letzte=null;if(offen)zeigeTafel();knopf.hidden=live;document.getElementById('verbinden').textContent=live?'Trennen':'Mit GitHub verbinden';
+ if(live){leute.forEach((p,i)=>setze(i,'frei','wird geladen'));pruefe()}else{clearTimeout(timer);runde++;stand.textContent='Demo-Ablauf · ziehen = drehen, Doppelklick = näher ran'}}
 document.getElementById('verbinden').onclick=()=>{if(token){token='';try{localStorage.removeItem('kiToken')}catch(e){}modus()}else{dialog.hidden=false;document.getElementById('token').focus()}};
 document.getElementById('zu').onclick=()=>dialog.hidden=true;
 dialog.onsubmit=e=>{e.preventDefault();token=document.getElementById('token').value.trim();document.getElementById('token').value='';dialog.hidden=true;try{localStorage.setItem('kiToken',token)}catch(e){}modus()};
+const misch=(o,ziel,dt)=>o+(ziel-o)*Math.min(1,dt*9);
 function schritt(dt,t){
  if(!token)demo(dt);
+ dampf.forEach((d,i)=>{const p=(t*.35+i/5)%1;d.position.set(-9.05+Math.sin(p*9+i)*.05,1.28+p*.8,-5.7);d.material.opacity=.3*(1-p);d.scale.setScalar(.6+p*1.6)});
  leute.forEach((p,i)=>{const frei=p.z==='frei',a=p.g.position,ziel=frei?p.laenge:0,alt=p.d;
-  p.d=ziel>p.d?Math.min(ziel,p.d+dt*6):Math.max(ziel,p.d-dt*6);
-  const geht=p.d!==alt,vor=p.d>alt;
-  let rest=p.d,k=0;while(k<p.route.length-2&&rest>p.route[k].distanceTo(p.route[k+1])){rest-=p.route[k].distanceTo(p.route[k+1]);k++}
-  const von=p.route[k],nach=p.route[k+1];a.lerpVectors(von,nach,Math.min(1,rest/von.distanceTo(nach)));
-  if(geht)p.g.rotation.y=Math.atan2((nach.x-von.x)*(vor?1:-1),(nach.z-von.z)*(vor?1:-1));
-  const bank=!geht&&frei,tisch=!geht&&!frei,tippt=p.z==='arbeit'&&tisch,panik=p.z==='fehler';
-  if(tisch)p.g.rotation.y=Math.PI;if(bank)p.g.rotation.y=Math.PI/2;
-  const schluck=bank?Math.pow(Math.max(0,Math.sin(t*1.1+i*2.1)),6):0;
-  p.tasse.visible=bank;
-  p.beine.forEach((b,k)=>b.rotation.x=geht?Math.sin(t*12+k*Math.PI)*.7:-1.4);
-  p.arme.forEach((r,k)=>r.rotation.x=geht?Math.sin(t*12+(1-k)*Math.PI)*.6:tippt?-1.25+Math.sin(t*18+k*3)*.15:panik?-2.8+Math.sin(t*9+k)*.3:bank&&k?-.9-schluck*1.35:-.7);
-  p.schirm.material.color.setHex(panik?0xff3b4e:tippt?[0x66c7ff,0x7ef0c0,0xffd23f][Math.floor(t*3+i)%3]:0x111522);
-  p.zeichen.visible=panik;p.zeichen.position.y=Math.sin(t*6)*.1;
-  p.schild.className='schild'+(panik?' weh':frei?'':' an');
-  const text=bank?`☕ ${p.name}`:`<b>${p.name}</b><br>${panik?'⚠ '+(p.info.startsWith('Fehler')?p.info:'Fehler!'):tippt?p.info:frei?'macht Pause':'geht an die Arbeit'}`;
+  p.d=ziel>p.d?Math.min(ziel,p.d+dt*4.5):Math.max(ziel,p.d-dt*4.5);
+  const geht=p.d!==alt,vor=p.d>alt;let r=p.d,k=0;while(k<p.route.length-2&&r>p.route[k].distanceTo(p.route[k+1])){r-=p.route[k].distanceTo(p.route[k+1]);k++}
+  const von=p.route[k],nach=p.route[k+1];a.lerpVectors(von,nach,Math.min(1,r/von.distanceTo(nach)));
+  const bank=!geht&&frei,tisch=!geht&&!frei,tippt=p.z==='arbeit'&&tisch,panik=p.z==='fehler'&&tisch,sitzt=bank||tisch;
+  if(geht)p.g.rotation.y=Math.atan2((nach.x-von.x)*(vor?1:-1),(nach.z-von.z)*(vor?1:-1));if(tisch)p.g.rotation.y=Math.PI;if(bank)p.g.rotation.y=Math.PI/2+(i%2?.18:-.18);
+  p.huefte.position.y=sitzt?(bank?.62:.60):.99+(geht?Math.abs(Math.sin(t*9))*.035:0);
+  const ueber=bank&&i%3===1;
+  p.beine.forEach((b,n)=>{const s=Math.sin(t*9+n*Math.PI);b.p.rotation.x=geht?s*.6:sitzt?-1.5-(ueber&&n?.28:0):0;b.knie.rotation.x=geht?Math.max(0,-Math.cos(t*9+n*Math.PI))*1.0:sitzt?1.5+(bank&&!ueber?(n?-.12:.1):0):0;b.p.rotation.z=sitzt?(n?.07:-.07):0});
+  p.rumpf.rotation.x=misch(p.rumpf.rotation.x,tippt?.1:bank?-.16:0,dt);p.rumpf.scale.y=1+Math.sin(t*1.8+i)*.008;
+  const schluck=bank?Math.pow(Math.max(0,Math.sin(t*.8+i*1.9)),10):0;p.tasse.visible=bank;
+  p.arme.forEach((arm,n)=>{const s=Math.sin(t*9+(1-n)*Math.PI);let o=0,e=-.1,q=n?.06:-.06;
+   if(geht){o=s*.55;e=-.35}else if(tippt){o=-.5;e=-1.12+Math.sin(t*15+n*3+i)*.07;q=n?-.1:.1}else if(panik){o=-2.5+Math.sin(t*7+n)*.25;e=-1.4;q=n?.5:-.5}
+   else if(bank&&n){o=-.25-schluck*.75;e=-1.15-schluck*1.05;q=-.05-schluck*.15}else if(bank){o=-.35;e=-.7;q=.05}else{o=-.4;e=-.9}
+   arm.p.rotation.x=misch(arm.p.rotation.x,o,dt);arm.p.rotation.z=q;arm.ell.rotation.x=misch(arm.ell.rotation.x,e,dt)});
+  p.tasse.rotation.x=-(p.arme[1].p.rotation.x+p.arme[1].ell.rotation.x+p.rumpf.rotation.x)-schluck*.5;
+  p.kopf.rotation.y=misch(p.kopf.rotation.y,bank?Math.sin(t*.35+i*2)*.6:0,dt);p.kopf.rotation.x=misch(p.kopf.rotation.x,tippt?.12:-schluck*.3,dt);
+  if(Math.floor(t*6+i)!==p.bildnr){p.bildnr=Math.floor(t*6+i);male(p.schirm,i,p.z==='fehler'?'fehler':tippt?'arbeit':'aus',t)}
+  p.zeichen.visible=p.z==='fehler';p.zeichen.position.y=2.15+Math.sin(t*5)*.07;
+  p.schild.className='schild'+(p.z==='fehler'?' weh':frei?'':' an');
+  const text=bank?`☕ ${p.name}`:`<b>${p.name}</b><br>${p.z==='fehler'?'⚠ '+(p.info.startsWith('Fehler')?p.info:'Fehler!'):tippt?p.info:frei?'macht Pause':'geht an die Arbeit'}`;
   if(p.schild.innerHTML!==text)p.schild.innerHTML=text})}
+// Seitenleiste: Auswahl und Ergebnisse
+const tafel=document.getElementById('tafel'),inhalt=document.getElementById('inhalt'),hinweis=document.getElementById('hinweis');
+let offen=false,reiter=1,letzte=null,tafelUhr,videoUrl='';
+const sicher=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const link=(u,t)=>/^https:\/\//.test(u)?`<a href="${sicher(u)}" target="_blank" rel="noopener">${t}</a>`:'';
+const zahl=n=>n==null?'–':Number(n).toLocaleString('de-DE');
+async function datei(pfad,ref,art){const r=await fetch(`https://api.github.com/repos/${REPO}/contents/${pfad}${ref?'?ref='+ref:''}`,{headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github.raw+json'},cache:'no-store'});if(!r.ok)throw new Error(r.status);return art==='blob'?r.blob():r.text()}
+function ausSocial(md){const liste=[];let netzwerk='';for(const block of md.split(/\n(?=\*\*@|## )/)){const kopf=block.match(/^## (\w+)/);if(kopf){netzwerk=kopf[1];continue}
+ const w=block.match(/^\*\*(@[^*]+)\*\* — "([\s\S]*?)"\n\s+(\S+) views \(([\d.]+)x[^)]*\) · (\S+) followers(?: · (\d+s))? · posted (\S+)\s+(https:\S+)/);if(!w)continue;
+ const idee=block.match(/_concept\*\*: (.+)/);liste.push({netz:netzwerk,konto:w[1],titel:w[2],aufrufe:w[3],faktor:w[4],follower:w[5],dauer:w[6],datum:w[7].split('-').reverse().join('.'),url:w[8],idee:idee?idee[1]:''})}return liste}
+function karte(v,wahl){const zahlen=v.netz==='YouTube'?`<span>👁 ${zahl(v.aufrufe)} Aufrufe</span><span>❤ ${zahl(v.likes)}</span><span>💬 ${zahl(v.kommentare)}</span><span>📈 ${zahl(v.pro_stunde)}/Stunde</span>`:`<span>👁 ${sicher(v.aufrufe)} Aufrufe</span><span>👥 ${sicher(v.follower)} Follower</span><span>🚀 ${sicher(v.faktor)}-fach über normal</span>`;
+ return `<div class="karte${wahl?' wahl':''}">${wahl?'<b>✅ Vorbild für das aktuelle Skript</b><br>':''}<b>${sicher(v.netz)} · ${sicher(v.konto)}</b><div>${sicher(v.titel).slice(0,160)}</div><div class="zahlen">${zahlen}</div>${v.idee?`<div class="leise">${sicher(v.idee)}</div>`:''}<div class="leise">${sicher([v.datum,v.dauer].filter(Boolean).join(' · '))} ${link(v.url,'Video ansehen')}</div></div>`}
+async function neuestesSkript(){const namen=JSON.parse(await datei('skripte')).map(f=>f.name).filter(n=>n.endsWith('.json')).sort();return{name:namen.at(-1),s:JSON.parse(await datei('skripte/'+namen.at(-1)))}}
+async function zeigeTafel(){clearTimeout(tafelUhr);document.getElementById('t1').setAttribute('aria-selected',reiter===1);document.getElementById('t2').setAttribute('aria-selected',reiter===2);
+ if(!token){inhalt.innerHTML='<p>Verbinde zuerst unten rechts mit GitHub. Dann erscheinen hier deine echten Daten.</p>';return}
+ const oben=inhalt.scrollTop,nr=reiter;if(!inhalt.dataset.r||inhalt.dataset.r!=nr)inhalt.innerHTML='<p>Lädt …</p>';
+ try{let h='';const skript=await neuestesSkript().catch(e=>{if(e.message==='404')return null;throw e}),vor=skript?.s.vorbilder||[];
+  if(nr===1){const social=await datei('social.md').then(ausSocial).catch(()=>[]);
+   const yt=await datei('daten/trends.json').then(x=>JSON.parse(x).shorts.map(v=>({...v,netz:'YouTube',konto:v.kanal,url:v.link}))).catch(()=>[]);
+   const alle=[...social,...yt];alle.sort((a,b)=>vor.includes(b.url)-vor.includes(a.url));
+   h=`<p class="leise">${social.length} Videos von TikTok und Instagram, ${yt.length} von YouTube. Likes, Kommentare und Geteilt liefert die TikTok-/Instagram-Suche nicht, „Geteilt“ gibt auch YouTube nicht her.</p>`+(alle.map(v=>karte(v,vor.includes(v.url))).join('')||'<p>Noch keine Daten. Sie erscheinen nach dem nächsten Suchlauf.</p>')}
+  else{h='<h2>Neuestes Skript</h2>';if(skript){const s=skript.s;h+=`<div class="karte"><b>${sicher(s.titel)}</b><div class="leise">${sicher(skript.name.replace('.json',''))} · ${s.szenen.length} Szenen</div><p>${sicher(s.warum)}</p><ol>${s.szenen.map(z=>`<li>${sicher(z.sprechtext)}</li>`).join('')}</ol></div>`}else h+='<p>Noch kein Skript.</p>';
+   h+='<h2>Letztes Video</h2><div class="karte" id="vid"><button id="laden">▶ Video hier abspielen</button></div><h2>Letzte Läufe</h2>';
+   const runs=(await hole('/actions/runs?per_page=12')).workflow_runs;h+=runs.map(r=>`<div class="karte">${r.status!=='completed'?'⏳ läuft':r.conclusion==='success'?'✅ fertig':'⚠ '+sicher(r.conclusion)} · <b>${sicher(r.name)}</b><div class="leise">${uhr(r.updated_at)} · ${link(r.html_url,'Protokoll auf GitHub')}</div></div>`).join('')}
+  if(nr!==reiter)return;if(nr===2&&videoUrl&&inhalt.querySelector('video'))return;inhalt.innerHTML=h;inhalt.dataset.r=nr;inhalt.scrollTop=oben;
+  const l=document.getElementById('laden');if(l)l.onclick=async()=>{l.textContent='Lädt …';try{const b=await datei('video.mp4','ausgabe','blob');URL.revokeObjectURL(videoUrl);videoUrl=URL.createObjectURL(new Blob([b],{type:'video/mp4'}));document.getElementById('vid').innerHTML=`<video controls src="${videoUrl}"></video>`}catch(e){l.textContent='Video konnte nicht geladen werden'}}}
+ catch(e){inhalt.innerHTML=['401','403','404'].includes(e.message)?'<p>Deinem Token fehlt eine Berechtigung. Öffne auf GitHub dein Token <b>KI-Büro</b> und füge <b>Contents: Read-only</b> hinzu. Das Token selbst bleibt gleich.</p>':'<p>Daten gerade nicht erreichbar.</p>'}
+ if(offen)tafelUhr=setTimeout(zeigeTafel,60000)}
+function klapp(an){offen=an;tafel.hidden=!an;document.getElementById('klappe').setAttribute('aria-expanded',an);if(an)zeigeTafel();else clearTimeout(tafelUhr)}
+document.getElementById('klappe').onclick=()=>klapp(!offen);document.getElementById('weg').onclick=()=>klapp(false);
+for(const n of[1,2])document.getElementById('t'+n).onclick=()=>{reiter=n;inhalt.scrollTop=0;zeigeTafel()};
+function melde(runs){const jetzt=new Set(runs.filter(r=>r.status!=='completed').map(r=>r.id));
+ if(letzte){const f=runs.find(r=>letzte.has(r.id)&&r.status==='completed');if(f){hinweis.textContent=(f.conclusion==='success'?'✅ Fertig: ':'⚠ Fehlgeschlagen: ')+f.name;hinweis.hidden=false;setTimeout(()=>hinweis.hidden=true,8000);if(offen)zeigeTafel()}}letzte=jetzt}
 // Kamera
-let winkel=.0,hoehe=.85,nah=1,druck=null;
+let winkel=.0,hoehe=.78,nah=1,druck=null;
 welt.onpointerdown=e=>{druck=[e.clientX,e.clientY];welt.setPointerCapture(e.pointerId)};welt.onpointerup=()=>druck=null;
-welt.onpointermove=e=>{if(!druck)return;winkel=Math.max(-.9,Math.min(1.2,winkel-(e.clientX-druck[0])*.006));hoehe=Math.max(.45,Math.min(1.4,hoehe+(e.clientY-druck[1])*.004));druck=[e.clientX,e.clientY]};
-welt.addEventListener('wheel',e=>{e.preventDefault();nah=Math.max(.6,Math.min(1.6,nah+e.deltaY*.001))},{passive:false});
+welt.onpointermove=e=>{if(!druck)return;winkel=Math.max(-.6,Math.min(1.2,winkel-(e.clientX-druck[0])*.006));hoehe=Math.max(.42,Math.min(1.35,hoehe+(e.clientY-druck[1])*.004));druck=[e.clientX,e.clientY]};
+welt.addEventListener('wheel',e=>{e.preventDefault();nah=Math.max(.4,Math.min(1.6,nah+e.deltaY*.001))},{passive:false});
 function groesse(){R.setSize(welt.clientWidth,welt.clientHeight);K.aspect=welt.clientWidth/welt.clientHeight;K.updateProjectionMatrix()}new ResizeObserver(groesse).observe(welt);
-const v=new THREE.Vector3();let alt=0;
+const v=new THREE.Vector3();let zuvor=0;
+const fokus=V(0,.4,0),fokusZiel=V(0,.4,0),strahl=new THREE.Raycaster(),ebene=new THREE.Plane(V(0,1,0),-.6);let nahDran=false;
+welt.ondblclick=e=>{nahDran=!nahDran;if(nahDran){const r=welt.getBoundingClientRect();strahl.setFromCamera({x:(e.clientX-r.left)/r.width*2-1,y:1-(e.clientY-r.top)/r.height*2},K);if(strahl.ray.intersectPlane(ebene,fokusZiel))nah=.45}else{fokusZiel.set(0,.4,0);nah=1}};
 modus();
-R.setAnimationLoop(ms=>{const dt=Math.min(.05,(ms-alt)/1000);alt=ms;schritt(dt,ms/1000);
- const d=Math.max(29,37/K.aspect)*nah;K.position.set(Math.sin(winkel)*Math.cos(hoehe)*d,Math.sin(hoehe)*d,Math.cos(winkel)*Math.cos(hoehe)*d);K.lookAt(0,0,0);K.updateMatrixWorld();
- for(const p of leute){v.copy(p.g.position);v.y=2.7;v.project(K);p.schild.style.left=(v.x+1)/2*welt.clientWidth+'px';p.schild.style.top=(1-v.y)/2*welt.clientHeight+'px'}
+R.setAnimationLoop(ms=>{const dt=Math.min(.05,(ms-zuvor)/1000);zuvor=ms;schritt(dt,ms/1000);
+ const d=Math.max(29,42/K.aspect)*nah;K.position.set(Math.sin(winkel)*Math.cos(hoehe)*d,Math.sin(hoehe)*d,Math.cos(winkel)*Math.cos(hoehe)*d);fokus.lerp(fokusZiel,.12);K.position.add(fokus);K.lookAt(fokus);K.updateMatrixWorld();
+ for(const p of leute){v.copy(p.g.position);v.y=p.d>p.laenge-.1?2.05:2.4;v.project(K);p.schild.style.left=(v.x+1)/2*welt.clientWidth+'px';p.schild.style.top=(1-v.y)/2*welt.clientHeight+'px'}
  R.render(S,K)});
 </script>

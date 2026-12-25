@@ -59,6 +59,7 @@ def shorts(jetzt):
         stunden = max((jetzt - start).total_seconds() / 3600, 1)
         aufrufe = int(v["statistics"].get("viewCount", 0))
         videos.append({"titel": v["snippet"]["title"], "kanal": v["snippet"]["channelTitle"],
+                       "likes": v["statistics"].get("likeCount"), "kommentare": v["statistics"].get("commentCount"),
                        "aufrufe": aufrufe, "pro_stunde": round(aufrufe / stunden),
                        "link": "https://www.youtube.com/shorts/" + v["id"]})
     return sorted(videos, key=lambda x: x["pro_stunde"], reverse=True)[:20]
@@ -122,6 +123,9 @@ def main():
         except Exception as fehler:  # eine Quelle darf ausfallen, ohne die andere zu stoppen
             daten["fehler"].append(f"{name}: {type(fehler).__name__} {getattr(fehler, 'code', '')}")
     with open("trends.json", "w", encoding="utf-8") as datei:
+        json.dump(daten, datei, ensure_ascii=False, indent=2)
+    os.makedirs("daten", exist_ok=True)
+    with open("daten/trends.json", "w", encoding="utf-8") as datei:
         json.dump(daten, datei, ensure_ascii=False, indent=2)
     text = bericht(daten)
     print(text)

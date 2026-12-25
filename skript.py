@@ -25,7 +25,8 @@ Wähle die beste Idee und schreibe ein komplett eigenes Skript. Übernimm nur Th
 Keine Politik, keine realen Personen, keine Marken, keine Gesundheits- oder Finanztipps, keine Zusammenschnitte fremder Clips.
 Nur Fakten, bei denen du sicher bist. Kurze, natürliche Sätze. Zahlen ausschreiben.
 Antworte als JSON: {"thema": str, "warum": str, "titel": str, "beschreibung": str, "hashtags": [str],
-"szenen": [{"sprechtext": str, "bild": str}], "zu_pruefen": [str]}
+"szenen": [{"sprechtext": str, "bild": str}], "zu_pruefen": [str], "vorbilder": [str]}
+"vorbilder" sind die Links aus den Trenddaten, deren Idee oder Format du aufgegriffen hast, sonst eine leere Liste.
 "bild" beschreibt eine selbst animierbare Szene oder Simulation. "zu_pruefen" listet jede Tatsachenbehauptung."""
 
 
@@ -71,12 +72,14 @@ def main():
     material = lies("social.md", 12000) + "\n" + lies("trends.json", 8000)
     try:
         s = frage_ki(AUFTRAG + "\n\nTRENDDATEN:\n" + material, MODELL)
+        vorbilder = [u for u in s.get("vorbilder", []) if u in material]
         for _ in range(2):
             s = frage_ki(PRUEFUNG + "\n\nSKRIPT:\n" + json.dumps(s, ensure_ascii=False), PRUEFMODELL)
             if 150 <= woerter(s) <= 200:
                 break
         else:
             raise SystemExit(f"Skript verworfen: {woerter(s)} Wörter.")
+        s["vorbilder"] = vorbilder
     except urllib.error.HTTPError as fehler:
         raise SystemExit(f"Gemini antwortet mit HTTP {fehler.code}: {fehler.read().decode()[:300]}")
     text = [f"# {s['titel']}", "", f"**Thema:** {s['thema']}", f"**Warum:** {s['warum']}", "",
