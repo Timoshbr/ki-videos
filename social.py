@@ -68,8 +68,8 @@ def main():
             "clientInfo": {"name": "trend-recherche", "version": "1"}}})
         sende({"jsonrpc": "2.0", "method": "notifications/initialized"})
         treffer = werkzeug(2, "vidiq_instagram_tiktok_outlier_search", {
-            "query": "physics simulation bouncing ball escape rings, marble race, color territory battle, "
-                     "ball breaking layers, satisfying simulation, Kugel Physik-Simulation",
+            "query": "animierte Videos ohne Kamera: 3D-Animation, Erklär-Animation, Simulation, was passiert wenn, "
+                     "animated explainer, size comparison",
             "audienceQuery": "Culture/Region: any; Global: true; Demographics: viewers 16-35 who like animations;",
             "descriptionLanguage": ["de", "en"], "outlierScoreMin": 3, "viewsMin": 100000, "resultsPerPlatform": 40})
     except urllib.error.HTTPError as fehler:

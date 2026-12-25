@@ -44,7 +44,7 @@ def ist_deutsch(snippet):
 def shorts(jetzt):
     seit = (jetzt - dt.timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M:%SZ")
     gefunden = {}
-    for suche in ("bouncing ball simulation #shorts", "ball escape rings simulation #shorts", "marble race simulation #shorts"):
+    for suche in ("3d animation explained #shorts", "what if animation #shorts", "animation erklärt #shorts"):
         treffer = youtube("search", part="id", type="video", q=suche, videoDuration="short",
                           order="viewCount", publishedAfter=seit, regionCode="DE",
                           relevanceLanguage="de", maxResults=25)
