@@ -47,7 +47,10 @@ def main():
             "clientInfo": {"name": "trend-recherche", "version": "1"}}})
         sende({"jsonrpc": "2.0", "method": "notifications/initialized"})
         treffer = werkzeug(2, "vidiq_instagram_tiktok_outlier_search", {
-            "query": "virale deutsche Kurzvideos mit erstaunlichem Wissen, Erklärungen und Alltagsfragen",
+            "query": "Nischen-Videos ohne Gesicht zum Nachmachen: Wissen, Erklärvideos, Animationen, Simulationen, Vergleiche, Rankings",
+            # Nur kleine und mittlere Accounts, deren Video weit über ihrem Normalwert liegt
+            "followersMin": 500, "followersMax": 100000, "outlierScoreMin": 3, "viewsMin": 50000,
+            "resultsPerPlatform": 15,
             "audienceQuery": "Culture/Region: Germany/German; Global: false; Demographics: German-speaking viewers 16-35;",
             "descriptionLanguage": ["de"]})
     except urllib.error.HTTPError as fehler:

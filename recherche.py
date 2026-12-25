@@ -8,6 +8,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 API = "https://www.googleapis.com/youtube/v3/"
+MAX_ABOS = 100_000
 
 
 def lade(url):
@@ -51,14 +52,21 @@ def shorts(jetzt):
     eintraege = []
     for i in range(0, len(alle), 50):
         eintraege += youtube("videos", part="snippet,statistics", id=",".join(alle[i:i + 50])).get("items", [])
+    abos = {}
+    kanaele = list({v["snippet"]["channelId"] for v in eintraege})
+    for i in range(0, len(kanaele), 50):
+        for k in youtube("channels", part="statistics", id=",".join(kanaele[i:i + 50])).get("items", []):
+            abos[k["id"]] = int(k["statistics"].get("subscriberCount", 0))
     videos = []
     for v in eintraege:
-        if not ist_deutsch(v["snippet"]):
+        # Nur Nischen-Kanäle: große Kanäle und Prominente lassen sich nicht nachmachen
+        if abos.get(v["snippet"]["channelId"], MAX_ABOS + 1) > MAX_ABOS or not ist_deutsch(v["snippet"]):
             continue
         start = dt.datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
         stunden = max((jetzt - start).total_seconds() / 3600, 1)
         aufrufe = int(v["statistics"].get("viewCount", 0))
         videos.append({"titel": v["snippet"]["title"], "kanal": v["snippet"]["channelTitle"],
+                       "abos": abos[v["snippet"]["channelId"]],
                        "likes": v["statistics"].get("likeCount"), "kommentare": v["statistics"].get("commentCount"),
                        "aufrufe": aufrufe, "pro_stunde": round(aufrufe / stunden),
                        "link": "https://www.youtube.com/shorts/" + v["id"]})
