@@ -1,0 +1,71 @@
+name: Tagesvideo
+on:
+  schedule:
+    - cron: "0 10 * * *"
+      timezone: "Europe/Berlin"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: read
+concurrency:
+  group: tagesvideo
+jobs:
+  suche:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python social.py
+        env:
+          VIDIQ_API_KEY: ${{ secrets.VIDIQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: python recherche.py
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: sh sichern.sh "Neue Trends" social.md daten
+  skript:
+    needs: suche
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python skript.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: python chef.py skript
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: mkdir -p daten && sh sichern.sh "Neues Skript" skripte daten
+  video:
+    needs: skript
+    if: ${{ !cancelled() && needs.skript.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg fonts-noto-color-emoji fonts-montserrat
+          pip install playwright
+          playwright install --with-deps chromium
+      - run: python video.py
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: python ablegen.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: python chef.py video
+      - run: mkdir -p daten && sh sichern.sh "Chef-Kontrolle" daten

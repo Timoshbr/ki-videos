@@ -72,7 +72,9 @@ def main():
         raise SystemExit("GEMINI_API_KEY fehlt: bitte als GitHub-Secret eintragen.")
     material = lies("daten/auswahl.json", 30000) + "\n" + lies("trends.json", 12000)
     try:
-        s = frage_ki(AUFTRAG + "\n\nTRENDDATEN:\n" + material, MODELL)
+        kritik = [e["kritik"] for e in json.loads(lies("daten/chef.json", 100000) or "[]") if e.get("kritik")][-3:]
+        auftrag = AUFTRAG + ("\nDer Chef hat frühere Skripte gerügt, beachte das unbedingt: " + " ".join(kritik) if kritik else "")
+        s = frage_ki(auftrag + "\n\nTRENDDATEN:\n" + material, MODELL)
         vorbilder = [u for u in s.get("vorbilder", []) if u in material]
         for _ in range(2):
             s = frage_ki(PRUEFUNG + "\n\nSKRIPT:\n" + json.dumps(s, ensure_ascii=False), PRUEFMODELL)

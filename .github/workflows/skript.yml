@@ -1,7 +1,5 @@
 name: Skript
 on:
-  schedule:
-    - cron: "30 11 * * *"   # täglich nach der TikTok-/Instagram-Suche
   workflow_dispatch:
 permissions:
   contents: write

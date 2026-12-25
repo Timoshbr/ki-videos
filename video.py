@@ -33,7 +33,11 @@ def vertone(texte, i):
         stimme.API + stimme.STIMME + "/with-timestamps?output_format=mp3_44100_128",
         data=json.dumps(daten).encode(),
         headers={"Content-Type": "application/json", "xi-api-key": os.environ["ELEVENLABS_API_KEY"]})
-    with urllib.request.urlopen(req, timeout=180) as antwort:
+    try:
+        antwort = urllib.request.urlopen(req, timeout=180)
+    except urllib.error.HTTPError as fehler:
+        raise SystemExit(f"ElevenLabs antwortet mit HTTP {fehler.code}: {fehler.read().decode()[:300]}")
+    with antwort:
         roh = json.loads(antwort.read())
     a = roh["alignment"]
     return base64.b64decode(roh["audio_base64"]), wortzeiten(texte[i], a["characters"], a["character_start_times_seconds"])

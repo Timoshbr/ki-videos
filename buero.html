@@ -12,7 +12,7 @@ header,footer{display:flex;justify-content:space-between;align-items:center;gap:
 h1{font-size:18px;margin:0}small{opacity:.7}
 #welt{flex:1;position:relative;min-height:0;touch-action:none;cursor:grab;overflow:hidden}canvas{display:block}
 .schild{position:absolute;transform:translate(-50%,-100%);background:rgba(34,40,66,.92);border-radius:8px;padding:3px 9px;font-size:12px;white-space:nowrap;pointer-events:none;text-align:center;border:1.5px solid var(--linie)}
-.schild.an{border-color:var(--akzent)}.schild.weh{border-color:var(--fehler)}
+.schild.chef{border-color:#d1333f;white-space:normal;width:max-content;max-width:240px}.schild.an{border-color:var(--akzent)}.schild.weh{border-color:var(--fehler)}
 #meld{flex:1;min-width:200px}
 button{background:var(--panel);color:var(--fg);border:1px solid var(--linie);border-radius:8px;padding:8px 12px;font:inherit;cursor:pointer}
 button:hover,button[aria-selected=true],#klappe{border-color:var(--akzent)}button:focus-visible,a:focus-visible{outline:3px solid var(--akzent)}
@@ -24,6 +24,7 @@ button:hover,button[aria-selected=true],#klappe{border-color:var(--akzent)}butto
 .karte.wahl{border-color:var(--gut)}
 .zahlen{display:flex;flex-wrap:wrap;gap:6px 14px;margin:6px 0;font-variant-numeric:tabular-nums}
 .bild{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;margin:8px 0}.rahmen{display:block;width:100%;height:560px;border:0;border-radius:8px;margin:8px 0;background:#fff}
+textarea{width:100%;box-sizing:border-box;background:var(--bg);color:var(--fg);border:1px solid var(--linie);border-radius:8px;font:inherit}
 .leise{opacity:.65;font-size:12px}a{color:var(--akzent)}h2{font-size:15px;margin:14px 0 8px}video{width:100%;max-height:60vh;border-radius:8px}
 #hinweis{position:fixed;left:50%;top:60px;transform:translateX(-50%);background:var(--gut);color:#10231a;padding:10px 16px;border-radius:10px;font-weight:600;z-index:6}#hinweis[hidden]{display:none}
 #dialog{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--panel);border:2px solid var(--akzent);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px;width:min(360px,90vw);z-index:5}
@@ -32,7 +33,7 @@ button:hover,button[aria-selected=true],#klappe{border-color:var(--akzent)}butto
 <header><h1>KI-Videostudio</h1><small id="stand">Demo-Ablauf · ziehen = drehen, Doppelklick = näher ran</small><button id="klappe" aria-expanded="false">📂 Videos &amp; Ergebnisse</button></header>
 <div id="welt"></div>
 <footer><div id="meld" aria-live="polite"></div><span><button id="verbinden">Mit GitHub verbinden</button> <button id="knopf">Fehler vorspielen</button></span></footer>
-<aside id="tafel" hidden><nav><button id="t1" aria-selected="true">Auswahl</button><button id="t2" aria-selected="false">Ergebnisse</button><button id="weg" style="margin-left:auto">✕ Zuklappen</button></nav><div id="inhalt"></div></aside>
+<aside id="tafel" hidden><nav><button id="t1" aria-selected="true">Auswahl</button><button id="t2" aria-selected="false">Ergebnisse</button><button id="t3" aria-selected="false">Fertige Videos</button><button id="weg" style="margin-left:auto">✕ Zuklappen</button></nav><div id="inhalt"></div></aside>
 <div id="hinweis" role="status" hidden></div>
 <form id="dialog" hidden><b>Mit deinem System verbinden</b><label for="token">GitHub-Token (nur Lesen, bleibt in diesem Browser)</label><input id="token" type="password" autocomplete="off" placeholder="github_pat_…"><span><button type="submit">Verbinden</button> <button type="button" id="zu">Abbrechen</button></span></form>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -117,13 +118,13 @@ let token='',zeit=0,aktiv=0,fertig=0,fehler=false;
 try{token=localStorage.getItem('kiToken')||''}catch(e){}
 const setze=(i,z,text)=>{leute[i].z=z;leute[i].info=text};
 const knopf=document.getElementById('knopf'),stand=document.getElementById('stand'),dialog=document.getElementById('dialog');
-knopf.onclick=()=>{fehler=!fehler;knopf.textContent=fehler?'Fehler beheben':'Fehler vorspielen'};
+knopf.onclick=()=>{fehler=!fehler;if(fehler)ruegen.push({i:aktiv,text:'Das geht besser! (Demo)'});knopf.textContent=fehler?'Fehler beheben':'Fehler vorspielen'};
 function demo(dt){const p=leute[aktiv];if(!fehler&&p.d<.01&&(zeit+=dt)>7){zeit=0;aktiv=(aktiv+1)%6;if(!aktiv)fertig++}
  leute.forEach((p,i)=>setze(i,i==aktiv?(fehler?'fehler':'arbeit'):'frei',i==aktiv?p.tut:''));
  meld.textContent=fehler?`⚠ Schritt „${leute[aktiv].tut}“ ist fehlgeschlagen. (Demo)`:`Demo: ${leute[aktiv].name} ${leute[aktiv].tut}. Fertige Demo-Videos: ${fertig}`}
 // Welche Figuren gehören zu welchem Programm
-const PROGRAMME={'recherche.py':[0],'social.py':[0],'skript.py':[1,2],'stimme.py':[3],'video.py':[3,4]};
-const ABLAEUFE={recherche:[0],social:[0],skript:[0,1,2],stimme:[3],video:[3,4]};
+const PROGRAMME={'recherche.py':[0],'social.py':[0],'chef.py':[2],'skript.py':[1,2],'stimme.py':[3],'video.py':[3,4]};
+const ABLAEUFE={recherche:[0],social:[0],skript:[0,1,2],stimme:[3],video:[3,4],tagesvideo:[0,1,2,3,4]};
 const uhr=d=>new Date(d).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
 async function hole(pfad){const r=await fetch('https://api.github.com/repos/'+REPO+pfad,{headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json'},cache:'no-store'});if(!r.ok)throw new Error(r.status);return r.json()}
 let timer,runde=0;
@@ -142,7 +143,7 @@ async function pruefe(){clearTimeout(timer);const meine=++runde;let laeuft=false
     else if(neu[i].z!=='arbeit')neu[i]={z:'fehler',info:'Fehler am '+uhr(r.updated_at)}}
    texte.push(an?`Läuft gerade: ${n}`:`⚠ Letzter Lauf „${n}“ ist fehlgeschlagen`)}
   if(meine!==runde)return;
-  melde(runs);
+  melde(runs);await holeRuegen();
   neu[5]={z:'frei',info:'Upload noch nicht eingebaut'};neu.forEach((x,i)=>setze(i,x.z,x.info));
   meld.textContent=texte.join(' · ')||'Gerade läuft nichts. Alle warten auf den nächsten Start.';
   stand.textContent='Echter Stand von '+new Date().toLocaleTimeString('de-DE')+' · ziehen = drehen, Doppelklick = näher ran'}
@@ -153,6 +154,35 @@ function modus(){const live=!!token;letzte=null;if(offen)zeigeTafel();knopf.hidd
 document.getElementById('verbinden').onclick=()=>{if(token){token='';try{localStorage.removeItem('kiToken')}catch(e){}modus()}else{dialog.hidden=false;document.getElementById('token').focus()}};
 document.getElementById('zu').onclick=()=>dialog.hidden=true;
 dialog.onsubmit=e=>{e.preventDefault();token=document.getElementById('token').value.trim();document.getElementById('token').value='';dialog.hidden=true;try{localStorage.setItem('kiToken',token)}catch(e){}modus()};
+// Chef Timo: läuft Kontrolle und verteilt Schellen, wenn das System etwas rügt
+const timo=mensch(0x23262f,0x2a1a0e,0xe9b892,false,false);box(.07,.34,.02,M(0xd1333f,.5),0,.42,.178,timo.rumpf);
+const timoSchild=document.createElement('div');timoSchild.className='schild chef';welt.appendChild(timoSchild);
+timo.g.position.set(6,0,.25);const ruegen=[];let auftrag=null,patrouille=1,letzteRuege='';
+const WER={Forscher:0,Autorin:1,'Prüfer':2,Sprecher:3,Cutterin:4,Planer:5};
+function chefSchritt(dt,t){const g=timo.g,a=g.position;let geht=false,schlag=0;
+ if(!auftrag&&ruegen.length){const r=ruegen.shift();auftrag={...r,phase:0,uhr:0}}
+ const lauf=(x,z)=>{const dx=x-a.x,dz=z-a.z,l=Math.hypot(dx,dz),sch=dt*(auftrag?6:1.3);if(l<=sch){a.set(x,0,z);return true}a.x+=dx/l*sch;a.z+=dz/l*sch;g.rotation.y=Math.atan2(dx,dz);geht=true;return false};
+ if(auftrag){const p=leute[auftrag.i],x=p.g.position.x+.85,z=p.g.position.z;
+  if(auftrag.phase===0&&lauf(x,.25))auftrag.phase=1;
+  else if(auftrag.phase===1&&lauf(x,z))auftrag.phase=2;
+  else if(auftrag.phase===2){g.rotation.y=-Math.PI/2;auftrag.uhr+=dt;schlag=auftrag.uhr;if(auftrag.uhr>3.5)auftrag.phase=3}
+  else if(auftrag.phase===3&&lauf(x,.25))auftrag=null}
+ else if(lauf(6.5*patrouille,.25))patrouille*=-1;
+ timo.huefte.position.y=.99+(geht?Math.abs(Math.sin(t*9))*.03:0);
+ timo.beine.forEach((b,n)=>{const w=Math.sin(t*(auftrag?11:6)+n*Math.PI);b.p.rotation.x=geht?w*.55:0;b.knie.rotation.x=geht?Math.max(0,-w)*.8:0});
+ const trifft=schlag>.5&&schlag<1.5;
+ timo.arme.forEach((arm,n)=>{let o=geht?Math.sin(t*(auftrag?11:6)+(1-n)*Math.PI)*.45:-.15,e=-.25,q=n?.08:-.08;
+  if(!geht&&!schlag){o=.35;e=-.55}                       // Hände hinter dem Rücken
+  if(schlag&&n){o=schlag<.55?-2.3:trifft?-1.25:-.3;e=-.35;q=schlag<.55?.9:trifft?-.55:.08}
+  arm.p.rotation.x=misch(arm.p.rotation.x,o,dt*1.8);arm.p.rotation.z=misch(arm.p.rotation.z,q,dt*1.8);arm.ell.rotation.x=misch(arm.ell.rotation.x,e,dt)});
+ leute.forEach((p,i)=>p.kopf.rotation.z=misch(p.kopf.rotation.z,auftrag&&auftrag.i===i&&schlag>.62&&schlag<1.7?.55:0,dt*2));
+ const text=auftrag&&auftrag.phase===2&&schlag>.6?`<b>💥 Klatsch!</b><br>${sicher(auftrag.text).slice(0,90)}`:`<b>Chef Timo</b>${auftrag?'<br>ist unterwegs zu '+leute[auftrag.i].name:''}`;
+ if(timoSchild.innerHTML!==text)timoSchild.innerHTML=text;
+ v.set(a.x,2.55,a.z).project(K);timoSchild.style.left=(v.x+1)/2*welt.clientWidth+'px';timoSchild.style.top=(1-v.y)/2*welt.clientHeight+'px'}
+async function holeRuegen(){const liste=await datei('daten/chef.json').then(JSON.parse).catch(()=>[]);if(!liste.length)return;
+ const neu=letzteRuege?liste.filter(e=>e.zeit>letzteRuege):liste.slice(-1);letzteRuege=liste.at(-1).zeit;
+ for(const e of neu.slice(-3))ruegen.push({i:WER[e.wer]??4,text:e.grund})}
+const v=new THREE.Vector3();
 const misch=(o,ziel,dt)=>o+(ziel-o)*Math.min(1,dt*9);
 function schritt(dt,t){
  if(!token)demo(dt);
@@ -181,7 +211,7 @@ function schritt(dt,t){
   if(p.schild.innerHTML!==text)p.schild.innerHTML=text})}
 // Seitenleiste: Auswahl und Ergebnisse
 const tafel=document.getElementById('tafel'),inhalt=document.getElementById('inhalt'),hinweis=document.getElementById('hinweis');
-let offen=false,reiter=1,letzte=null,tafelUhr,videoUrl='';
+let offen=false,reiter=1,filmUrls={},letzte=null,tafelUhr,videoUrl='';
 const sicher=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const link=(u,t)=>/^https:\/\//.test(u)?`<a href="${sicher(u)}" target="_blank" rel="noopener">${t}</a>`:'';
 const zahl=n=>n==null?'–':Number(n).toLocaleString('de-DE');
@@ -194,7 +224,7 @@ function vorschau(u){let m;
 function karte(v,wahl){const zahlen=v.netz==='YouTube'?`<span>👁 ${zahl(v.aufrufe)} Aufrufe</span><span>❤ ${zahl(v.likes)}</span><span>💬 ${zahl(v.kommentare)}</span><span>📈 ${zahl(v.pro_stunde)}/Stunde</span><span>👥 ${zahl(v.abos)} Abos</span>`:`<span>👁 ${sicher(v.aufrufe)} Aufrufe</span><span>👥 ${sicher(v.follower)} Follower</span><span>🚀 ${sicher(v.faktor)}-fach über normal</span>`;
  return `<div class="karte${wahl?' wahl':''}">${wahl?'<b>✅ Vorbild für das aktuelle Skript</b><br>':''}<b>${sicher(v.netz)} · ${sicher(v.konto)}</b>${vorschau(v.url)}<div>${sicher(v.titel).slice(0,160)}</div><div class="zahlen">${zahlen}</div>${v.art?`<b>${sicher(v.art)}</b>`:''}${v.idee?`<div class="leise">${sicher(v.idee)}</div>`:''}<div class="leise">${sicher([v.datum,v.dauer].filter(Boolean).join(' · '))} ${link(v.url,'Video ansehen')}</div></div>`}
 async function neuestesSkript(){const namen=JSON.parse(await datei('skripte')).map(f=>f.name).filter(n=>n.endsWith('.json')).sort();return{name:namen.at(-1),s:JSON.parse(await datei('skripte/'+namen.at(-1)))}}
-async function zeigeTafel(){clearTimeout(tafelUhr);document.getElementById('t1').setAttribute('aria-selected',reiter===1);document.getElementById('t2').setAttribute('aria-selected',reiter===2);
+async function zeigeTafel(){clearTimeout(tafelUhr);document.getElementById('t1').setAttribute('aria-selected',reiter===1);document.getElementById('t2').setAttribute('aria-selected',reiter===2);document.getElementById('t3').setAttribute('aria-selected',reiter===3);
  if(!token){inhalt.innerHTML='<p>Verbinde zuerst unten rechts mit GitHub. Dann erscheinen hier deine echten Daten.</p>';return}
  const oben=inhalt.scrollTop,nr=reiter;if(!inhalt.dataset.r||inhalt.dataset.r!=nr){inhalt.innerHTML='<p>Lädt …</p>';delete inhalt.dataset.r}
  try{let h='';const skript=await neuestesSkript().catch(e=>{if(e.message==='404')return null;throw e}),vor=skript?.s.vorbilder||[];
@@ -202,16 +232,26 @@ async function zeigeTafel(){clearTimeout(tafelUhr);document.getElementById('t1')
    const yt=await datei('daten/trends.json').then(x=>JSON.parse(x).shorts.map(v=>({...v,netz:'YouTube',konto:v.kanal,url:v.link}))).catch(()=>[]);
    const alle=[...social,...yt];alle.sort((a,b)=>vor.includes(b.url)-vor.includes(a.url));
    h=`<p class="leise">${social.length} animierte Videos von TikTok und Instagram, ${yt.length} von YouTube. Likes, Kommentare und Geteilt liefert die TikTok-/Instagram-Suche nicht, „Geteilt“ gibt auch YouTube nicht her.</p>`+(alle.map(v=>karte(v,vor.includes(v.url))).join('')||'<p>Noch keine Daten. Sie erscheinen nach dem nächsten Suchlauf.</p>')}
+  else if(nr===3){const liste=await datei('videos','ausgabe').then(JSON.parse).catch(e=>{if(e.message==='404')return[];throw e});
+   const filme=liste.map(f=>f.name).filter(n=>n.endsWith('.mp4')).sort().reverse();
+   const infos=await Promise.all(filme.map(n=>datei('videos/'+n.replace('mp4','json'),'ausgabe').then(JSON.parse).catch(()=>({}))));
+   h=filme.map((n,i)=>{const v=infos[i],text=[v.titel,v.beschreibung,(v.hashtags||[]).map(x=>'#'+String(x).replace(/^#/,'')).join(' ')].filter(Boolean).join('\n\n');return `<div class="karte" data-film="${sicher(n)}"><b>${sicher(v.titel||'Testvideo')}</b><div class="leise">${sicher(n.slice(0,10).split('-').reverse().join('.'))}, ${sicher(n.slice(11,13))}:${sicher(n.slice(13,15))} Uhr</div><div class="platz"></div><p><button data-tun="ab">▶ Abspielen</button> <button data-tun="laden">⬇ Herunterladen</button></p>${text?`<details><summary>Text zum Posten</summary><textarea readonly rows="7">${sicher(text)}</textarea></details>`:''}</div>`}).join('')||'<p>Noch keine fertigen Videos.</p>';
+   h='<p class="leise">Die letzten sieben Videos. Stimme aus dem ElevenLabs-Gratis-Tarif: noch nicht veröffentlichen.</p>'+h}
   else{h='<h2>Neuestes Skript</h2>';if(skript){const s=skript.s;h+=`<div class="karte"><b>${sicher(s.titel)}</b><div class="leise">${sicher(skript.name.replace('.json',''))} · ${s.szenen.length} Szenen</div><p>${sicher(s.warum)}</p><ol>${s.szenen.map(z=>`<li>${sicher(z.sprechtext)}</li>`).join('')}</ol></div>`}else h+='<p>Noch kein Skript.</p>';
-   h+='<h2>Letztes Video</h2><div class="karte" id="vid"><button id="laden">▶ Video hier abspielen</button></div><h2>Letzte Läufe</h2>';
+   const chef=await datei('daten/chef.json').then(JSON.parse).catch(()=>[]);
+   h+='<h2>Timos Kontrolle</h2>'+(chef.slice(-8).reverse().map(e=>`<div class="karte">👋 <b>${sicher(e.wer)}</b>: ${sicher(e.grund)}<div class="leise">${uhr(e.zeit)} · ${sicher(e.aktion)}</div></div>`).join('')||'<p>Noch keine Rügen.</p>')+'<h2>Letzte Läufe</h2>';
    const runs=(await hole('/actions/runs?per_page=12')).workflow_runs;h+=runs.map(r=>`<div class="karte">${r.status!=='completed'?'⏳ läuft':r.conclusion==='success'?'✅ fertig':'⚠ '+sicher(r.conclusion)} · <b>${sicher(r.name)}</b><div class="leise">${uhr(r.updated_at)} · ${link(r.html_url,'Protokoll auf GitHub')}</div></div>`).join('')}
-  if(nr!==reiter)return;if(nr===2&&videoUrl&&inhalt.querySelector('video'))return;if(inhalt.dataset.r==nr&&inhalt.dataset.h===h)return;inhalt.innerHTML=h;inhalt.dataset.r=nr;inhalt.dataset.h=h;inhalt.scrollTop=oben;
-  const l=document.getElementById('laden');if(l)l.onclick=async()=>{l.textContent='Lädt …';try{const b=await datei('video.mp4','ausgabe','blob');URL.revokeObjectURL(videoUrl);videoUrl=URL.createObjectURL(new Blob([b],{type:'video/mp4'}));document.getElementById('vid').innerHTML=`<video controls src="${videoUrl}"></video>`}catch(e){l.textContent='Video konnte nicht geladen werden'}}}
+  if(nr!==reiter)return;if(inhalt.dataset.r==nr&&inhalt.dataset.h===h)return;inhalt.innerHTML=h;inhalt.dataset.r=nr;inhalt.dataset.h=h;inhalt.scrollTop=oben;
+}
  catch(e){inhalt.innerHTML=['401','403','404'].includes(e.message)?'<p>Deinem Token fehlt eine Berechtigung. Öffne auf GitHub dein Token <b>KI-Büro</b> und füge <b>Contents: Read-only</b> hinzu. Das Token selbst bleibt gleich.</p>':'<p>Daten gerade nicht erreichbar.</p>'}
  if(offen)tafelUhr=setTimeout(zeigeTafel,60000)}
+inhalt.onclick=async e=>{const knopfE=e.target.closest('button[data-tun]');if(!knopfE)return;const karteE=knopfE.closest('[data-film]'),n=karteE.dataset.film,alt=knopfE.textContent;knopfE.textContent='Lädt …';
+ try{if(!filmUrls[n])filmUrls[n]=URL.createObjectURL(new Blob([await datei('videos/'+encodeURIComponent(n),'ausgabe','blob')],{type:'video/mp4'}));
+  if(knopfE.dataset.tun==='ab')karteE.querySelector('.platz').innerHTML=`<video controls autoplay src="${filmUrls[n]}"></video>`;else{const a=document.createElement('a');a.href=filmUrls[n];a.download=n;document.body.appendChild(a);a.click();a.remove()}
+  knopfE.textContent=alt}catch(err){knopfE.textContent='Ging nicht, nochmal?'}};
 function klapp(an){offen=an;tafel.hidden=!an;document.getElementById('klappe').setAttribute('aria-expanded',an);if(an)zeigeTafel();else clearTimeout(tafelUhr)}
 document.getElementById('klappe').onclick=()=>klapp(!offen);document.getElementById('weg').onclick=()=>klapp(false);
-for(const n of[1,2])document.getElementById('t'+n).onclick=()=>{reiter=n;inhalt.scrollTop=0;zeigeTafel()};
+for(const n of[1,2,3])document.getElementById('t'+n).onclick=()=>{reiter=n;inhalt.scrollTop=0;zeigeTafel()};
 function melde(runs){const jetzt=new Set(runs.filter(r=>r.status!=='completed').map(r=>r.id));
  if(letzte){const f=runs.find(r=>letzte.has(r.id)&&r.status==='completed');if(f){hinweis.textContent=(f.conclusion==='success'?'✅ Fertig: ':'⚠ Fehlgeschlagen: ')+f.name;hinweis.hidden=false;setTimeout(()=>hinweis.hidden=true,8000);if(offen)zeigeTafel()}}letzte=jetzt}
 // Kamera
@@ -220,11 +260,11 @@ welt.onpointerdown=e=>{druck=[e.clientX,e.clientY];welt.setPointerCapture(e.poin
 welt.onpointermove=e=>{if(!druck)return;winkel=Math.max(-.6,Math.min(1.2,winkel-(e.clientX-druck[0])*.006));hoehe=Math.max(.42,Math.min(1.35,hoehe+(e.clientY-druck[1])*.004));druck=[e.clientX,e.clientY]};
 welt.addEventListener('wheel',e=>{e.preventDefault();nah=Math.max(.4,Math.min(1.6,nah+e.deltaY*.001))},{passive:false});
 function groesse(){R.setSize(welt.clientWidth,welt.clientHeight);K.aspect=welt.clientWidth/welt.clientHeight;K.updateProjectionMatrix()}new ResizeObserver(groesse).observe(welt);
-const v=new THREE.Vector3();let zuvor=0;
+let zuvor=0;
 const fokus=V(0,.4,0),fokusZiel=V(0,.4,0),strahl=new THREE.Raycaster(),ebene=new THREE.Plane(V(0,1,0),-.6);let nahDran=false;
 welt.ondblclick=e=>{nahDran=!nahDran;if(nahDran){const r=welt.getBoundingClientRect();strahl.setFromCamera({x:(e.clientX-r.left)/r.width*2-1,y:1-(e.clientY-r.top)/r.height*2},K);if(strahl.ray.intersectPlane(ebene,fokusZiel))nah=.45}else{fokusZiel.set(0,.4,0);nah=1}};
 modus();
-R.setAnimationLoop(ms=>{const dt=Math.min(.05,(ms-zuvor)/1000);zuvor=ms;schritt(dt,ms/1000);
+R.setAnimationLoop(ms=>{const dt=Math.min(.05,(ms-zuvor)/1000);zuvor=ms;schritt(dt,ms/1000);chefSchritt(dt,ms/1000);
  const d=Math.max(29,42/K.aspect)*nah;K.position.set(Math.sin(winkel)*Math.cos(hoehe)*d,Math.sin(hoehe)*d,Math.cos(winkel)*Math.cos(hoehe)*d);fokus.lerp(fokusZiel,.12);K.position.add(fokus);K.lookAt(fokus);K.updateMatrixWorld();
  for(const p of leute){v.copy(p.g.position);v.y=p.d>p.laenge-.1?2.05:2.4;v.project(K);p.schild.style.left=(v.x+1)/2*welt.clientWidth+'px';p.schild.style.top=(1-v.y)/2*welt.clientHeight+'px'}
  R.render(S,K)});

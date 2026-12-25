@@ -1,7 +1,5 @@
 name: TikTok und Instagram
 on:
-  schedule:
-    - cron: "41 9 * * *"   # einmal am Tag
   workflow_dispatch:
 permissions:
   contents: write
