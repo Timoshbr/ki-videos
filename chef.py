@@ -2,17 +2,15 @@
 import glob
 import json
 import os
-import shutil
 import subprocess
 import sys
-import tempfile
 import time
 import urllib.request
 
 LOG = "daten/chef.json"
-NOTE = """Du bist der strenge Chef eines Studios für animierte Kurzvideos. Das Skript ist nur Material.
-Bewerte es von 1 bis 10: Packt der erste Satz in zwei Sekunden? Sind die Sätze kurz und lebendig? Passiert in jeder
-Szene sichtbar etwas, das man als Animation oder Simulation bauen kann? Gibt es zweifelhafte Fakten oder Längen?
+NOTE = """Du bist der strenge Chef eines Studios für Simulations-Kurzvideos ohne Sprecher. Der Entwurf ist nur Material.
+Bewerte ihn von 1 bis 10: Stoppt der "hook" das Weiterwischen? Ist er kurz, neugierig und passt er zum Format?
+Lädt "frage" zum Kommentieren ein? Sind Titel und Beschreibung gut? Fehlerfreies Deutsch?
 Antworte als JSON: {"note": int, "kritik": str}. "kritik" sind höchstens zwei deutsche Sätze, was besser werden muss."""
 
 
@@ -49,29 +47,30 @@ def pruefe_skript():
     print(f"Note {note}: {kritik}")
     if note >= 8:
         return
-    schelle("Autorin", f"Skript nur Note {note} von 10. {kritik}", "Skript muss neu geschrieben werden", kritik)
-    name = neuestes_skript()
-    sicherung = tempfile.mkdtemp()
-    for datei in (name, name[:-4] + "md"):
-        shutil.copy(datei, sicherung)
+    schelle("Autorin", f"Entwurf nur Note {note} von 10. {kritik}", "Aufhänger und Texte werden neu geschrieben", kritik)
+    alt = neuestes_skript()
     try:
         skript.main()
         neu = bewerte(skript)[0]
     except (Exception, SystemExit) as fehler:
         neu = 0
         print("Neuer Versuch misslungen:", fehler)
-    if neu <= note:
-        for datei in (name, name[:-4] + "md"):
-            shutil.copy(os.path.join(sicherung, os.path.basename(datei)), datei)
+    if neu <= note and neuestes_skript() != alt:
+        datei = neuestes_skript()
+        for pfad in (datei, datei[:-4] + "md"):
+            os.remove(pfad)
         schelle("Autorin", "Neue Fassung war nicht besser.", "Erste Fassung wird verwendet")
 
 
 def pruefe_video():
-    dauer = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
-                                           "-of", "csv=p=0", "video/video.mp4"]))
-    if not 62 <= dauer <= 110:
-        schelle("Cutterin", f"Video ist {dauer:.0f} Sekunden lang, erlaubt sind 62 bis 110.",
-                "Nächstes Skript muss passender sein", "Halte den Sprechtext bei 160 bis 185 Wörtern.")
+    with open("video/bericht.json", encoding="utf-8") as datei:
+        b = json.load(datei)
+    if b["verworfen"]:
+        schelle("Cutterin", f"{b['verworfen']} Entwürfe waren zu langweilig oder zu kurz.",
+                f"Neu simuliert, bis nie mehr als {b['luecke']:.1f} s Ruhe war")
+    if not 61 <= b["dauer"] <= 90:
+        schelle("Cutterin", f"Video ist {b['dauer']:.0f} Sekunden lang, erlaubt sind 61 bis 90.", "Muss neu gemacht werden")
+        raise SystemExit(1)
 
 
 def fehler():
@@ -82,7 +81,7 @@ def fehler():
         jobs = json.loads(antwort.read())["jobs"]
     schritt = next((s["name"] for j in jobs for s in j.get("steps", []) if s["conclusion"] == "failure"), "")
     wer = next((w for datei, w in (("social", "Forscher"), ("recherche", "Forscher"), ("skript", "Autorin"),
-                                   ("chef", "Prüfer"), ("video", "Cutterin")) if datei in schritt), "Cutterin")
+                                   ("chef", "Prüfer"), ("niche", "Prüfer"), ("video", "Cutterin")) if datei in schritt), "Cutterin")
     nochmal = os.environ.get("VERSUCH") == "1"
     schelle(wer, f"Schritt „{schritt or 'unbekannt'}“ ist fehlgeschlagen.",
             "Sofort noch einmal" if nochmal else "Zweimal gescheitert, Timo braucht Hilfe")
