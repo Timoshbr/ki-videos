@@ -9,5 +9,7 @@ echo.
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0programm\automatik.ps1"
 if errorlevel 1 echo ACHTUNG: Die Automatik konnte nicht eingeschaltet werden. Bitte ein Foto schicken.
 echo.
-echo Fertig. Zum sofortigen Start: 2_VIDEO_MACHEN doppelklicken.
+echo Fertig. Das Video startet jetzt von selbst.
+start "" "%~dp0KI-Buero.html"
+start "" /min "%~dp0programm\auto.bat"
 pause
