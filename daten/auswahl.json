@@ -4,13 +4,13 @@
     "konto": "@marblemeltdown",
     "titel": "Every crushed ball makes the cog bigger... until it fits perfectly ⚙️\n1 ball, 1 tiny cog. Every ball...",
     "aufrufe": "5.2M",
-    "faktor": "855.3",
+    "faktor": "858.4",
     "follower": "2K",
     "dauer": null,
     "datum": "01.12.2026",
     "url": "https://www.instagram.com/reel/DgaHtpphDjj",
-    "art": "3D-Animation",
-    "idee": "Kugeln füllen einen rotierenden, sich ausdehnenden Zahnrad-Mechanismus."
+    "art": "3D-Animation Simulation",
+    "idee": "Bälle füllen ein rotierendes Zahnrad, das immer größer wird."
   },
   {
     "netz": "Instagram",
@@ -22,21 +22,34 @@
     "dauer": "10s",
     "datum": "02.12.2026",
     "url": "https://www.instagram.com/reel/DgdKcR0BTaY",
-    "art": "3D-Animation",
-    "idee": "Ein goldenes Objekt fällt durch einen Ring auf eine Basis mit Härtegrad-Anzeige."
+    "art": "3D-Animation Physik",
+    "idee": "Ein goldenes Objekt fällt durch einen Ring und trifft eine Basis."
   },
   {
     "netz": "Instagram",
     "konto": "@physics.pop",
     "titel": "Brain off, eyes on! 🫧\n#satisfying #oddlysatisfying #physics #simulation",
-    "aufrufe": "10M",
-    "faktor": "10.2",
-    "follower": "11.9K",
+    "aufrufe": "10.4M",
+    "faktor": "10.5",
+    "follower": "12.3K",
     "dauer": null,
     "datum": "19.12.2026",
     "url": "https://www.instagram.com/reel/DhISR9atjpS",
-    "art": "2D-Animation",
-    "idee": "Ein mechanischer Greifarm füllt einen kreisförmigen Behälter mit farbigen Kugeln."
+    "art": "2D-Animation Simulation",
+    "idee": "Mechanische Getriebearme schaufeln Kugeln in einen Kreis."
+  },
+  {
+    "netz": "Instagram",
+    "konto": "@segmentzerostories",
+    "titel": "Comment ZERO and I’ll send you how this 3D train animation was made.\n\nWhy did this steam train drink...",
+    "aufrufe": "539.3K",
+    "faktor": "10.8",
+    "follower": "26.8K",
+    "dauer": null,
+    "datum": "10.12.2026",
+    "url": "https://www.instagram.com/reel/Dgw4sSbNhOH",
+    "art": "3D-Animation Mechanik",
+    "idee": "Animation erklärt, wie Züge Wasser aus einer Rinne schöpfen."
   },
   {
     "netz": "Instagram",
@@ -44,90 +57,103 @@
     "titel": "One spring on a dry meadow, a river dug down from it, then a second one off the same pond in another...",
     "aufrufe": "174.2K",
     "faktor": "5.2",
-    "follower": "3K",
+    "follower": "3.1K",
     "dauer": null,
     "datum": "10.12.2026",
     "url": "https://www.instagram.com/reel/DgyCrV4zMwP",
-    "art": "3D-Simulation",
-    "idee": "Eine Quelle auf einer kleinen Insel teilt sich in zwei Flüsse."
+    "art": "3D-Animation Simulation",
+    "idee": "Eine Quelle entspringt auf einer kleinen Insel und teilt sich in Flüsse."
+  },
+  {
+    "netz": "Instagram",
+    "konto": "@zackdfilms",
+    "titel": "How Ice Helped Place Heavy Stones 🤔",
+    "aufrufe": "14.2M",
+    "faktor": "6.3",
+    "follower": "11.6M",
+    "dauer": null,
+    "datum": "05.12.2026",
+    "url": "https://www.instagram.com/reel/DgkcdZTlPMF",
+    "art": "3D-Animation Physik",
+    "idee": "Demonstration, wie schwere Steine mithilfe von schmelzendem Eis platziert werden."
+  },
+  {
+    "netz": "Instagram",
+    "konto": "@hiddenhome.3d",
+    "titel": "How a Fence Becomes a Missile Defense System\nSend this to the neighbour whose ball always ends up in...",
+    "aufrufe": "1.3M",
+    "faktor": "310.5",
+    "follower": "198K",
+    "dauer": null,
+    "datum": "11.12.2026",
+    "url": "https://www.instagram.com/reel/Dg0lqGTB8hw",
+    "art": "3D-Animation Simulation",
+    "idee": "Eskalierende Animation zum Bau eines Zauns bis zum Raketensystem."
   },
   {
     "netz": "Instagram",
     "konto": "@wee.scot.cat",
     "titel": "Jiggle physics test #animals",
-    "aufrufe": "843.1K",
-    "faktor": "39.2",
+    "aufrufe": "871.2K",
+    "faktor": "40.5",
     "follower": "1.4K",
     "dauer": null,
     "datum": "21.12.2026",
     "url": "https://www.instagram.com/reel/DhN85yrO-A_",
-    "art": "3D-Simulation",
-    "idee": "Verschiedene animierte Tiere werden angetippt, um ihre Wackel-Physik zu testen."
+    "art": "3D-Animation Simulation",
+    "idee": "Physik-Test mit wackelnden 3D-Tieren auf einer rotierenden Plattform."
   },
   {
     "netz": "Instagram",
     "konto": "@thebreakpointlab",
     "titel": "Where did this triangle fall from? Every hit adds one point, from 3 to 100. #satisfying #oddlysatisf...",
-    "aufrufe": "2.4M",
-    "faktor": "1048.1",
-    "follower": "21",
+    "aufrufe": "3.1M",
+    "faktor": "1321.8",
+    "follower": "186",
     "dauer": null,
     "datum": "22.12.2026",
     "url": "https://www.instagram.com/reel/DhQw02nqRVe",
-    "art": "3D-Animation",
-    "idee": "Eine geometrische Form durchläuft rasche morphologische Transformationen."
+    "art": "3D-Animation Simulation",
+    "idee": "Ein geometrisches Objekt transformiert sich in komplexe Zahnräder."
   },
   {
     "netz": "Instagram",
     "konto": "@glowf_all",
     "titel": "🔪🔪 1 BALL vs 2 CHEF KNIVES! Can it reach 1,000,000 balls? 😱🔥\n#satisfying #physics #simulation #oddly...",
-    "aufrufe": "573K",
-    "faktor": "267.9",
-    "follower": "1.6K",
+    "aufrufe": "573.9K",
+    "faktor": "268.3",
+    "follower": "1.7K",
     "dauer": null,
     "datum": "06.12.2026",
     "url": "https://www.instagram.com/reel/DgmYAAZOBq7",
-    "art": "CGI-Simulation",
-    "idee": "Zwei Kochmesser schieben eine Million winzige Bälle in einem Kreis herum."
-  },
-  {
-    "netz": "Instagram",
-    "konto": "@myflyingpig",
-    "titel": "What’s going on here?!🐽",
-    "aufrufe": "1.5M",
-    "faktor": "3.1",
-    "follower": "158.2K",
-    "dauer": null,
-    "datum": "22.12.2026",
-    "url": "https://www.instagram.com/reel/DhPymMNonkK",
-    "art": "3D-Simulation",
-    "idee": "Formen und Farben werden in einer rotierenden Struktur sortiert."
+    "art": "CGI Simulation",
+    "idee": "Zwei rotierende Messer schieben Millionen kleine Bälle im Kreis."
   },
   {
     "netz": "Instagram",
     "konto": "@rendervault_3d",
     "titel": "0% vs 100% Sliding Cylinder x Torus Soft Body 3D Simulation\n\n#satisfying #asmr #viralreel #blender #...",
-    "aufrufe": "204.5K",
+    "aufrufe": "204.6K",
     "faktor": "7.7",
     "follower": "389",
     "dauer": null,
     "datum": "28.11.2026",
     "url": "https://www.instagram.com/reel/DgS01kARRmy",
-    "art": "3D-Animation",
-    "idee": "Ein metallisches Objekt verändert seine Weichheit durch physikalische Interaktionen."
+    "art": "3D-Animation ASMR",
+    "idee": "Metallobjekt gleitet über eine Bahn und verändert seine Weichheit."
   },
   {
     "netz": "Instagram",
     "konto": "@meshmotion99",
     "titel": "4 faces → 1024 faces\nSame metal bar. Same drop.\nOnly the chain gets finer.\n\nThe last one wraps aroun...",
-    "aufrufe": "191K",
-    "faktor": "29.3",
+    "aufrufe": "198.1K",
+    "faktor": "30.4",
     "follower": "372",
     "dauer": null,
     "datum": "06.12.2026",
     "url": "https://www.instagram.com/reel/DgmKQ0exAtE",
     "art": "3D-Simulation",
-    "idee": "Ein Drahtgeflecht wird mit zunehmender Komplexität durch einen Zylinder gedrückt."
+    "idee": "Ein Netz wird durch einen Zylinder gedrückt und verdichtet sich."
   },
   {
     "netz": "Instagram",
@@ -135,7 +161,7 @@
     "titel": "Energy Ball vs Water Simulation \n#blender #3d #simulation #asmr #pokemon",
     "aufrufe": "442.6K",
     "faktor": "5.6",
-    "follower": "58.6K",
+    "follower": "58.8K",
     "dauer": null,
     "datum": "01.12.2026",
     "url": "https://www.instagram.com/reel/DgZ_NMPItx5",
@@ -146,14 +172,14 @@
     "netz": "Instagram",
     "konto": "@brimburst",
     "titel": "Merry Christmas 🎄 Wait for the explosion 💥\n📲 Download Brimburst on the App Store\n⚠️ Flashing lights\n...",
-    "aufrufe": "117.6K",
-    "faktor": "3.1",
-    "follower": "5.9K",
+    "aufrufe": "334.2K",
+    "faktor": "5.2",
+    "follower": "6.4K",
     "dauer": null,
     "datum": "24.12.2026",
     "url": "https://www.instagram.com/reel/DhWYzklsdEb",
-    "art": "3D-Simulation",
-    "idee": "Ein rotierendes Zahnrad mischt farbige Bälle in einem Ring bis zur Explosion."
+    "art": "3D-Animation",
+    "idee": "Ein rotierendes Zahnrad mischt Bälle in einem Ring bis zur Explosion."
   },
   {
     "netz": "Instagram",
@@ -165,8 +191,8 @@
     "dauer": null,
     "datum": "22.12.2026",
     "url": "https://www.instagram.com/reel/DhQipa0BVRv",
-    "art": "3D-Simulation",
-    "idee": "Ein rotierender Metallroller zerquetscht Kugeln in einem Behälter."
+    "art": "Physik-Simulation",
+    "idee": "Ein rotierender Roller zerquetscht Kugeln in einem Behälter."
   },
   {
     "netz": "Instagram",
@@ -178,21 +204,21 @@
     "dauer": "22s",
     "datum": "27.11.2026",
     "url": "https://www.instagram.com/reel/DgQhxwZhyyp",
-    "art": "Physik-Simulation",
-    "idee": "Eine dreieckige Form hüpft Treppen herunter und wird dabei rund."
+    "art": "2D-Physik-Simulation",
+    "idee": "Ein Dreieck springt Treppen herunter und wird immer runder."
   },
   {
     "netz": "Instagram",
     "konto": "@softmeter.asmr",
     "titel": "0% vs 100% Soft Pill and Ring vs Hooks #satisfying #asmr #physics #simulation #blender #3danimation ...",
-    "aufrufe": "8.7M",
-    "faktor": "113.9",
+    "aufrufe": "8.9M",
+    "faktor": "116.6",
     "follower": "4.8K",
     "dauer": null,
     "datum": "09.12.2026",
     "url": "https://www.instagram.com/reel/DgvMHa4hUBN",
-    "art": "3D-Animation",
-    "idee": "Ein goldenes Objekt interagiert mit Strukturen bei veränderter Weichheit."
+    "art": "3D-Simulation ASMR",
+    "idee": "Veränderung der Physik eines goldenen Objekts bei steigender Weichheit."
   },
   {
     "netz": "Instagram",
@@ -200,90 +226,103 @@
     "titel": "One giant ball. Two metal rods. Unstoppable multiplication! 🔥\n\nWhenever a ball gets trapped between ...",
     "aufrufe": "251.5K",
     "faktor": "5.8",
-    "follower": "1.3K",
+    "follower": "1.6K",
     "dauer": null,
     "datum": "12.12.2026",
     "url": "https://www.instagram.com/reel/Dg2Z9q_IKI0",
     "art": "Physik-Simulation",
-    "idee": "Ein Roboterstab drückt gegen eine wachsende Anzahl farbiger Bälle."
+    "idee": "Roboterstab drückt auf Kugeln in einem Kreis bis zum Ausbruch."
   },
   {
     "netz": "Instagram",
     "konto": "@satisfylab.hq",
     "titel": "Part 45 · Every press doubles them. Watch 1 ball become 10,000. 6-piston edition ⚙️ Sunset edition 🌅...",
-    "aufrufe": "652.4K",
+    "aufrufe": "652.7K",
     "faktor": "16.3",
-    "follower": "572",
+    "follower": "570",
     "dauer": null,
     "datum": "04.12.2026",
     "url": "https://www.instagram.com/reel/DggotXMTFgV",
-    "art": "Simulation",
-    "idee": "Eine digitale Maschine sammelt eine wachsende Anzahl hüpfender Partikel."
+    "art": "Animation Simulation",
+    "idee": "Digitale Maschine sammelt ansteigende Anzahl springender Partikel."
   },
   {
     "netz": "Instagram",
     "konto": "@cabinetofphysics",
     "titel": "Can you name the song before the snow settles?\n\nA double pendulum swings through blocks of ice. Ever...",
-    "aufrufe": "3.5M",
+    "aufrufe": "3.6M",
     "faktor": "10.0",
-    "follower": "12.7K",
+    "follower": "12.8K",
     "dauer": null,
     "datum": "07.12.2026",
     "url": "https://www.instagram.com/reel/DgpKuRgtBJg",
     "art": "Physik-Simulation",
-    "idee": "Ein Objekt prallt gegen Blöcke und verwandelt sie in Schneepartikel."
+    "idee": "Ein Objekt springt durch Blöcke und verwandelt diese in Schnee."
   },
   {
     "netz": "Instagram",
     "konto": "@vexoraball",
     "titel": "The crushing tube satisfying ball \n#Simulation #SatisfyingReels #hydraulicpress #asmr #physicssimula...",
-    "aufrufe": "2.8M",
-    "faktor": "264.5",
-    "follower": "786",
+    "aufrufe": "2.9M",
+    "faktor": "272.4",
+    "follower": "1.1K",
     "dauer": null,
     "datum": "21.12.2026",
     "url": "https://www.instagram.com/reel/DhN9-TWS9va",
-    "art": "Physik-Simulation",
-    "idee": "Ein mechanischer Arm drückt Kugeln in einem Kreis, bis sie überlaufen."
+    "art": "Digitale Simulation",
+    "idee": "Mechanischer Arm drückt Kugeln in einem Kreis bis zum Überlaufen."
+  },
+  {
+    "netz": "Instagram",
+    "konto": "@mightometer",
+    "titel": "Can ANY Animal Dive Down to the Titanic?\n\n #reels #animals #ocean #titanic #whale #orca #grandcanyon...",
+    "aufrufe": "117.5K",
+    "faktor": "34.6",
+    "follower": "15",
+    "dauer": null,
+    "datum": "17.12.2026",
+    "url": "https://www.instagram.com/reel/DhDqbF4TOag",
+    "art": "Motion-Grafik",
+    "idee": "Vergleichstabelle misst Tauchtiefe von Tieren an Landmarken."
   },
   {
     "netz": "Instagram",
     "konto": "@infiniteslice01",
     "titel": "Eggplant vs 1000 cuts #satisfying #oddlysatisfyingvideo #asmr",
     "aufrufe": "489.3K",
-    "faktor": "7.7",
-    "follower": "90.7K",
+    "faktor": "7.6",
+    "follower": "91K",
     "dauer": null,
     "datum": "26.11.2026",
     "url": "https://www.instagram.com/reel/DgNobhDIpGM",
     "art": "3D-Simulation",
-    "idee": "Ein Messer schneidet eine Aubergine in immer mehr kleine Würfel."
+    "idee": "Messer schneidet eine Aubergine in immer mehr kleine Würfel."
   },
   {
     "netz": "Instagram",
     "konto": "@thesimbient",
     "titel": "Pizza oven to the Sun's core: how deep does a hot ball melt?\n\nFive 20 cm iron balls, heated from a p...",
     "aufrufe": "5.3M",
-    "faktor": "107.1",
+    "faktor": "107.3",
     "follower": "2.5K",
     "dauer": null,
     "datum": "08.12.2026",
     "url": "https://www.instagram.com/reel/DgsHmtFBh9m",
-    "art": "3D-Animation",
-    "idee": "Eine Metallkugel schmilzt sich unterschiedlich tief durch einen Eisblock."
+    "art": "Animation Simulation",
+    "idee": "Simulierter Vergleich, wie tief heiße Eisenkugeln in Eis schmelzen."
   },
   {
     "netz": "Instagram",
-    "konto": "@bouncelegant",
-    "titel": "0% vs 100% Hard Sphere x Torus Soft Body 3D Simulation\n Follow me for daily original 3D physics simu...",
-    "aufrufe": "656.4K",
-    "faktor": "4.7",
-    "follower": "121.2K",
+    "konto": "@abhishekrblx",
+    "titel": "Today,🤫most I've got something special for you ! Cars & Van vs Giant Hammer. If you enjoyed this vid...",
+    "aufrufe": "15.7M",
+    "faktor": "9.2",
+    "follower": "24.6K",
     "dauer": null,
-    "datum": "19.12.2026",
-    "url": "https://www.instagram.com/reel/DhIc9huI2-y",
-    "art": "3D-Simulation",
-    "idee": "Ein Ball fällt durch schwebende Ringe mit variierender Materialphysik."
+    "datum": "01.12.2026",
+    "url": "https://www.instagram.com/reel/DgY-Ad3DAwK",
+    "art": "3D-Animation",
+    "idee": "Ein großer Hammer plättet rollende Kugeln mit Gesichtern auf einer Straße."
   },
   {
     "netz": "Instagram",
@@ -296,7 +335,7 @@
     "datum": "29.11.2026",
     "url": "https://www.instagram.com/reel/DgUEcBKIjJ9",
     "art": "Simulation",
-    "idee": "Drei Türme aus fallenden Partikeln treten in einem Rennen gegeneinander an."
+    "idee": "Drei fallende Partikel-Türme im Wettrennen um ein numerisches Ziel."
   },
   {
     "netz": "TikTok",
@@ -308,8 +347,8 @@
     "dauer": "32s",
     "datum": "30.11.2026",
     "url": "https://www.tiktok.com/@izen.thecaptain/video/7713861451223698708",
-    "art": "3D-Simulation",
-    "idee": "Eine Frucht wird in immer mehr Stücke geschnitten bis zur Explosion."
+    "art": "3D-Animation",
+    "idee": "Eine Frucht wird in einer Simulation tausendfach zerschnitten."
   },
   {
     "netz": "TikTok",
@@ -322,7 +361,20 @@
     "datum": "17.12.2026",
     "url": "https://www.tiktok.com/@clipperke254/video/7720116190428843295",
     "art": "3D-Animation",
-    "idee": "Eine Münze mit vielen Seiten rollt eine Rampe hinab und wird zum Stern."
+    "idee": "Münze mit 100 Seiten rollt und verwandelt sich in einen Stern."
+  },
+  {
+    "netz": "TikTok",
+    "konto": "@sagmatejer",
+    "titel": "Physics Are Amazing. #physics #fisica #Science #physicsexperiment #fypviral",
+    "aufrufe": "453.8K",
+    "faktor": "3.1",
+    "follower": "11.5K",
+    "dauer": "53s",
+    "datum": "11.12.2026",
+    "url": "https://www.tiktok.com/@sagmatejer/video/7717885851765607694",
+    "art": "3D-Animation",
+    "idee": "Demonstration der Physik beim Herablassen eines Sarges."
   },
   {
     "netz": "TikTok",
@@ -334,8 +386,8 @@
     "dauer": "35s",
     "datum": "01.12.2026",
     "url": "https://www.tiktok.com/@the.viral.potato/video/7714348704014060822",
-    "art": "Simulation",
-    "idee": "Zwei Arme schöpfen und drücken eine Menge bunter Bälle in einem Ring."
+    "art": "Digital-Simulation",
+    "idee": "Pivodierende Arme schöpfen und bewegen Bälle in einem Ring."
   },
   {
     "netz": "TikTok",
@@ -348,7 +400,7 @@
     "datum": "30.11.2026",
     "url": "https://www.tiktok.com/@dlg5163/video/7713799219206753550",
     "art": "3D-Animation",
-    "idee": "Eine Figur springt zwischen federnden Kugeln in einer surrealen Landschaft."
+    "idee": "Figur springt über gummartige Kugeln in surrealer Landschaft."
   },
   {
     "netz": "TikTok",
@@ -361,7 +413,20 @@
     "datum": "12.12.2026",
     "url": "https://www.tiktok.com/@xbongobeatsx/video/7718428040912473375",
     "art": "3D-Simulation",
-    "idee": "Zwei rotierende Arme räumen farbige Kugeln aus einem runden Behälter."
+    "idee": "Rotierende Arme räumen bunte Kugeln aus einem kreisrunden Behälter."
+  },
+  {
+    "netz": "TikTok",
+    "konto": "@batmenlondon",
+    "titel": "Why doesn't half a car fall over? Why doesn't half a car fall over? 🚗 Saw your car in half lengthwis... #gyroscope #3danimation #usa",
+    "aufrufe": "570.9K",
+    "faktor": "566.9",
+    "follower": "9.8K",
+    "dauer": "61s",
+    "datum": "18.12.2026",
+    "url": "https://www.tiktok.com/@batmenlondon/video/7720715340438637846",
+    "art": "3D-Animation",
+    "idee": "Simulation eines längs halbierten Autos mit Gyroskopen."
   },
   {
     "netz": "TikTok",
@@ -374,7 +439,7 @@
     "datum": "15.12.2026",
     "url": "https://www.tiktok.com/@softmeter.asmr/video/7719594800307096865",
     "art": "3D-Simulation",
-    "idee": "Ein violetter Schlauch drückt wiederholt auf einen Kegel und verformt ihn."
+    "idee": "Transparente Röhre drückt auf einen konischen Kegel."
   },
   {
     "netz": "TikTok",
@@ -387,7 +452,7 @@
     "datum": "06.12.2026",
     "url": "https://www.tiktok.com/@bouncelegant6/video/7716149181487910166",
     "art": "CGI-Simulation",
-    "idee": "Geometrische Formen morphem und zeigen unterschiedliche Materialweichheit."
+    "idee": "Dreiecke rollen und morphen sich in Formen mit mehr Ecken."
   },
   {
     "netz": "TikTok",
@@ -400,7 +465,7 @@
     "datum": "11.12.2026",
     "url": "https://www.tiktok.com/@lagooncoolhq/video/7717948212635602194",
     "art": "2D-Animation",
-    "idee": "Animierte Tacho-Anzeigen zeigen gesetzliche Tempolimits verschiedener Länder."
+    "idee": "Animierter Tacho vergleicht Tempolimits verschiedener Länder."
   },
   {
     "netz": "TikTok",
@@ -413,7 +478,7 @@
     "datum": "17.12.2026",
     "url": "https://www.tiktok.com/@safetensors3d/video/7720415886355582247",
     "art": "3D-Animation",
-    "idee": "Burger-Zutaten werden fallengelassen und in einer Physik-Challenge gestapelt."
+    "idee": "Physikbasierte Challenge mit fallenden und stapelnden Burger-Zutaten."
   },
   {
     "netz": "TikTok",
@@ -426,7 +491,7 @@
     "datum": "17.12.2026",
     "url": "https://www.tiktok.com/@bounce_harmony/video/7720329171783781662",
     "art": "Physik-Simulation",
-    "idee": "Ein Pendelarm sammelt stationäre Bälle auf, um einen Ring zu bilden."
+    "idee": "Pendelarm sammelt stationäre Bälle zu einem Ring ein."
   },
   {
     "netz": "TikTok",
@@ -438,8 +503,34 @@
     "dauer": "72s",
     "datum": "09.12.2026",
     "url": "https://www.tiktok.com/@tricks.ma/video/7717421949877570855",
-    "art": "3D-Simulation",
-    "idee": "Objekte mit verschiedenen Weichheitsgraden interagieren mit Oberflächen."
+    "art": "3D-Physik-Simulation",
+    "idee": "Weiche Objekte mit unterschiedlichem Härtegrad interagieren mit Flächen."
+  },
+  {
+    "netz": "TikTok",
+    "konto": "@infotainment784",
+    "titel": "**How to Build an Underwater Hotel Room (Engineering Breakdown) 🌊🏨** Ever wondered how underwater ho... #underwaterhotel #engineering #oceanlife #deepsea #architecture",
+    "aufrufe": "184.9K",
+    "faktor": "196.3",
+    "follower": "2.1K",
+    "dauer": "67s",
+    "datum": "08.12.2026",
+    "url": "https://www.tiktok.com/@infotainment784/video/7716985332243238151",
+    "art": "3D-Animation Simulation",
+    "idee": "Schritt-für-Schritt-Engineering-Simulation eines Unterwasserhotels."
+  },
+  {
+    "netz": "TikTok",
+    "konto": "@factslabx",
+    "titel": "Physics Are Amazing.#physics #fisica #science #usa #unitedstate",
+    "aufrufe": "190.8K",
+    "faktor": "10.7",
+    "follower": "4.4K",
+    "dauer": "65s",
+    "datum": "11.12.2026",
+    "url": "https://www.tiktok.com/@factslabx/video/7717958916017048846",
+    "art": "3D-Animation",
+    "idee": "Physik-Szenarien und Überlebensmechaniken in Simulationen."
   },
   {
     "netz": "TikTok",
@@ -451,8 +542,8 @@
     "dauer": "73s",
     "datum": "06.12.2026",
     "url": "https://www.tiktok.com/@21096794iw3/video/7716107166523854110",
-    "art": "Simulation",
-    "idee": "Eine Gummi-Ente wird wiederholt von einem Messer in Würfel geschnitten."
+    "art": "Digitale Simulation",
+    "idee": "Digitale Gummi-Ente wird wiederholt von einem Messer in Würfel geschnitten."
   },
   {
     "netz": "TikTok",
@@ -464,8 +555,8 @@
     "dauer": "73s",
     "datum": "09.12.2026",
     "url": "https://www.tiktok.com/@kkuriosu/video/7717182927389330696",
-    "art": "Simulation",
-    "idee": "Bunte Bälle fallen in einen Behälter und werden durch Zahnräder recycelt."
+    "art": "Digitale Simulation",
+    "idee": "Bunte Bälle fallen in einen Behälter und recyceln über Zahnräder."
   },
   {
     "netz": "TikTok",
@@ -477,20 +568,7 @@
     "dauer": "16s",
     "datum": "13.12.2026",
     "url": "https://www.tiktok.com/@satisfyingneon.2d/video/7718617577148140833",
-    "art": "2D-Animation",
+    "art": "2D-Animation Simulation",
     "idee": "Formen werden auf einem Fließband rund geschliffen."
-  },
-  {
-    "netz": "TikTok",
-    "konto": "@satisfying.race",
-    "titel": "Follow for more 🤯💫 #satisfyingvideos #asmr #blowup #viral",
-    "aufrufe": "5.5M",
-    "faktor": "43.3",
-    "follower": "44.5K",
-    "dauer": "51s",
-    "datum": "09.12.2026",
-    "url": "https://www.tiktok.com/@satisfying.race/video/7717412200142490913",
-    "art": "Physik-Simulation",
-    "idee": "Die Anzahl von Bällen verdoppelt sich in jedem Schritt in einem Oval."
   }
 ]

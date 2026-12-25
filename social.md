@@ -2,7 +2,7 @@
 
 **@marblemeltdown** — "Every crushed ball makes the cog bigger... until it fits perfectly ⚙️
 1 ball, 1 tiny cog. Every ball..."
-   5.2M views (855.3x their median of 6.1K) · 2K followers · posted 2026-12-01
+   5.2M views (858.4x their median of 6.1K) · 2K followers · posted 2026-12-01
    https://www.instagram.com/reel/DgaHtpphDjj
    **reel_concept**: An animated simulation shows balls filling a rotating cog mechanism that continuously expands as more balls are added until it fills the entire frame.
    **niche**: Entertainment
@@ -61,7 +61,7 @@
 
 **@physics.pop** — "Brain off, eyes on! 🫧
 #satisfying #oddlysatisfying #physics #simulation"
-   10M views (10.2x their median of 980.5K) · 11.9K followers · posted 2026-12-19
+   10.4M views (10.5x their median of 987.8K) · 12.3K followers · posted 2026-12-19
    https://www.instagram.com/reel/DhISR9atjpS
    **reel_concept**: An animation shows a mechanical gear mechanism filling a circular container with small, colorful spheres.
    **niche**: Digital Art & Simulation
@@ -92,7 +92,7 @@
 Gary had a completely different question.
 
 #..."
-   3M views (36.5x their median of 81.1K) · 6.7K followers · posted 2026-12-18
+   3M views (35.6x their median of 83.3K) · 6.9K followers · posted 2026-12-18
    https://www.instagram.com/reel/DhEoZeTs4E4
    **reel_concept**: A 3D animation explains the mechanical assembly of a ball bearing, concluding with a comedic character-driven twist.
    **niche**: Educational / Technology
@@ -122,7 +122,7 @@ Gary had a completely different question.
 **@segmentzerostories** — "Comment ZERO and I’ll send you how this 3D train animation was made.
 
 Why did this steam train drink..."
-   537.6K views (10.8x their median of 49.6K) · 26.2K followers · posted 2026-12-10
+   539.3K views (10.8x their median of 50K) · 26.8K followers · posted 2026-12-10
    https://www.instagram.com/reel/Dgw4sSbNhOH
    **reel_concept**: A 3D animated physics breakdown explaining how trains scoop water from a track trough while in motion.
    **niche**: Education
@@ -150,7 +150,7 @@ Why did this steam train drink..."
      demographics: General audience interested in animation, technology, or trivia, 18-35 years old.
 
 **@wherewatergoesgame** — "One spring on a dry meadow, a river dug down from it, then a second one off the same pond in another..."
-   174.2K views (5.2x their median of 33.4K) · 3K followers · posted 2026-12-10
+   174.2K views (5.2x their median of 33.4K) · 3.1K followers · posted 2026-12-10
    https://www.instagram.com/reel/DgyCrV4zMwP
    **reel_concept**: A 3D simulation video depicts a small island where a river originates from a spring, splits into two paths, and irrigates the land.
    **niche**: Digital Art
@@ -207,7 +207,7 @@ Why did this steam train drink..."
      demographics: Broad audience interested in satisfying visual content, 18-35 age range.
 
 **@vtoonnation** — "What's going on here 🤣 #viralvideos #animation #foryou #viral"
-   176.7K views (30.2x their median of 5.8K) · 53.2K followers · posted 2026-12-17
+   176.7K views (30.2x their median of 5.8K) · 54.3K followers · posted 2026-12-17
    https://www.instagram.com/reel/DhCBaIiot0F
    **reel_concept**: The video compares a real-life video of a photographer interacting with a lion to a cartoon animation of the same scene.
    **niche**: Entertainment
@@ -235,7 +235,7 @@ Why did this steam train drink..."
 
 **@hiddenhome.3d** — "How a Fence Becomes a Missile Defense System
 Send this to the neighbour whose ball always ends up in..."
-   1.3M views (307.6x their median of 4.1K) · 197.1K followers · posted 2026-12-11
+   1.3M views (310.5x their median of 4.1K) · 198K followers · posted 2026-12-11
    https://www.instagram.com/reel/Dg0lqGTB8hw
    **reel_concept**: An animated 3D simulation shows an increasingly absurd and militarized escalation to solve the simple problem of building a privacy fence.
    **niche**: Technology & Education
@@ -263,7 +263,7 @@ Send this to the neighbour whose ball always ends up in..."
      demographics: General audience, likely adults 18-35 interested in animation and satire.
 
 **@wee.scot.cat** — "Jiggle physics test #animals"
-   843.1K views (39.2x their median of 21.5K) · 1.4K followers · posted 2026-12-21
+   871.2K views (40.5x their median of 21.5K) · 1.4K followers · posted 2026-12-21
    https://www.instagram.com/reel/DhN85yrO-A_
    **reel_concept**: This video is a mock physics simulation showing various 3D animated animals being poked to see how much their bodies jiggle.
    **niche**: Entertainment
@@ -292,7 +292,7 @@ Send this to the neighbour whose ball always ends up in..."
 
 **@obad.animation** — "#animation #funnyanimation #comedyanimation #cartoonanimation
 #animationreels"
-   766.9K views (4.3x their median of 176.8K) · 222.3K followers · posted 2026-12-01
+   766.9K views (4.3x their median of 176.8K) · 223.6K followers · posted 2026-12-01
    https://www.instagram.com/reel/DgaJh0msE_f
    **reel_concept**: An animated video featuring various humorous scenarios where characters react to sound and situations through animation.
    **niche**: Entertainment
@@ -322,7 +322,7 @@ Subject: Motivation. 🟡
 
 This is not a mission.
 This is a normal day for the Sti..."
-   234.8K views (3.8x their median of 62.3K) · 41K followers · posted 2026-12-12
+   252.6K views (4.1x their median of 62.3K) · 41.3K followers · posted 2026-12-12
    https://www.instagram.com/reel/Dg1_H6PpYyS
    **reel_concept**: A 3D animated character representing 'Motivation' fights a robot in a training simulation, showcasing various combat moves while a narrative voiceover plays.
    **niche**: Entertainment
@@ -350,7 +350,7 @@ This is a normal day for the Sti..."
      demographics: Male-skewed audience, ages 16-35, fans of action cinema and video games.
 
 **@thebreakpointlab** — "Where did this triangle fall from? Every hit adds one point, from 3 to 100. #satisfying #oddlysatisf..."
-   2.4M views (1048.1x their median of 2.3K) · 21 followers · posted 2026-12-22
+   3.1M views (1321.8x their median of 2.3K) · 186 followers · posted 2026-12-22
    https://www.instagram.com/reel/DhQw02nqRVe
    **reel_concept**: A 3D simulation video showing a simple geometric shape transforming into complex gears and eventually cutting through a platform.
    **niche**: Animation/Simulation
@@ -380,7 +380,7 @@ This is a normal day for the Sti..."
 
 **@glowf_all** — "🔪🔪 1 BALL vs 2 CHEF KNIVES! Can it reach 1,000,000 balls? 😱🔥
 #satisfying #physics #simulation #oddly..."
-   573K views (267.9x their median of 2.1K) · 1.6K followers · posted 2026-12-06
+   573.9K views (268.3x their median of 2.1K) · 1.7K followers · posted 2026-12-06
    https://www.instagram.com/reel/DgmYAAZOBq7
    **reel_concept**: A computer-generated simulation shows two chef knives rotating like clock hands to push 1 million tiny balls around a circle while a counter tracks the number of balls.
    **niche**: Satisfying Content
@@ -407,37 +407,10 @@ This is a normal day for the Sti..."
      audience_is_global: true
      demographics: Wide range of ages, generally interested in visual satisfaction or tech/CGI content.
 
-**@myflyingpig** — "What’s going on here?!🐽"
-   1.5M views (3.1x their median of 500.8K) · 158.2K followers · posted 2026-12-22
-   https://www.instagram.com/reel/DhPymMNonkK
-   **reel_concept**: The video shows a simulation of various shapes and colors (like pasta and small figures) being sorted and organized inside a rotating mechanical structure.
-   **niche**: Entertainment
-   **hook_0_3s**:
-     visual: A small figure begins to move inside a rotating circular mechanical structure.
-     audio: Rhythmic, synthesized beats with mechanical sounds start immediately.
-   **format**:
-     style: Animation/Simulation
-     intended_value: Entertainment
-     is_looped: true
-     template: A physics simulation fills a rotating container with various objects, organizing them into distinct patterns as the container spins. The video captures the satisfying process of chaos becoming order until the container is fully saturated.
-   **effort**:
-     time: within a week
-     barrier: Requires knowledge of 3D modeling and physics simulation software to create the animation.
-   **execution**:
-     pacing: Moderate
-     visual_changes: Moderate
-   **audio**:
-     audio_mix: Music + SFX
-     sfx_present: true
-   **audience**:
-     culture_region: Global
-     audience_is_global: true
-     demographics: Broad, likely younger audience interested in visual stim/satisfying content.
-
 **@rendervault_3d** — "0% vs 100% Sliding Cylinder x Torus Soft Body 3D Simulation
 
 #satisfying #asmr #viralreel #blender #..."
-   204.5K views (7.7x their median of 26.7K) · 389 followers · posted 2026-11-28
+   204.6K views (7.7x their median of 26.7K) · 389 followers · posted 2026-11-28
    https://www.instagram.com/reel/DgS01kARRmy
    **reel_concept**: A 3D animation visualizes a metallic object increasing its softness through incremental physical interactions.
    **niche**: 3D Art
@@ -469,7 +442,7 @@ This is a normal day for the Sti..."
 #HermesShoes
 #HermesHome
 #Hermes"
-   23.1M views (60.5x their median of 382K) · 15.7M followers · 17s · posted 2026-11-26
+   23.1M views (60.5x their median of 382.4K) · 15.7M followers · 17s · posted 2026-11-26
    https://www.instagram.com/reel/DgMwM6jA0Ef
    **reel_concept**: An animated, hand-drawn style sequence featuring various objects appearing and moving across a painted landscape.
    **niche**: Art and Animation
@@ -499,7 +472,7 @@ Same metal bar. Same drop.
 Only the chain gets finer.
 
 The last one wraps aroun..."
-   191K views (29.3x their median of 6.5K) · 372 followers · posted 2026-12-06
+   198.1K views (30.4x their median of 6.5K) · 372 followers · posted 2026-12-06
    https://www.instagram.com/reel/DgmKQ0exAtE
    **reel_concept**: A 3D simulation video demonstrating a mesh being pushed through a cylindrical object, increasing in complexity with each repetition.
    **niche**: Digital Art
@@ -529,7 +502,7 @@ The last one wraps aroun..."
 
 **@craftblendy** — "Energy Ball vs Water Simulation 
 #blender #3d #simulation #asmr #pokemon"
-   442.6K views (5.6x their median of 78.4K) · 58.6K followers · posted 2026-12-01
+   442.6K views (5.6x their median of 78.4K) · 58.8K followers · posted 2026-12-01
    https://www.instagram.com/reel/DgZ_NMPItx5
    **reel_concept**: A series of 3D animations showing different elements dropped into a liquid cube to create unique visual reactions.
    **niche**: Digital Art
@@ -561,7 +534,7 @@ The last one wraps aroun..."
 📲 Download Brimburst on the App Store
 ⚠️ Flashing lights
 ..."
-   117.6K views (3.1x their median of 38.5K) · 5.9K followers · posted 2026-12-24
+   334.2K views (5.2x their median of 64.5K) · 6.4K followers · posted 2026-12-24
    https://www.instagram.com/reel/DhWYzklsdEb
    **reel_concept**: A 3D animated simulation of a rotating gear mixing colored balls inside a ring until they explode.
    **niche**: Satisfying / ASMR
@@ -648,7 +621,7 @@ Created using @syntx_ai @syntx_global
      demographics: Broad audience, skewed towards younger demographics interested in satisfying visual content.
 
 **@neroandpaco** — "In the snowy mountains, Paco continues to discover a whole new world. And this time, he meets its fe..."
-   4.7M views (7.7x their median of 614.9K) · 189.3K followers · posted 2026-12-22
+   4.9M views (5.7x their median of 847.5K) · 189.3K followers · posted 2026-12-22
    https://www.instagram.com/reel/DhQrhqJBmjR
    **reel_concept**: Various 3D animated forest animals react to mysterious objects appearing in the snow.
    **niche**: Entertainment
@@ -734,7 +707,7 @@ A glowing orange trian..."
      demographics: General audience; ages 13-35
 
 **@softmeter.asmr** — "0% vs 100% Soft Pill and Ring vs Hooks #satisfying #asmr #physics #simulation #blender #3danimation ..."
-   8.7M views (113.9x their median of 76.3K) · 4.8K followers · posted 2026-12-09
+   8.9M views (116.6x their median of 76.3K) · 4.8K followers · posted 2026-12-09
    https://www.instagram.com/reel/DgvMHa4hUBN
    **reel_concept**: This is a 3D animation video demonstrating how a golden object's physics change as the 'softness' variable increases.
    **niche**: Digital Art & Design
@@ -765,7 +738,7 @@ A glowing orange trian..."
 **@cutcountshorts** — "Grapes vs 10,000 cuts #satisfying #oddlysatisfying #asmr
 
 Four rounds, from 10 cuts to 10,000. By th..."
-   3.7M views (7.0x their median of 538.4K) · 81.9K followers · posted 2026-11-30
+   3.7M views (7.0x their median of 538.4K) · 82.7K followers · posted 2026-11-30
    https://www.instagram.com/reel/DgXpKBpRgVq
    **reel_concept**: A screen-recorded simulation of a digital knife repeatedly slicing a bunch of grapes into millions of microscopic cubes.
    **niche**: Gaming
@@ -796,7 +769,7 @@ Four rounds, from 10 cuts to 10,000. By th..."
 **@motionfluxfx** — "One giant ball. Two metal rods. Unstoppable multiplication! 🔥
 
 Whenever a ball gets trapped between ..."
-   251.5K views (5.8x their median of 43.4K) · 1.3K followers · posted 2026-12-12
+   251.5K views (5.8x their median of 43.4K) · 1.6K followers · posted 2026-12-12
    https://www.instagram.com/reel/Dg2Z9q_IKI0
    **reel_concept**: A physics simulation shows a robotic rod pressing against an increasing number of colorful balls within a circular enclosure until they explode outward.
    **niche**: Entertainment
@@ -827,7 +800,7 @@ Whenever a ball gets trapped between ..."
 **@zandersen89** — "Was denkt ihr, sollte das angeschafft werden? 
 
 #unfall #autofahren #stau #gaffer #autobahn"
-   485.2K views (39.1x their median of 12.4K) · 1.4K followers · posted 2026-12-18
+   485.2K views (39.1x their median of 12.4K) · 1.7K followers · posted 2026-12-18
    https://www.instagram.com/reel/DhF-I7XtQU8
    **reel_concept**: A 3D animated simulation of a series of cars being magically ejected from a highway into a field after passing a police checkpoint.
    **niche**: Animation
@@ -853,7 +826,7 @@ Whenever a ball gets trapped between ..."
      demographics: Broad, likely younger audience (Gen Z/Alpha) interested in digital art and satisfy-style content.
 
 **@satisfylab.hq** — "Part 45 · Every press doubles them. Watch 1 ball become 10,000. 6-piston edition ⚙️ Sunset edition 🌅..."
-   652.4K views (16.3x their median of 40K) · 572 followers · posted 2026-12-04
+   652.7K views (16.3x their median of 40K) · 570 followers · posted 2026-12-04
    https://www.instagram.com/reel/DggotXMTFgV
    **reel_concept**: A screen-recorded animation shows a digital machine accumulating an increasing number of bouncing particles until it reaches a specific target count.
    **niche**: Satisfying / ASMR
@@ -882,7 +855,7 @@ Whenever a ball gets trapped between ..."
      demographics: Broad, age 13-35, interested in visual stimulation and satisfying content.
 
 **@learningseasons** — "POV: you’re a Poodle 🐩 Thank you to our followers that’s suggested this! If there is an animal you’d..."
-   257.9K views (4.0x their median of 64.8K) · 10K followers · posted 2026-12-12
+   278.6K views (4.2x their median of 65.8K) · 10.2K followers · posted 2026-12-12
    https://www.instagram.com/reel/Dgz98LNx3qC
    **reel_concept**: This is a 3D animated simulation of a poodle's daily routine, presented from a first-person perspective.
    **niche**: Entertainment
@@ -913,7 +886,7 @@ Whenever a ball gets trapped between ..."
 **@cabinetofphysics** — "Can you name the song before the snow settles?
 
 A double pendulum swings through blocks of ice. Ever..."
-   3.5M views (10.0x their median of 353.4K) · 12.7K followers · posted 2026-12-07
+   3.6M views (10.0x their median of 353.4K) · 12.8K followers · posted 2026-12-07
    https://www.instagram.com/reel/DgpKuRgtBJg
    **reel_concept**: A physics simulation video showing a bouncing object colliding with blocks and turning them into snow particles.
    **niche**: Entertainment
@@ -943,7 +916,7 @@ A double pendulum swings through blocks of ice. Ever..."
 
 **@vexoraball** — "The crushing tube satisfying ball 
 #Simulation #SatisfyingReels #hydraulicpress #asmr #physicssimula..."
-   2.8M views (264.5x their median of 10.7K) · 786 followers · posted 2026-12-21
+   2.9M views (272.4x their median of 10.7K) · 1.1K followers · posted 2026-12-21
    https://www.instagram.com/reel/DhN9-TWS9va
    **reel_concept**: A digital simulation shows a mechanical arm rotating within a circle, pushing an increasing number of colored spheres until they overflow.
    **niche**: Satisfying / Digital Art
@@ -972,7 +945,7 @@ A double pendulum swings through blocks of ice. Ever..."
 **@mightometer** — "Can ANY Animal Dive Down to the Titanic?
 
  #reels #animals #ocean #titanic #whale #orca #grandcanyon..."
-   116.9K views (34.4x their median of 3.4K) · 15 followers · posted 2026-12-17
+   117.5K views (34.6x their median of 3.4K) · 15 followers · posted 2026-12-17
    https://www.instagram.com/reel/DhDqbF4TOag
    **reel_concept**: A comparison video measuring how deep different animals can dive, using an animated gauge to show their limits against various landmarks.
    **niche**: Education
@@ -1000,7 +973,7 @@ A double pendulum swings through blocks of ice. Ever..."
      demographics: Broad, likely 13-35 years old, skewing toward male due to gaming-style animation aesthetic.
 
 **@infiniteslice01** — "Eggplant vs 1000 cuts #satisfying #oddlysatisfyingvideo #asmr"
-   489.3K views (7.7x their median of 63.9K) · 90.7K followers · posted 2026-11-26
+   489.3K views (7.6x their median of 64K) · 91K followers · posted 2026-11-26
    https://www.instagram.com/reel/DgNobhDIpGM
    **reel_concept**: A 3D simulation video of a knife slicing an eggplant into increasingly large numbers of cubes, visualized through rapid cuts.
    **niche**: Gaming / Entertainment
@@ -1031,7 +1004,7 @@ A double pendulum swings through blocks of ice. Ever..."
 **@thesimbient** — "Pizza oven to the Sun's core: how deep does a hot ball melt?
 
 Five 20 cm iron balls, heated from a p..."
-   5.3M views (107.1x their median of 49.3K) · 2.5K followers · posted 2026-12-08
+   5.3M views (107.3x their median of 49.3K) · 2.5K followers · posted 2026-12-08
    https://www.instagram.com/reel/DgsHmtFBh9m
    **reel_concept**: An animated simulation comparing how deep a hot iron ball can melt through a block of ice based on varying degrees of temperature.
    **niche**: Education
@@ -1086,36 +1059,6 @@ Five 20 cm iron balls, heated from a p..."
      audience_is_global: true
      demographics: Broad, skewed towards younger viewers interested in digital content and short-form animation.
 
-**@bouncelegant** — "0% vs 100% Hard Sphere x Torus Soft Body 3D Simulation
- Follow me for daily original 3D physics simu..."
-   656.4K views (4.7x their median of 140.6K) · 121.2K followers · posted 2026-12-19
-   https://www.instagram.com/reel/DhIc9huI2-y
-   **reel_concept**: A 3D simulation video demonstrating varying levels of material physics as a ball falls through floating rings onto a base.
-   **niche**: Technology
-   **hook_0_3s**:
-     visual: A ball is shown suspended above a stack of three floating golden rings with a marble base below, immediately dropping.
-     text: 0% SOFT
-     audio: A rhythmic percussive beat starts immediately.
-   **format**:
-     style: 3D Animation
-     intended_value: Entertainment
-     is_looped: true
-     template: A static framing shows a repeated animation cycle where an object interacts with obstacles. Text at the top updates to indicate a variable setting as the animation physics change with each iteration.
-   **effort**:
-     time: within a week
-     barrier: Requires intermediate-to-advanced proficiency in 3D modeling and physics simulation software (e.g., Blender, Cinema 4D).
-   **execution**:
-     pacing: Moderate
-     text_overlays: Static text
-     visual_changes: Moderate
-   **audio**:
-     audio_mix: Raw/Ambient
-     sfx_present: true
-   **audience**:
-     culture_region: Global/Internet Culture
-     audience_is_global: true
-     demographics: General audience, skewing towards younger digital natives interested in satisfying or experimental visuals.
-
 **@ttuttle251** — "1 ball vs 1,000 balls. Pick one before floor 10
 
 Three towers climb one floor at a time in this code..."
@@ -1147,7 +1090,7 @@ Three towers climb one floor at a time in this code..."
      demographics: Broad, general audience, likely younger demographics interested in satisfying or time-killing content.
 
 **@realoutliners** — "Why Soldiers Had To Pass This Teeth Check 🧐"
-   545.6K views (4.3x their median of 126.5K) · 160.5K followers · posted 2026-12-01
+   545.6K views (4.2x their median of 129.4K) · 160.6K followers · posted 2026-12-01
    https://www.instagram.com/reel/Dgabgndvd8r
    **reel_concept**: A 3D animated explainer video detailing a bizarre historical military recruitment test used during the American Civil War.
    **niche**: History
@@ -1173,6 +1116,62 @@ Three towers climb one floor at a time in this code..."
      culture_region: Global/English-speaking
      audience_is_global: true
      demographics: Likely males aged 18-35 interested in history, trivia, or animation.
+
+**@theasholly** — "Comment PROMPT if you want to know how I created this video.
+#classyashollyglobal#viralreeĺs"
+   32.4M views (2859.8x their median of 11.3K) · 99.3K followers · posted 2026-11-28
+   https://www.instagram.com/reel/DgTQNabCSU-
+   **reel_concept**: A 3D animated video shows a man driving a moped on a muddy, pothole-filled road while his female passenger bounces exaggeratedly on the back seat.
+   **niche**: Entertainment
+   **hook_0_3s**:
+     visual: A man driving a moped hits a bump, causing his female passenger to bounce uncontrollably and humorously.
+     audio: A rhythmic, comedic sound effect synchronized with the bounce, accompanied by light background music.
+   **format**:
+     style: 3D Animation
+     intended_value: Entertainment
+     is_looped: true
+     template: A comedic animation depicts characters experiencing a physical mishap while traveling. The sequence relies on exaggerated physics and repeated motions to create humor, ending just before the loop resets for continuous viewing.
+   **effort**:
+     time: more than a week
+     barrier: Requires advanced 3D animation skills, character modeling, rigging, and motion physics simulation.
+   **execution**:
+     pacing: Moderate
+     visual_changes: Moderate
+   **audio**:
+     audio_mix: Raw/Ambient
+     sfx_present: true
+   **audience**:
+     culture_region: Global/General
+     audience_is_global: true
+     demographics: General audience, likely younger demographics interested in animation and viral comedy.
+
+**@dna_evolution_archive** — "Can Pet Humans Escape a Giant Glass Tank #pethuman #alien #engineering #bricks #building #escape"
+   1.2M views (22.3x their median of 52.4K) · 2.6K followers · 103s · posted 2026-12-23
+   https://www.instagram.com/reel/DhSgJl6ikW-
+   **reel_concept**: This video shows a 3D animated simulation of tiny humans working together to build complex structures out of blocks to reach a bowl of food for their alien owner.
+   **niche**: Gaming
+   **hook_0_3s**:
+     visual: A wide shot of a group of tiny human figures in a glass tank looking up at an alien who has just placed a bowl of food out of reach.
+     text: A PROBLEM HUNGRY
+     audio: A clear, upbeat narrator speaks immediately, 'You and the other pet humans are so hungry.'
+   **format**:
+     style: Gameplay simulation screen recording
+     intended_value: Entertainment
+     template: The video follows a cyclical problem-solving format where a group attempts a task, encounters a failure point, and iterates with a new building strategy. Each successful iteration advances the group closer to the goal until the final objective is achieved.
+   **effort**:
+     time: within a week
+     barrier: Requires knowledge of 3D physics-based simulation engines or gameplay recording skills.
+   **execution**:
+     pacing: Fast
+     text_overlays: Guiding text
+     visual_changes: High
+   **audio**:
+     audio_mix: Voice + Ambient game sound effects
+     sfx_present: true
+   **audience**:
+     culture_region: Global/English-speaking digital audience.
+     audience_is_global: true
+     demographics: Broad audience, typically teens to young adults interested in satisfying or gaming content.
 
 ## TikTok
 
@@ -2262,6 +2261,35 @@ Three towers climb one floor at a time in this code..."
      audience_is_global: true
      demographics: Broad audience; typically younger generations interested in gaming and satisfying content.
 
+**@siobhofnbxu** — "What If You Were Born With MORE POWER Than A Human Body HOLD? #whatif #storytime #ifverses"
+   271.8K views (26.6x their median of 10.2K) · 13.7K followers · 263s · posted 2026-12-23
+   https://www.tiktok.com/@siobhofnbxu/video/7722581298543398157
+   **tiktok_concept**: An animated explainer video using a hypothetical scenario to illustrate physical and cosmic concepts.
+   **niche**: Education
+   **hook_0_3s**:
+     visual: An animated character sits in a void, followed by a sudden camera shift and pulsating red text.
+     text: What If You Were Born With MORE POWER Than A Human Body Can Hold?
+     audio: Fast-paced narration begins instantly with a rhythmic, energetic tone.
+   **format**:
+     style: Animated short-form storytelling
+     intended_value: Education
+     is_looped: false
+     template: animated hypothetical science scenario
+   **effort**:
+     time: more than a week
+     barrier: Requires professional 2D animation skills, scripting, and voiceover production.
+   **execution**:
+     pacing: Fast
+     text_overlays: Dynamic captions
+     visual_changes: High
+   **audio**:
+     audio_mix: Voice + Background Music
+     sfx_present: true
+   **audience**:
+     culture_region: Global English-speaking audience
+     audience_is_global: true
+     demographics: Teens and young adults interested in science curiosity and entertainment.
+
 **@satisfyingneon.2d** — "The bell rang the moment it turned round 🔔🧀 #satisfyingvideos #shorts"
    1.2M views (17.3x their median of 72K) · 5.9K followers · 16s · posted 2026-12-13
    https://www.tiktok.com/@satisfyingneon.2d/video/7718617577148140833
@@ -2290,31 +2318,3 @@ Three towers climb one floor at a time in this code..."
      culture_region: Global
      audience_is_global: true
      demographics: General audience, skewing younger (Gen Z/Alpha) due to satisfying visual stimulation preference.
-
-**@satisfying.race** — "Follow for more 🤯💫 #satisfyingvideos #asmr #blowup #viral"
-   5.5M views (43.3x their median of 127.2K) · 44.5K followers · 51s · posted 2026-12-09
-   https://www.tiktok.com/@satisfying.race/video/7717412200142490913
-   **tiktok_concept**: A screen recording showing a geometric physics simulation where the number of balls doubles in each step, creating complex, colorful patterns within an oval.
-   **niche**: Technology/Digital Art
-   **hook_0_3s**:
-     visual: A single ball moving back and forth within an oval, connected by a line.
-     text: balls: 1
-     audio: A rhythmic, high-pitched mechanical ticking sound.
-   **format**:
-     style: screen recording
-     intended_value: Entertainment
-     is_looped: true
-     template: generative geometric physics simulation
-   **effort**:
-     time: within an hour
-   **execution**:
-     pacing: Moderate
-     text_overlays: Static text
-     visual_changes: Moderate
-   **audio**:
-     audio_mix: Raw/Ambient
-     sfx_present: true
-   **audience**:
-     culture_region: Global
-     audience_is_global: true
-     demographics: Broad, likely younger demographic interested in relaxing, visual-heavy content.
