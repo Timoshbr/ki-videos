@@ -9,6 +9,8 @@ import xml.etree.ElementTree as ET
 
 API = "https://www.googleapis.com/youtube/v3/"
 MAX_ABOS = 100_000
+# Politik und Zusammenschnitte fremden Materials lassen sich nicht sauber nachmachen
+UNGEEIGNET = re.compile(r"\b(politik|afd|spd|cdu|csu|merz|twitch|leak|clips?|memes?|gta6?|realitytv|trashtv)\b", re.I)
 
 
 def lade(url):
@@ -60,7 +62,7 @@ def shorts(jetzt):
     videos = []
     for v in eintraege:
         # Nur Nischen-Kanäle: große Kanäle und Prominente lassen sich nicht nachmachen
-        if abos.get(v["snippet"]["channelId"], MAX_ABOS + 1) > MAX_ABOS or not ist_deutsch(v["snippet"]):
+        if abos.get(v["snippet"]["channelId"], MAX_ABOS + 1) > MAX_ABOS or UNGEEIGNET.search(v["snippet"]["title"]) or not ist_deutsch(v["snippet"]):
             continue
         start = dt.datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
         stunden = max((jetzt - start).total_seconds() / 3600, 1)

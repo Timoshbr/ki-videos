@@ -187,7 +187,7 @@ const link=(u,t)=>/^https:\/\//.test(u)?`<a href="${sicher(u)}" target="_blank" 
 const zahl=n=>n==null?'–':Number(n).toLocaleString('de-DE');
 async function datei(pfad,ref,art){const r=await fetch(`https://api.github.com/repos/${REPO}/contents/${pfad}${ref?'?ref='+ref:''}`,{headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github.raw+json'},cache:'no-store'});if(!r.ok)throw new Error(r.status);return art==='blob'?r.blob():r.text()}
 function ausSocial(md){const liste=[];let netzwerk='';for(const block of md.split(/\n(?=\*\*@|## )/)){const kopf=block.match(/^## (\w+)/);if(kopf){netzwerk=kopf[1];continue}
- const w=block.match(/^\*\*(@[^*]+)\*\* — "([\s\S]*?)"\n\s+(\S+) views \(([\d.]+)x[^)]*\) · (\S+) followers(?: · (\d+s))? · posted (\S+)\s+(https:\S+)/);if(!w)continue;
+ const w=block.match(/^\*\*(@[^*]+)\*\* — "([\s\S]*?)"\n\s+(\S+) views \(([\d.]+)x[^)]*\) · (\S+) followers(?: · (\d+s))? · posted (\S+)\s+(https:\S+)/);if(!w||/\b(politik|afd|spd|cdu|csu|merz|twitch|leak|clips?|memes?|gta6?|realitytv|trashtv)\b/i.test(w[2]))continue;
  const idee=block.match(/_concept\*\*: (.+)/);liste.push({netz:netzwerk,konto:w[1],titel:w[2],aufrufe:w[3],faktor:w[4],follower:w[5],dauer:w[6],datum:w[7].split('-').reverse().join('.'),url:w[8],idee:idee?idee[1]:''})}return liste}
 function vorschau(u){let m;
  if(m=u.match(/^https:\/\/www\.youtube\.com\/shorts\/([\w-]+)/))return link(u,`<img class="bild" loading="lazy" alt="Vorschaubild" src="https://i.ytimg.com/vi/${m[1]}/hqdefault.jpg">`);
