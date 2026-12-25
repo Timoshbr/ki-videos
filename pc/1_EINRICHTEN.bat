@@ -6,5 +6,8 @@ echo.
 winget install -e --id BlenderFoundation.Blender --accept-source-agreements --accept-package-agreements
 winget install -e --id Gyan.FFmpeg --accept-source-agreements --accept-package-agreements
 echo.
-echo Fertig. Jetzt 2_VIDEO_MACHEN doppelklicken.
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0programm\automatik.ps1"
+if errorlevel 1 echo ACHTUNG: Die Automatik konnte nicht eingeschaltet werden. Bitte ein Foto schicken.
+echo.
+echo Fertig. Zum sofortigen Start: 2_VIDEO_MACHEN doppelklicken.
 pause

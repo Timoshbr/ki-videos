@@ -78,7 +78,18 @@ def werkzeug_ffmpeg():
 def haupt():
     if os.name == "nt":  # PC soll beim Rechnen nicht einschlafen
         import ctypes
+        k32 = ctypes.WinDLL("kernel32", use_last_error=True)
+        haupt.sperre = k32.CreateMutexW(None, False, "KI-Studio-rechnet")
+        if ctypes.get_last_error() == 183:  # läuft schon in einem anderen Fenster
+            print("Das Studio rechnet schon.")
+            return
         ctypes.windll.kernel32.SetThreadExecutionState(0x80000001)
+    if list(VIDEOS.glob("*-tornado.mp4")):
+        alle = int(os.environ.get("BILDER", 3900))
+        melde("Tornado-Video ist schon fertig", phase="fertig", fertig=alle, alle=alle)
+        return
+    if os.environ.get("NUR_WEITER") and not any(BILD.glob("0*.jpg")):
+        return  # nach dem Einschalten nur Angefangenes fortsetzen
     melde("Studio gestartet")
     ffmpeg = werkzeug_ffmpeg()
     sys.path.insert(0, str(HIER))
