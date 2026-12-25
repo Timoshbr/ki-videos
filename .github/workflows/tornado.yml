@@ -1,0 +1,59 @@
+name: Tornado-Video
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      teile: ${{ steps.p.outputs.teile }}
+    steps:
+      - id: p
+        run: echo "teile=$(seq -s, 0 59 | sed 's/.*/[&]/')" >> "$GITHUB_OUTPUT"
+  rendern:
+    needs: plan
+    strategy:
+      fail-fast: false
+      matrix:
+        teil: ${{ fromJSON(needs.plan.outputs.teile) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q libxi6 libxkbcommon0 libsm6 libxrender1 libxxf86vm1 libxfixes3 libgl1
+          pip install bpy==5.3.1
+      - run: |
+          set -o pipefail
+          mkdir bilder
+          python crash/tornado.py ${{ matrix.teil }} 60 "$PWD/bilder" | grep --line-buffered -E "SIM|BILD|Error"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bilder-${{ matrix.teil }}
+          path: bilder
+          retention-days: 3
+          compression-level: 0
+  schneiden:
+    needs: rendern
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: bilder-*
+          path: bilder
+          merge-multiple: true
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg fonts-dejavu-core
+          pip install numpy
+          test "$(ls bilder/*.jpg | wc -l)" = 3900
+          python crash/tornado_schnitt.py
+          cp crash/tornado.json skripte/9999-tornado.json
+          python ablegen.py
