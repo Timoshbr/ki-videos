@@ -1,8 +1,9 @@
 name: Tagesvideo
 on:
-  schedule:
-    - cron: "0 10 * * *"
-      timezone: "Europe/Berlin"
+  # Zeitplan aus, damit keine vidIQ-Credits verbraucht werden. Erst wieder an, wenn Timo es sagt:
+  # schedule:
+  #   - cron: "0 10 * * *"
+  #     timezone: "Europe/Berlin"
   workflow_dispatch:
 permissions:
   contents: write
