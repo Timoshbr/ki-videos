@@ -14,9 +14,9 @@
     }
    ],
    "titel": "Kataib Hisbollah droht mit Angriff auf US-Botschaft im Irak",
-   "was": "Die pro-iranische Miliz Kataib Hisbollah hat Anwohner aufgerufen, das Gebiet um die US-Botschaft in Bagdad zu evakuieren. Grund ist eine Zuspitzung des Konflikts mit der irakischen Regierung, die bewaffnete Milizen entwaffnen will.",
-   "stufe": 3,
-   "bitcoin": "gering"
+   "was": "Die Eskalation zwischen der irakischen Regierung und bewaffneten Milizen spitzt sich zu. Die pro-iranische Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft und fordert Anwohner zur Evakuierung auf.",
+   "stufe": 4,
+   "bitcoin": "mittel"
   },
   {
    "id": "5d35c3f20efe",
@@ -105,8 +105,8 @@
      "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
     }
    ],
-   "titel": "Dutzende tote Soldaten bei Boko-Haram-Angriff im Tschad",
-   "was": "Bei einem Großangriff der Terrormiliz Boko Haram im Bereich des Tschadsees wurden 56 tschadische Soldaten getötet und 145 weitere verletzt.",
+   "titel": "Boko-Haram-Angriff im Tschad fordert 56 Soldatenleben",
+   "was": "Bei einem schweren Angriff von Boko Haram in der Tschadsee-Region wurden 56 tschadische Soldaten getötet und 145 weitere verletzt. Auch hunderte Angreifer sollen ums Leben gekommen sein.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -197,8 +197,8 @@
      "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
     }
    ],
-   "titel": "Massenpanik bei Hilfsgüterverteilungen in Nigeria fordert Dutzende Tote",
-   "was": "Bei Drängeleien und Massenpaniken während der Verteilung von Lebensmitteln in Calabar und im Bundesstaat Bauchi starben insgesamt mindestens 39 Menschen.",
+   "titel": "Massenpanik bei Hilfsgüterverteilung in Nigeria",
+   "was": "Bei einer Massenpanik während einer Veranstaltung zur Ausgabe von Lebensmitteln und Hilfspaketen in Nigeria sind innerhalb von zwei Tagen insgesamt Dutzende Menschen ums Leben gekommen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -239,10 +239,10 @@
      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
     }
    ],
-   "titel": "Erneute russische Luftangriffe auf die Ukraine nach Ende der Waffenruhe",
-   "was": "Unmittelbar nach Ablauf einer 48-stündigen Weihnachts-Waffenruhe hat Russland wieder ballistische Raketen und Drohnen auf Kiew sowie andere Städte abgefeuert.",
+   "titel": "Russische Luftangriffe auf die Ukraine nach Ende der Waffenruhe",
+   "was": "Nach dem Ende einer 48-stündigen Waffenruhe hat Russland die Ukraine erneut mit ballistischen Raketen und Luftangriffen überzogen. Dabei wurden in Kiew mindestens ein Mensch getötet und zahlreiche weitere verletzt.",
    "stufe": 5,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   }
  ],
  "quellen": [
@@ -260,6 +260,8 @@
  ],
  "fehler": "",
  "gesehen": [
+  "b4aae85d",
+  "af27f68d",
   "0c287fc4",
   "996780c1",
   "f7e8b903",
@@ -293,14 +295,9 @@
   "6bcfb33d",
   "5d4f112d",
   "8893567b",
-  "af27f68d",
   "c89fbb4a",
   "c45dcfc6",
-  "631dae45",
-  "f8ff97e1",
-  "66e92f06",
-  "2378a4a1",
-  "003c090f"
+  "631dae45"
  ],
- "stand": "2026-12-26T17:36:36+00:00"
+ "stand": "2026-12-26T18:17:04+00:00"
 }
