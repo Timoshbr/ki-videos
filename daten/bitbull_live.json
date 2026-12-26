@@ -1,0 +1,16 @@
+{
+ "kanal": "Bitbull",
+ "jetzt": null,
+ "naechster": null,
+ "letzter": {
+  "id": "xJ5r-HHkVk8",
+  "titel": "Krypto: FED-Zinsentscheid LIVE! Pressekonferenz! - Live Trading!",
+  "link": "https://www.youtube.com/watch?v=xJ5r-HHkVk8",
+  "start": "2026-12-09T09:37:58Z",
+  "ende": "2026-12-09T20:59:57Z",
+  "dauer": 40860,
+  "fehler": "gemini-3.1-flash-lite: HTTP 400 b'{\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The input token count exceeds the maximum number of tokens allowed (1048576); input token count: 1644437.\",\\n    \"status\": \"INVALID_ARGUMENT\"\\n  }\\n}\\n'",
+  "versuche": 1,
+  "stand": "2026-12-26T03:07:12+00:00"
+ }
+}
