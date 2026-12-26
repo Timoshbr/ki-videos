@@ -1,6 +1,24 @@
 {
  "ereignisse": [
   {
+   "id": "3931d305784d",
+   "zeit": "2026-12-26T16:53:01+00:00",
+   "quellen": [
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html"
+    }
+   ],
+   "titel": "Kataib Hisbollah droht mit Angriff auf US-Botschaft im Irak",
+   "was": "Die pro-iranische Miliz Kataib Hisbollah hat Anwohner aufgerufen, das Gebiet um die US-Botschaft in Bagdad zu evakuieren. Grund ist eine Zuspitzung des Konflikts mit der irakischen Regierung, die bewaffnete Milizen entwaffnen will.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "5d35c3f20efe",
    "zeit": "2026-12-26T16:23:08+00:00",
    "quellen": [
@@ -9,8 +27,8 @@
      "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
     }
    ],
-   "titel": "Huthis töten Zivilisten bei Drohnenangriff auf Schule in Jemen",
-   "was": "Bei einem Drohnenangriff der Huthis auf eine Schule mit Vertriebenen im jemenitischen Taiz wurden sieben Menschen getötet und 60 weitere verletzt.",
+   "titel": "Huthis töten Zivilisten bei Drohnenangriff auf Schule im Jemen",
+   "was": "Bei einem Drohnenangriff der Huthi-Miliz auf eine Schule für Vertriebe in der jemenitischen Stadt Taiz wurden mindestens sieben Zivilisten getötet.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -36,7 +54,7 @@
     }
    ],
    "titel": "Ebola-Todesopfer in der Demokratischen Republik Kongo übersteigen 7.000",
-   "was": "Der aktuelle Ebola-Ausbruch in der DR Kongo hat nach Angaben die Marke von 7.000 Todesopfern überschritten, während anhaltende Kämpfe die Eindämmung erschweren.",
+   "was": "Die Zahl der Opfer des aktuellen Ebola-Ausbruchs in der DR Kongo ist auf über 7.000 gestiegen. Bislang existieren keine wirksamen Impfstoffe gegen den dortigen Erregertyp.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -88,7 +106,7 @@
     }
    ],
    "titel": "Dutzende tote Soldaten bei Boko-Haram-Angriff im Tschad",
-   "was": "Bei einem Angriff von Boko Haram in der Region des Tschadsees nahe der Grenze zum Niger wurden mehr als 50 Soldaten getötet.",
+   "was": "Bei einem Großangriff der Terrormiliz Boko Haram im Bereich des Tschadsees wurden 56 tschadische Soldaten getötet und 145 weitere verletzt.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -110,7 +128,7 @@
     }
    ],
    "titel": "Brand in brasilianischem Seniorenheim fordert zahlreiche Todesopfer",
-   "was": "Bei einem Feuer in einer Pflegeeinrichtung im südbrazilianischen Bundesstaat Santa Catarina sind mindestens 14 ältere Menschen ums Leben gekommen.",
+   "was": "Bei einem Feuer in einem Altenheim im südbrasilianischen Bundesstaat Santa Catarina sind mindestens 14 Senioren ums Leben gekommen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -144,7 +162,7 @@
     }
    ],
    "titel": "Schwere Erdrutsche durch El Niño in Südamerika",
-   "was": "Heftige Regenfälle und durch das El-Niño-Phänomen ausgelöste Erdrutsche haben in Ecuador und Peru mindestens 17 beziehungsweise über mehr Todesopfer gefordert.",
+   "was": "Heftige Regenfälle infolge des El-Niño-Phänomens haben in Ecuador und Peru Erdrutsche ausgelöst, bei denen mehr als 17 Menschen starben.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -162,7 +180,7 @@
     }
    ],
    "titel": "Finnland untersucht erneute russische Luftraumverletzung",
-   "was": "Das finnische Verteidigungsministerium hat Ermittlungen wegen eines mutmaßlichen erneuten Verstoßes Russlands gegen den finnischen Luftraum aufgenommen.",
+   "was": "Nach dem Verdacht einer erneuten Verletzung des finnischen Luftraums durch Russland hat das Verteidigungsministerium in Helsinki Ermittlungen aufgenommen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -180,7 +198,7 @@
     }
    ],
    "titel": "Massenpanik bei Hilfsgüterverteilungen in Nigeria fordert Dutzende Tote",
-   "was": "Bei zwei Massenpaniken an aufeinanderfolgenden Tagen während der Ausgabe von Lebensmitteln und Weihnachtspaketen in Nigeria starben insgesamt mindestens 39 Menschen.",
+   "was": "Bei Drängeleien und Massenpaniken während der Verteilung von Lebensmitteln in Calabar und im Bundesstaat Bauchi starben insgesamt mindestens 39 Menschen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -222,9 +240,9 @@
     }
    ],
    "titel": "Erneute russische Luftangriffe auf die Ukraine nach Ende der Waffenruhe",
-   "was": "Kurz nach Ablauf einer kurzen Waffenruhe hat Russland seine Luftangriffe auf Kiew und weitere ukrainische Städte wieder aufgenommen, wobei mehrere Menschen getötet und verletzt wurden.",
+   "was": "Unmittelbar nach Ablauf einer 48-stündigen Weihnachts-Waffenruhe hat Russland wieder ballistische Raketen und Drohnen auf Kiew sowie andere Städte abgefeuert.",
    "stufe": 5,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -242,13 +260,21 @@
  ],
  "fehler": "",
  "gesehen": [
+  "0c287fc4",
+  "996780c1",
+  "f7e8b903",
+  "2f684504",
+  "003735a0",
+  "8314911c",
+  "5e7c7265",
+  "317b4cfc",
   "3931d305",
-  "d8aad28a",
+  "7d2f9f17",
   "6b60508d",
+  "d8aad28a",
   "63263efe",
   "5d35c3f2",
   "3abb946d",
-  "8314911c",
   "b22b3a7c",
   "1b39e0b4",
   "fc6dc6f1",
@@ -271,14 +297,10 @@
   "c89fbb4a",
   "c45dcfc6",
   "631dae45",
-  "7d2f9f17",
   "f8ff97e1",
   "66e92f06",
   "2378a4a1",
-  "f463dab1",
-  "09670392",
-  "32489070",
-  "38722ed9"
+  "003c090f"
  ],
- "stand": "2026-12-26T16:57:55+00:00"
+ "stand": "2026-12-26T17:36:36+00:00"
 }
