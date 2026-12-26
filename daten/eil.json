@@ -47,8 +47,8 @@
      "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
     }
    ],
-   "titel": "Dutzende tschadische Soldaten bei Boko-Haram-Angriff getötet",
-   "was": "Bei einem Großangriff der islamistischen Miliz Boko Haram in der Tschadsee-Region wurden mindestens 56 tschadische Soldaten getötet und über 140 verletzt.",
+   "titel": "Schwerer Boko-Haram-Angriff im Tschad",
+   "was": "Bei einem Angriff der Miliz Boko Haram auf eine Patrouille im Tschad wurden Dutzende Soldaten getötet.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -69,8 +69,8 @@
      "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
     }
    ],
-   "titel": "Tödlicher Großbrand in brasilianischem Seniorenheim",
-   "was": "Bei einem Feuer in einem Altenheim im südbrasilianischen Bundesstaat Santa Catarina sind mindestens 14 Menschen gestorben und mehrere verletzt worden.",
+   "titel": "Tödlicher Brand in brasilianischem Seniorenheim",
+   "was": "In einem Pflegeheim im Süden Brasiliens sind mindestens 14 ältere Menschen bei einem Brand ums Leben gekommen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -99,8 +99,8 @@
      "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
     }
    ],
-   "titel": "Zahlreiche Tote durch El-Niño-Erdrutsche in Peru und Ecuador",
-   "was": "Durch heftige Regenfälle und Erdrutsche infolge des Wetterphänomens El Niño sind in Peru und Ecuador insgesamt über 90 Menschen ums Leben gekommen.",
+   "titel": "Verheerende El-Niño-Erdrutsche in Peru und Ecuador",
+   "was": "Schwere Unwetter und Erdrutsche in Peru und Ecuador fordern zahlreiche Menschenleben und sorgen für große Zerstörung.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -169,10 +169,10 @@
      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
     }
    ],
-   "titel": "Russische Raketenangriffe auf Kiew nach Ende der Waffenruhe",
-   "was": "Nach dem Ende der 48-stündigen Weihnachts-Waffenruhe hat Russland Kiew erneut mit ballistischen Raketen angegriffen. Dabei wurden mindestens ein Mensch getötet, mehrere verletzt und Teile der Wasserversorgung beschädigt.",
+   "titel": "Russische Luftangriffe auf Kiew nach Ende der Waffenruhe",
+   "was": "Nach dem Auslaufen einer Waffenruhe hat Russland die Ukraine erneut mit Raketen angegriffen. Dabei gab es in Kiew Tote und Verletzte.",
    "stufe": 4,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   }
  ],
  "quellen": [
@@ -190,7 +190,14 @@
  ],
  "fehler": "",
  "gesehen": [
+  "7d2f9f17",
+  "f8ff97e1",
+  "66e92f06",
+  "2378a4a1",
+  "6bcfb33d",
+  "7945a447",
   "af27f68d",
+  "f463dab1",
   "09670392",
   "9b054225",
   "32489070",
@@ -202,15 +209,14 @@
   "6b60508d",
   "1a63a268",
   "821cf8dc",
-  "6bcfb33d",
   "02070058",
   "2ae0ca10",
-  "7d2f9f17",
   "69de493b",
   "8314911c",
   "b5653508",
   "c89fbb4a",
   "f7121617",
+  "09788570",
   "c6d57c18",
   "8473312d",
   "a6721244",
@@ -225,11 +231,7 @@
   "54a51620",
   "ec64b966",
   "2d1078a6",
-  "f56981a5",
-  "e5304beb",
-  "d9b3091c",
-  "bacffbe6",
-  "ebabcee6"
+  "f56981a5"
  ],
- "stand": "2026-12-26T11:54:05+00:00"
+ "stand": "2026-12-26T12:49:38+00:00"
 }
