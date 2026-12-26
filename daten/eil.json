@@ -14,7 +14,7 @@
     }
    ],
    "titel": "Tödliche Erdrutsche und Überschwemmungen in Ecuador",
-   "was": "Nach heftigen Regenfällen sind in der ecuadorianischen Provinz Esmeraldas mindestens 17 Menschen durch Erdrutsche und Überschwemmungen ums Leben gekommen.",
+   "was": "In der ecuadorianischen Provinz Esmeraldas sind nach heftigen Regenfällen mindestens 17 Menschen durch Erdrutsche und Schlammlawinen ums Leben gekommen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -27,10 +27,10 @@
      "link": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
     }
    ],
-   "titel": "Finnland meldet erneute Luftraumverletzung durch russisches Militärflugzeug",
-   "was": "Nach dem Abschuss eines mutmaßlich russischen Marschflugkörpers meldet das NATO-Mitglied Finnland einen weiteren Zwischenfall, bei dem ein russisches Militärflugzeug in den finnischen Luftraum eingedrungen sein soll.",
+   "titel": "Erneute Luftraumverletzung über Finnland durch russisches Militärflugzeug",
+   "was": "Finnland meldet nach dem Abschuss eines mutmaßlichen Marschflugkörpers ein erneutes Eindringen eines russischen Militärflugzeugs in seinen Luftraum.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "1b39e0b40a45",
@@ -73,12 +73,16 @@
     {
      "name": "The Guardian",
      "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
     }
    ],
    "titel": "Russische Raketenangriffe auf Kiew nach Ende der Waffenruhe",
-   "was": "Unmittelbar nach Ablauf einer 48-stündigen Weihnachts-Waffenruhe hat Russland die ukrainische Hauptstadt Kiew erneut massiv mit Raketen angegriffen. Infrastruktureinrichtungen wurden beschädigt und Teile der Stadt von der Wasser- und Stromversorgung abgeschnitten.",
+   "was": "Kurz nach Ablauf einer zweitägigen Weihnachts-Waffenruhe hat Russland die ukrainische Hauptstadt Kiew erneut mit Raketen angegriffen. Die Schläge beschädigten Infrastruktur und führten zu Strom- und Wasserausfällen.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -91,10 +95,15 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "bacffbe6",
+  "ebabcee6",
+  "6bcfb33d",
+  "fbe1831e",
   "8a2f18fb",
   "f8ff97e1",
   "9b054225",
@@ -114,10 +123,7 @@
   "b11f8a71",
   "8314911c",
   "82b73eee",
-  "80912da7",
-  "7fb59d79",
-  "b5c8d942",
-  "1b39e0b4"
+  "80912da7"
  ],
- "stand": "2026-12-26T05:46:42+00:00"
+ "stand": "2026-12-26T06:24:20+00:00"
 }
