@@ -7,12 +7,16 @@
     {
      "name": "BBC",
      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
     }
    ],
-   "titel": "Israel greift obersten Militärkommandeur der Hisbollah an",
-   "was": "Israel hat bei einem Luftangriff nach eigenen Angaben den obersten Militärchef der Hisbollah ins Visier genommen. Es ist der schwerste Angriff auf die Schiitenmiliz seit dem jüngsten Regierungswechsel in Israel.",
-   "stufe": 3,
-   "bitcoin": "gering"
+   "titel": "Israel greift obersten Militärkommandeur der Hisbollah nahe Beirut an",
+   "was": "Israel hat bei einem Luftangriff im Süden von Beirut nach eigenen Angaben den Leiter des militärischen Flügels der Hisbollah gezielt angegriffen.",
+   "stufe": 4,
+   "bitcoin": "mittel"
   },
   {
    "id": "b4aae85d55a2",
@@ -28,7 +32,7 @@
     }
    ],
    "titel": "Tote durch Huthi-Raketenangriff auf Riad",
-   "was": "Bei einem Angriff der jemenitischen Huthi-Rebellen auf die saudi-arabische Hauptstadt Riad sind zwei Menschen durch herabstürzende Trümmerteile getötet worden.",
+   "was": "Bei einem Angriff der Huthi-Miliz auf die saudische Hauptstadt Riad wurden mindestens zwei Menschen durch Raketentrümmer getötet.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -45,8 +49,8 @@
      "link": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html"
     }
    ],
-   "titel": "Kataib Hisbollah verschärft Drohungen gegen US-Botschaft im Irak",
-   "was": "Die pro-iranische Miliz Kataib Hisbollah hat Anwohner im Umfeld der US-Botschaft in Bagdad zur Evakuierung aufgerufen. Die Gruppe droht im Machtkampf mit der irakischen Regierung und den USA mit Angriffen.",
+   "titel": "Kataib Hisbollah droht mit Angriff auf US-Botschaft im Irak",
+   "was": "Die irakische Miliz Kataib Hisbollah hat Anwohner in der Nähe der US-Botschaft in Bagdad zur Evakuierung aufgefordert und die Drohungen gegen die USA verschärft.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -138,7 +142,7 @@
     }
    ],
    "titel": "Dutzende Soldaten bei Boko-Haram-Angriff im Tschad getötet",
-   "was": "Kämpfer der Terrorgruppe Boko Haram haben im Tschad einen schweren Angriff verübt, bei dem 56 Soldaten getötet und 145 verwundet wurden.",
+   "was": "Bei einem schwerwiegenden Angriff der dschihadistischen Miliz Boko Haram wurden im Tschad 56 Soldaten getötet und 145 weitere verletzt.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -215,8 +219,8 @@
      "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
     }
    ],
-   "titel": "Polen und Finnland melden russische Luftraumverletzungen",
-   "was": "Finnland und Polen berichten über neue Grenzverletzungen durch das russische Militär. Die Vorfälle schüren Befürchtungen über eine Ausweitung des Ukraine-Kriegs auf NATO-Staaten.",
+   "titel": "Polen und Finnland melden neue russische Luftraumverletzungen",
+   "was": "Polen und Finnland werfen Russland erneute Verletzungen ihres Luftraums vor, was Befürchtungen über eine Eskalation zwischen Russland und NATO-Staaten verstärkt.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -241,8 +245,8 @@
      "link": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html"
     }
    ],
-   "titel": "Zahlreiche Tote bei Massenpaniken in Nigeria",
-   "was": "Bei tödlichen Gedrängen während der Verteilung von Lebensmitteln und Geschenken sind in Nigeria insgesamt rund 40 Menschen ums Leben gekommen.",
+   "titel": "Zahlreiche Tote bei Massenpaniken bei Lebensmittelausgaben in Nigeria",
+   "was": "Bei Gedränge und Massenpaniken während der Verteilung von Lebensmitteln und Spenden sind in Nigeria rund 40 Menschen ums Leben gekommen.",
    "stufe": 4,
    "bitcoin": "gering"
   }
@@ -257,20 +261,22 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "5bbaf48c",
+  "7945a447",
+  "8314911c",
+  "776b7d77",
+  "27d5609d",
   "9f92ca67",
   "b87fb1f2",
   "d4f0c66d",
-  "8314911c",
   "f619a61a",
   "cc276c3a",
   "f30ca553",
   "98abf65f",
-  "7945a447",
   "6bcfb33d",
   "7d2f9f17",
   "f1771dfe",
@@ -293,9 +299,7 @@
   "5e7c7265",
   "317b4cfc",
   "6b60508d",
-  "d8aad28a",
-  "5d35c3f2",
-  "3abb946d"
+  "d8aad28a"
  ],
- "stand": "2026-12-26T21:55:18+00:00"
+ "stand": "2026-12-26T22:37:17+00:00"
 }
