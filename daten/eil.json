@@ -25,10 +25,10 @@
      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
     }
    ],
-   "titel": "Russische Raketenangriffe auf Kiew nach Ablauf der Waffenruhe",
-   "was": "Unmittelbar nach dem Auslaufen einer zweitägigen Weihnachts-Waffenruhe hat Russland wieder Raketen auf die ukrainische Hauptstadt Kiew abgefeuert.",
+   "titel": "Russische Raketenangriffe auf Kiew nach Ende der Waffenruhe",
+   "was": "Unmittelbar nach dem Auslaufen einer zweitägigen Weihnachts-Waffenruhe hat Russland Kiew erneut mit ballistischen Raketen angegriffen. Dabei wurde unter anderem eine Infrastrukturanlage getroffen.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -41,10 +41,16 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "b00708bb",
+  "08b269ed",
+  "29f12594",
+  "9e32b106",
+  "2cc85b7f",
   "af27f68d",
   "59a68cc3",
   "e33d8f16",
@@ -60,9 +66,7 @@
   "02070058",
   "f345eca1",
   "6bcfb33d",
-  "1796e4ad",
-  "dc30a24d",
-  "7fc36a6f"
+  "1796e4ad"
  ],
- "stand": "2026-12-26T03:17:36+00:00"
+ "stand": "2026-12-26T04:08:37+00:00"
 }
