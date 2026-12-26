@@ -13,10 +13,24 @@
      "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Tödliche Erdrutsche in Ecuador",
-   "was": "In der Provinz Esmeraldas in Ecuador haben durch heftige Regenfälle ausgelöste Erdrutsche und Überschwemmungen mindestens 17 Menschen das Leben gekostet.",
+   "titel": "Tödliche Erdrutsche und Überschwemmungen in Ecuador",
+   "was": "Nach heftigen Regenfällen sind in der ecuadorianischen Provinz Esmeraldas mindestens 17 Menschen durch Erdrutsche und Überschwemmungen ums Leben gekommen.",
    "stufe": 3,
    "bitcoin": "gering"
+  },
+  {
+   "id": "82b73eeee1d0",
+   "zeit": "2026-12-26T01:06:00+00:00",
+   "quellen": [
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
+    }
+   ],
+   "titel": "Finnland meldet erneute Luftraumverletzung durch russisches Militärflugzeug",
+   "was": "Nach dem Abschuss eines mutmaßlich russischen Marschflugkörpers meldet das NATO-Mitglied Finnland einen weiteren Zwischenfall, bei dem ein russisches Militärflugzeug in den finnischen Luftraum eingedrungen sein soll.",
+   "stufe": 4,
+   "bitcoin": "mittel"
   },
   {
    "id": "1b39e0b40a45",
@@ -27,8 +41,8 @@
      "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
     }
    ],
-   "titel": "Massenpanik mit Toten in Nigeria",
-   "was": "Bei einer Massenpanik während einer Weihnachtsveranstaltung in der nigerianischen Stadt Calabar sind mindestens 19 Menschen getötet worden.",
+   "titel": "Tödliche Massenpanik bei Hilfsgüterverteilung in Nigeria",
+   "was": "In der nigerianischen Stadt Calabar sind bei einer Massenpanik während einer Lebensmittelausgabe an Weihnachten mindestens 19 Menschen ums Leben gekommen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -55,10 +69,14 @@
     {
      "name": "New York Times",
      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
     }
    ],
-   "titel": "Erneute russische Angriffe auf Kiew nach Waffenruhe",
-   "was": "Unmittelbar nach dem Ende einer zweitägigen Waffenruhe haben russische Raketenangriffe die ukrainische Hauptstadt Kiew getroffen und zu Schäden sowie Verletzten geführt.",
+   "titel": "Russische Raketenangriffe auf Kiew nach Ende der Waffenruhe",
+   "was": "Unmittelbar nach Ablauf einer 48-stündigen Weihnachts-Waffenruhe hat Russland die ukrainische Hauptstadt Kiew erneut massiv mit Raketen angegriffen. Infrastruktureinrichtungen wurden beschädigt und Teile der Stadt von der Wasser- und Stromversorgung abgeschnitten.",
    "stufe": 4,
    "bitcoin": "mittel"
   }
@@ -77,6 +95,10 @@
  ],
  "fehler": "",
  "gesehen": [
+  "8a2f18fb",
+  "f8ff97e1",
+  "9b054225",
+  "22a9bda6",
   "c89fbb4a",
   "d9a66e57",
   "7c3245f7",
@@ -95,8 +117,7 @@
   "80912da7",
   "7fb59d79",
   "b5c8d942",
-  "1b39e0b4",
-  "02070058"
+  "1b39e0b4"
  ],
- "stand": "2026-12-26T05:05:02+00:00"
+ "stand": "2026-12-26T05:46:42+00:00"
 }
