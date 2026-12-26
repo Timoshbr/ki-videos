@@ -21,8 +21,8 @@
      "link": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html"
     }
    ],
-   "titel": "Ebola-Todesopfer in der Demokratischen Republik Kongo übersteigen 7.000",
-   "was": "Die Zahl der Toten beim anhaltenden Ebola-Ausbruch in der DR Kongo hat offiziellen Angaben zufolge die Marke von 7.000 überschritten, während bewaffnete Konflikte die Eindämmung erschweren.",
+   "titel": "Ebola-Todesopfer in DR Kongo übersteigen 7.000",
+   "was": "Die Zahl der Toten bei der aktuellen Ebola-Epidemie in der Demokratischen Republik Kongo ist auf über 7.000 gestiegen. Anhaltende Kämpfe im Osten des Landes erschweren die medizinische Versorgung.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -74,7 +74,7 @@
     }
    ],
    "titel": "Dutzende tote Soldaten bei Boko-Haram-Angriff im Tschad",
-   "was": "Bei einem grenzüberschreitenden Angriff der Dschihadistenmiliz Boko Haram in der Tschadsee-Region wurden Dutzende Soldaten getötet.",
+   "was": "Bei einem Angriff der dschihadistischen Terrorgruppe Boko Haram in der Region des Tschadsees nahe der Grenze zum Niger wurden mindestens 56 tschadische Soldaten getötet.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -95,8 +95,8 @@
      "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
     }
    ],
-   "titel": "Todesopfer bei Brand in Seniorenheim in Brasilien steigen",
-   "was": "Bei einem verheerenden Brand in einem Seniorenheim im Süden Brasiliens sind mindestens 14 ältere Menschen ums Leben gekommen.",
+   "titel": "Todesopfer bei Brand in brasilianischem Seniorenheim",
+   "was": "Bei einem Feuer in einer Altenpflegeeinrichtung im südbrasilianischen Bundesstaat Santa Catarina sind mindestens 14 Senioren ums Leben gekommen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -129,8 +129,8 @@
      "link": "https://www.zdfheute.de/panorama/el-nino-ecuador-erdrutsche-suedamerika-wetterphaenomen-extremwetter-100.html"
     }
    ],
-   "titel": "Schwere Erdrutsche durch El Niño in Peru und Ecuador",
-   "was": "Heftige Regenfälle und Erdrutsche in Verbindung mit dem El-Niño-Phänomen fordern in Südamerika zahlreiche Todesopfer. Allein in Peru stieg die Zahl der Toten durch Schlammlawinen stark an, auch in Ecuador gibt es viele Tote.",
+   "titel": "Schwere Erdrutsche durch El Niño in Südamerika",
+   "was": "Infolge heftiger Regenfälle durch das Wetterphänomen El Niño sind in Ecuador und Peru bei Erdrutschen mindestens 17 Menschen getötet worden. Auch andere Länder der Region melden schwere Unwetter.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -147,8 +147,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Finnland wirft Russland erneute Luftraumverletzung vor",
-   "was": "Das finnische Verteidigungsministerium hat eine mutmaßliche Verletzung des finnischen Luftraums durch Russland scharf verurteilt und Ermittlungen eingeleitet.",
+   "titel": "Finnland untersucht erneute russische Luftraumverletzung",
+   "was": "Das finnische Verteidigungsministerium hat Ermittlungen wegen eines mutmaßlichen erneuten Verstoßes Russlands gegen den finnischen Luftraum aufgenommen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -159,10 +159,14 @@
     {
      "name": "New York Times",
      "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
     }
    ],
-   "titel": "Tödliche Massenpanik bei Hilfsgüterverteilung in Nigeria",
-   "was": "In der nigerianischen Stadt Calabar sind bei einer Massenpanik während einer Lebensmittelausgabe an Weihnachten mindestens 19 Menschen ums Leben gekommen.",
+   "titel": "Tödliche Massenpaniken bei Hilfsgüterverteilungen in Nigeria",
+   "was": "Bei zwei getrennten Massenpaniken während der Verteilung von Lebensmitteln und Geschenken an den Feiertagen sind in den nigerianischen Bundesstaaten Cross River und Bauchi insgesamt knapp 40 Menschen ums Leben gekommen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -204,9 +208,9 @@
     }
    ],
    "titel": "Erneute russische Luftangriffe auf Kiew nach Ende der Waffenruhe",
-   "was": "Nach dem Auslaufen einer kurzen Weihnachtswaffenruhe hat Russland die Angriffe auf die Ukraine wieder aufgenommen. Dabei wurde Kiew mit ballistischen Raketen beschossen, es gibt mindestens einen Toten und zahlreiche Verletzte.",
+   "was": "Kurz nach Ablauf einer 48-stündigen Waffenruhe hat Russland erneut Raketenangriffe auf Kiew und weitere ukrainische Städte gestartet. Dabei gab es mindestens einen Toten und mehrere Verletzte.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -224,10 +228,16 @@
  ],
  "fehler": "",
  "gesehen": [
-  "4d4bb7c8",
-  "0421384e",
-  "7dbdffd3",
+  "3abb946d",
   "8314911c",
+  "b22b3a7c",
+  "1b39e0b4",
+  "fc6dc6f1",
+  "7945a447",
+  "df10fb4b",
+  "4d4bb7c8",
+  "f956287b",
+  "0421384e",
   "060ba675",
   "9b054225",
   "2ae0ca10",
@@ -247,19 +257,13 @@
   "f8ff97e1",
   "66e92f06",
   "2378a4a1",
-  "7945a447",
   "f463dab1",
   "09670392",
   "32489070",
   "38722ed9",
   "5bbaf48c",
   "7a6ba70f",
-  "6432b58c",
-  "1a63a268",
-  "821cf8dc",
-  "02070058",
-  "69de493b",
-  "b5653508"
+  "6432b58c"
  ],
- "stand": "2026-12-26T15:37:17+00:00"
+ "stand": "2026-12-26T16:18:49+00:00"
 }
