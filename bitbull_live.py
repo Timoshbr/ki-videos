@@ -49,7 +49,7 @@ def main():
     neu = {"kanal": kanal["snippet"]["title"], "jetzt": laeuft and kurz(laeuft), "naechster": kommt and kurz(kommt),
            "letzter": None}
     if fertig and not laeuft:
-        l = alt.get("letzter") or {}
+        l = dict(alt.get("letzter") or {})  # Kopie, sonst fällt die Änderung unten nicht auf
         if l.get("id") != fertig["id"]:
             l = kurz(fertig)
         if not l.get("kernaussagen") and sekunden(fertig["contentDetails"].get("duration")) > 60:
