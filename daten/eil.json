@@ -13,8 +13,30 @@
      "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
     }
    ],
-   "titel": "Schwerer Boko-Haram-Angriff im Tschad",
-   "was": "Bei einem Großangriff der Dschihadistengruppe Boko Haram auf eine Militärpatrouille in der Tschadsee-Region wurden mindestens 56 tschadische Soldaten getötet und 145 verletzt.",
+   "titel": "Schwere Boko-Haram-Angriffe im Tschad",
+   "was": "Bei einem Überfall von Boko-Haram-Kämpfern auf eine Militärpatrouille in der Region um den Tschadsee wurden 56 Soldaten getötet und zahlreiche weitere verletzt.",
+   "stufe": 4,
+   "bitcoin": "gering"
+  },
+  {
+   "id": "f8ff97e1807b",
+   "zeit": "2026-12-26T05:23:39+00:00",
+   "quellen": [
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
+    }
+   ],
+   "titel": "Großbrand in brasilianischem Seniorenheim",
+   "was": "Bei einem Feuer in einem Seniorenheim im brasilianischen Bundesstaat Santa Catarina sind mindestens 14 Menschen gestorben und weitere verletzt worden.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -29,10 +51,18 @@
     {
      "name": "BBC",
      "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador"
     }
    ],
    "titel": "Tödliche Erdrutsche und Überschwemmungen in Ecuador",
-   "was": "In der ecuadorianischen Provinz Esmeraldas sind nach heftigen Unwettern mindestens 17 Menschen durch Erdrutsche und Überschwemmungen ums Leben gekommen.",
+   "was": "Heftige Regenfälle im Zusammenhang mit dem El-Niño-Phänomen haben in der Provinz Esmeraldas Erdrutsche ausgelöst, bei denen mindestens 17 Menschen ums Leben kamen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -97,10 +127,10 @@
      "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
     }
    ],
-   "titel": "Russische Raketenangriffe auf Kiew nach Ende der Waffenruhe",
-   "was": "Kurz nach dem Ende der zweitägigen Weihnachts-Waffenruhe hat Russland die ukrainische Hauptstadt Kiew erneut mit Raketen angegriffen. Dabei wurden Wohngebäude sowie die Energie- und Wasserversorgung beschädigt und mehrere Menschen verletzt.",
+   "titel": "Russische Raketenangriffe auf Kiew nach Waffenruhe",
+   "was": "Unmittelbar nach Ablauf einer 48-stündigen Waffenruhe hat Russland die ukrainische Hauptstadt Kiew mit ballistischen Raketen angegriffen, was zu Verletzten und Schäden an der Infrastruktur führte.",
    "stufe": 4,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   }
  ],
  "quellen": [
@@ -113,11 +143,20 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "61c29d18",
+  "88ae1fa4",
+  "dc260f6d",
+  "02070058",
+  "6bcfb33d",
   "c89fbb4a",
+  "1ae576a5",
+  "bf870791",
+  "54a51620",
   "ec64b966",
   "2d1078a6",
   "f56981a5",
@@ -125,7 +164,6 @@
   "d9b3091c",
   "bacffbe6",
   "ebabcee6",
-  "6bcfb33d",
   "fbe1831e",
   "8a2f18fb",
   "f8ff97e1",
@@ -143,5 +181,5 @@
   "e33d8f16",
   "9d028854"
  ],
- "stand": "2026-12-26T07:36:13+00:00"
+ "stand": "2026-12-26T08:29:03+00:00"
 }
