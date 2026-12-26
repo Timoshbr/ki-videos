@@ -1,6 +1,24 @@
 {
  "ereignisse": [
   {
+   "id": "2d1078a6391a",
+   "zeit": "2026-12-26T07:15:13+00:00",
+   "quellen": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+    }
+   ],
+   "titel": "Schwerer Boko-Haram-Angriff im Tschad",
+   "was": "Bei einem Großangriff der Dschihadistengruppe Boko Haram auf eine Militärpatrouille in der Tschadsee-Region wurden mindestens 56 tschadische Soldaten getötet und 145 verletzt.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "29f125940e3f",
    "zeit": "2026-12-26T03:31:11+00:00",
    "quellen": [
@@ -14,7 +32,7 @@
     }
    ],
    "titel": "Tödliche Erdrutsche und Überschwemmungen in Ecuador",
-   "was": "In der ecuadorianischen Provinz Esmeraldas sind nach heftigen Regenfällen mindestens 17 Menschen durch Erdrutsche und Schlammlawinen ums Leben gekommen.",
+   "was": "In der ecuadorianischen Provinz Esmeraldas sind nach heftigen Unwettern mindestens 17 Menschen durch Erdrutsche und Überschwemmungen ums Leben gekommen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -80,7 +98,7 @@
     }
    ],
    "titel": "Russische Raketenangriffe auf Kiew nach Ende der Waffenruhe",
-   "was": "Kurz nach Ablauf einer zweitägigen Weihnachts-Waffenruhe hat Russland die ukrainische Hauptstadt Kiew erneut mit Raketen angegriffen. Die Schläge beschädigten Infrastruktur und führten zu Strom- und Wasserausfällen.",
+   "was": "Kurz nach dem Ende der zweitägigen Weihnachts-Waffenruhe hat Russland die ukrainische Hauptstadt Kiew erneut mit Raketen angegriffen. Dabei wurden Wohngebäude sowie die Energie- und Wasserversorgung beschädigt und mehrere Menschen verletzt.",
    "stufe": 4,
    "bitcoin": "gering"
   }
@@ -95,11 +113,16 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "c89fbb4a",
+  "ec64b966",
+  "2d1078a6",
+  "f56981a5",
+  "e5304beb",
+  "d9b3091c",
   "bacffbe6",
   "ebabcee6",
   "6bcfb33d",
@@ -108,7 +131,6 @@
   "f8ff97e1",
   "9b054225",
   "22a9bda6",
-  "c89fbb4a",
   "d9a66e57",
   "7c3245f7",
   "b00708bb",
@@ -119,11 +141,7 @@
   "af27f68d",
   "59a68cc3",
   "e33d8f16",
-  "9d028854",
-  "b11f8a71",
-  "8314911c",
-  "82b73eee",
-  "80912da7"
+  "9d028854"
  ],
- "stand": "2026-12-26T06:24:20+00:00"
+ "stand": "2026-12-26T07:36:13+00:00"
 }
