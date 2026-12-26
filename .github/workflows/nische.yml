@@ -1,8 +1,9 @@
 name: Nischen-Prüfung
 on:
-  schedule:
-    - cron: "0 9 * * *"
-      timezone: "Europe/Berlin"
+  # Zeitplan aus: Video-Projekt pausiert
+  #  schedule:
+  #    - cron: "0 9 * * *"
+  #      timezone: "Europe/Berlin"
   workflow_dispatch:
 permissions:
   contents: write
