@@ -1,6 +1,7 @@
 """Verfolgt nur die Livestreams von @Bitbulldaily -> daten/bitbull_live.json
 
-Läuft gerade einer, steht das sofort drin. Zusammenfassen geht erst, wenn YouTube die fertige Aufzeichnung hat."""
+Nur der aktuelle Stream zählt. Zusammenfassen geht erst, wenn YouTube nach dem Ende die Aufzeichnung fertig hat.
+Zwei Stunden nach dem Ende wird alles gelöscht; ältere Streams werden nie ausgewertet."""
 import datetime as dt
 import json
 import pathlib
@@ -9,6 +10,7 @@ from bitbull import fasse, kanal_videos
 from niche import sekunden
 
 ZIEL = pathlib.Path("daten/bitbull_live.json")
+HALTBAR = dt.timedelta(hours=2)
 AUFTRAG = """Das ist die Aufzeichnung eines Livestreams eines YouTubers über Bitcoin. Schreibe auf Deutsch die wichtigsten Informationen heraus.
 Nur was im Stream wirklich gesagt oder gezeigt wird, nichts ergänzen, keine eigene Meinung. In eigenen Worten, kurze Sätze.
 Smalltalk, Werbung und Grüße weglassen. Hat sich seine Meinung im Stream geändert, zählt der letzte Stand. Kurse nur nennen, wenn du sie sicher gehört oder gesehen hast.
@@ -23,14 +25,17 @@ def kurz(v):
             "start": d.get("actualStartTime") or d.get("scheduledStartTime"), "ende": d.get("actualEndTime")}
 
 
+def frisch(ende):
+    return bool(ende) and dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(ende.replace("Z", "+00:00")) < HALTBAR
+
+
 def einteilen(videos):
-    """Trennt in: läuft gerade, angekündigt, zuletzt beendet (mit fertiger Aufzeichnung)."""
+    """Trennt in: läuft gerade, angekündigt, gerade erst beendet (höchstens zwei Stunden her)."""
     streams = [v for v in videos if "liveStreamingDetails" in v]
     art = lambda v: v["snippet"].get("liveBroadcastContent", "none")
     laeuft = [v for v in streams if art(v) == "live"]
     kommt = [v for v in streams if art(v) == "upcoming" and v["liveStreamingDetails"].get("scheduledStartTime")]
-    fertig = [v for v in streams if art(v) == "none" and v["liveStreamingDetails"].get("actualEndTime")
-              and sekunden(v["contentDetails"].get("duration")) > 180]
+    fertig = [v for v in streams if art(v) == "none" and frisch(v["liveStreamingDetails"].get("actualEndTime"))]
     return (max(laeuft, key=lambda v: v["liveStreamingDetails"].get("actualStartTime", ""), default=None),
             min(kommt, key=lambda v: v["liveStreamingDetails"]["scheduledStartTime"], default=None),
             max(fertig, key=lambda v: v["liveStreamingDetails"]["actualEndTime"], default=None))
@@ -42,18 +47,18 @@ def main():
     laeuft, kommt, fertig = einteilen(videos)
     print("Livestreams:", sum("liveStreamingDetails" in v for v in videos), "von", len(videos), "Uploads")
     neu = {"kanal": kanal["snippet"]["title"], "jetzt": laeuft and kurz(laeuft), "naechster": kommt and kurz(kommt),
-           "letzter": alt.get("letzter")}
-    if fertig:
-        l = neu["letzter"] or {}
-        versuche = l.get("versuche", 0) if l.get("id") == fertig["id"] else 0
-        if not (l.get("id") == fertig["id"] and (l.get("kernaussagen") or versuche >= 6)):
-            l = {**kurz(fertig), "dauer": sekunden(fertig["contentDetails"]["duration"])}
+           "letzter": None}
+    if fertig and not laeuft:
+        l = alt.get("letzter") or {}
+        if l.get("id") != fertig["id"]:
+            l = kurz(fertig)
+        if not l.get("kernaussagen") and sekunden(fertig["contentDetails"].get("duration")) > 60:
+            l.pop("fehler", None)
             try:  # wenige Bilder genügen, bei langen Streams zählt der Ton
                 l.update(fasse(l, AUFTRAG, fps=0.1))
             except RuntimeError as e:
-                l.update(fehler=str(e)[:400], versuche=versuche + 1)
-            l["stand"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
-            neu["letzter"] = l
+                l["fehler"] = str(e)[:400]
+        neu["letzter"] = l
     if neu != alt:
         ZIEL.parent.mkdir(exist_ok=True)
         ZIEL.write_text(json.dumps(neu, ensure_ascii=False, indent=1), encoding="utf-8")
