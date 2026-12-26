@@ -19,12 +19,19 @@ Antworte als JSON: {"einschaetzung": "steigend"|"fallend"|"neutral"|"gemischt",
 "szenarien": [höchstens 3 kurze Sätze], "warnungen": [höchstens 3 kurze Sätze]}"""
 
 
-def neuestes():
+def kanal_videos(teile="snippet,contentDetails,liveStreamingDetails"):
+    """Kanal und seine letzten Uploads; Livestreams tragen liveStreamingDetails."""
     kanal = youtube("channels", part="contentDetails,snippet", forHandle="@Bitbulldaily")["items"][0]
     liste = kanal["contentDetails"]["relatedPlaylists"]["uploads"]
     ids = [t["contentDetails"]["videoId"] for t in
-           youtube("playlistItems", part="contentDetails", playlistId=liste, maxResults=15)["items"]]
-    videos = youtube("videos", part="snippet,contentDetails", id=",".join(ids))["items"]
+           youtube("playlistItems", part="contentDetails", playlistId=liste, maxResults=25)["items"]]
+    return kanal, youtube("videos", part=teile, id=",".join(ids))["items"]
+
+
+def neuestes():
+    kanal, videos = kanal_videos()
+    # Livestreams übernimmt bitbull_live.py
+    videos = [v for v in videos if "liveStreamingDetails" not in v]
     # keine Shorts, keine laufenden oder angekündigten Livestreams
     fertig = [v for v in videos if v["snippet"].get("liveBroadcastContent", "none") == "none"
               and sekunden(v["contentDetails"].get("duration")) > 180]
@@ -33,8 +40,11 @@ def neuestes():
             "datum": v["snippet"]["publishedAt"], "link": "https://www.youtube.com/watch?v=" + v["id"]}
 
 
-def fasse(video):
-    daten = json.dumps({"contents": [{"parts": [{"file_data": {"file_uri": video["link"]}}, {"text": AUFTRAG}]}],
+def fasse(video, auftrag=AUFTRAG, fps=None):
+    teil = {"file_data": {"file_uri": video["link"]}}
+    if fps:
+        teil["video_metadata"] = {"fps": fps}
+    daten = json.dumps({"contents": [{"parts": [teil, {"text": auftrag}]}],
                         "generationConfig": {"responseMimeType": "application/json",
                                              "mediaResolution": "MEDIA_RESOLUTION_LOW"}}).encode()
     fehler = None
@@ -62,10 +72,14 @@ def main():
     if alt.get("id") == video["id"] and alt.get("kernaussagen"):
         print("Kein neues Video.")
         return
+    versuche = alt.get("versuche", 0) if alt.get("id") == video["id"] else 0
+    if versuche >= 6:
+        print("Schon sechsmal vergeblich versucht.")
+        return
     try:
         video.update(fasse(video))
     except RuntimeError as e:
-        video["fehler"] = str(e)[:400]
+        video.update(fehler=str(e)[:400], versuche=versuche + 1)
     video["stand"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     ZIEL.parent.mkdir(exist_ok=True)
     ZIEL.write_text(json.dumps(video, ensure_ascii=False, indent=1), encoding="utf-8")
