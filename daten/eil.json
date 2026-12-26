@@ -1,6 +1,20 @@
 {
  "ereignisse": [
   {
+   "id": "5d35c3f20efe",
+   "zeit": "2026-12-26T16:23:08+00:00",
+   "quellen": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+    }
+   ],
+   "titel": "Huthis töten Zivilisten bei Drohnenangriff auf Schule in Jemen",
+   "was": "Bei einem Drohnenangriff der Huthis auf eine Schule mit Vertriebenen im jemenitischen Taiz wurden sieben Menschen getötet und 60 weitere verletzt.",
+   "stufe": 4,
+   "bitcoin": "gering"
+  },
+  {
    "id": "1a63a2680dcc",
    "zeit": "2026-12-26T10:12:49+00:00",
    "quellen": [
@@ -21,8 +35,8 @@
      "link": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html"
     }
    ],
-   "titel": "Ebola-Todesopfer in DR Kongo übersteigen 7.000",
-   "was": "Die Zahl der Toten bei der aktuellen Ebola-Epidemie in der Demokratischen Republik Kongo ist auf über 7.000 gestiegen. Anhaltende Kämpfe im Osten des Landes erschweren die medizinische Versorgung.",
+   "titel": "Ebola-Todesopfer in der Demokratischen Republik Kongo übersteigen 7.000",
+   "was": "Der aktuelle Ebola-Ausbruch in der DR Kongo hat nach Angaben die Marke von 7.000 Todesopfern überschritten, während anhaltende Kämpfe die Eindämmung erschweren.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -74,7 +88,7 @@
     }
    ],
    "titel": "Dutzende tote Soldaten bei Boko-Haram-Angriff im Tschad",
-   "was": "Bei einem Angriff der dschihadistischen Terrorgruppe Boko Haram in der Region des Tschadsees nahe der Grenze zum Niger wurden mindestens 56 tschadische Soldaten getötet.",
+   "was": "Bei einem Angriff von Boko Haram in der Region des Tschadsees nahe der Grenze zum Niger wurden mehr als 50 Soldaten getötet.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -95,9 +109,9 @@
      "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
     }
    ],
-   "titel": "Todesopfer bei Brand in brasilianischem Seniorenheim",
-   "was": "Bei einem Feuer in einer Altenpflegeeinrichtung im südbrasilianischen Bundesstaat Santa Catarina sind mindestens 14 Senioren ums Leben gekommen.",
-   "stufe": 3,
+   "titel": "Brand in brasilianischem Seniorenheim fordert zahlreiche Todesopfer",
+   "was": "Bei einem Feuer in einer Pflegeeinrichtung im südbrazilianischen Bundesstaat Santa Catarina sind mindestens 14 ältere Menschen ums Leben gekommen.",
+   "stufe": 4,
    "bitcoin": "gering"
   },
   {
@@ -130,7 +144,7 @@
     }
    ],
    "titel": "Schwere Erdrutsche durch El Niño in Südamerika",
-   "was": "Infolge heftiger Regenfälle durch das Wetterphänomen El Niño sind in Ecuador und Peru bei Erdrutschen mindestens 17 Menschen getötet worden. Auch andere Länder der Region melden schwere Unwetter.",
+   "was": "Heftige Regenfälle und durch das El-Niño-Phänomen ausgelöste Erdrutsche haben in Ecuador und Peru mindestens 17 beziehungsweise über mehr Todesopfer gefordert.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -165,9 +179,9 @@
      "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
     }
    ],
-   "titel": "Tödliche Massenpaniken bei Hilfsgüterverteilungen in Nigeria",
-   "was": "Bei zwei getrennten Massenpaniken während der Verteilung von Lebensmitteln und Geschenken an den Feiertagen sind in den nigerianischen Bundesstaaten Cross River und Bauchi insgesamt knapp 40 Menschen ums Leben gekommen.",
-   "stufe": 3,
+   "titel": "Massenpanik bei Hilfsgüterverteilungen in Nigeria fordert Dutzende Tote",
+   "was": "Bei zwei Massenpaniken an aufeinanderfolgenden Tagen während der Ausgabe von Lebensmitteln und Weihnachtspaketen in Nigeria starben insgesamt mindestens 39 Menschen.",
+   "stufe": 4,
    "bitcoin": "gering"
   },
   {
@@ -207,10 +221,10 @@
      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
     }
    ],
-   "titel": "Erneute russische Luftangriffe auf Kiew nach Ende der Waffenruhe",
-   "was": "Kurz nach Ablauf einer 48-stündigen Waffenruhe hat Russland erneut Raketenangriffe auf Kiew und weitere ukrainische Städte gestartet. Dabei gab es mindestens einen Toten und mehrere Verletzte.",
-   "stufe": 4,
-   "bitcoin": "gering"
+   "titel": "Erneute russische Luftangriffe auf die Ukraine nach Ende der Waffenruhe",
+   "was": "Kurz nach Ablauf einer kurzen Waffenruhe hat Russland seine Luftangriffe auf Kiew und weitere ukrainische Städte wieder aufgenommen, wobei mehrere Menschen getötet und verletzt wurden.",
+   "stufe": 5,
+   "bitcoin": "mittel"
   }
  ],
  "quellen": [
@@ -228,6 +242,11 @@
  ],
  "fehler": "",
  "gesehen": [
+  "3931d305",
+  "d8aad28a",
+  "6b60508d",
+  "63263efe",
+  "5d35c3f2",
   "3abb946d",
   "8314911c",
   "b22b3a7c",
@@ -243,7 +262,6 @@
   "2ae0ca10",
   "808cd471",
   "bf5f2373",
-  "d8aad28a",
   "88a7d5eb",
   "0b9b685c",
   "6bcfb33d",
@@ -260,10 +278,7 @@
   "f463dab1",
   "09670392",
   "32489070",
-  "38722ed9",
-  "5bbaf48c",
-  "7a6ba70f",
-  "6432b58c"
+  "38722ed9"
  ],
- "stand": "2026-12-26T16:18:49+00:00"
+ "stand": "2026-12-26T16:57:55+00:00"
 }
