@@ -13,10 +13,10 @@
      "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
     }
    ],
-   "titel": "Israel greift obersten Militärkommandeur der Hisbollah nahe Beirut an",
-   "was": "Israel hat bei einem Luftangriff im Süden von Beirut nach eigenen Angaben den Leiter des militärischen Flügels der Hisbollah gezielt angegriffen.",
+   "titel": "Israelischer Angriff auf obersten Hisbollah-Kommandeur nahe Beirut",
+   "was": "Israel hat bei einem gezielten Luftangriff südlich von Beirut den Leiter des militärischen Flügels der Hisbollah ins Visier genommen.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "b4aae85d55a2",
@@ -31,8 +31,8 @@
      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
     }
    ],
-   "titel": "Tote durch Huthi-Raketenangriff auf Riad",
-   "was": "Bei einem Angriff der Huthi-Miliz auf die saudische Hauptstadt Riad wurden mindestens zwei Menschen durch Raketentrümmer getötet.",
+   "titel": "Todesopfer nach Huthi-Raketenangriff auf Riad",
+   "was": "Durch Trümmerteile einer Huthi-Rakete sind in der saudi-arabischen Hauptstadt Riad zwei Frauen getötet worden.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -49,8 +49,8 @@
      "link": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html"
     }
    ],
-   "titel": "Kataib Hisbollah droht mit Angriff auf US-Botschaft im Irak",
-   "was": "Die irakische Miliz Kataib Hisbollah hat Anwohner in der Nähe der US-Botschaft in Bagdad zur Evakuierung aufgefordert und die Drohungen gegen die USA verschärft.",
+   "titel": "Kataib Hisbollah warnt Anwohner nahe US-Botschaft im Irak",
+   "was": "Die irakische Miliz Kataib Hisbollah hat Anwohner nahe der US-Botschaft aufgerufen, das Gebiet vor möglichen Angriffen zu verlassen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -219,8 +219,8 @@
      "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
     }
    ],
-   "titel": "Polen und Finnland melden neue russische Luftraumverletzungen",
-   "was": "Polen und Finnland werfen Russland erneute Verletzungen ihres Luftraums vor, was Befürchtungen über eine Eskalation zwischen Russland und NATO-Staaten verstärkt.",
+   "titel": "Neue russische Luftraumverletzungen über Polen und Finnland",
+   "was": "Polen und Finnland berichten erneut über Zwischenfälle mit russischen Militärflugzeugen in ihrem Luftraum.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -245,8 +245,8 @@
      "link": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html"
     }
    ],
-   "titel": "Zahlreiche Tote bei Massenpaniken bei Lebensmittelausgaben in Nigeria",
-   "was": "Bei Gedränge und Massenpaniken während der Verteilung von Lebensmitteln und Spenden sind in Nigeria rund 40 Menschen ums Leben gekommen.",
+   "titel": "Dutzende Tote bei Massenpaniken in Nigeria",
+   "was": "Bei Drängereien während Spendenaktionen für Lebensmittel und Geschenke zu Weihnachten sind in Nigeria etwa 40 Menschen gestorben.",
    "stufe": 4,
    "bitcoin": "gering"
   }
@@ -265,8 +265,9 @@
  ],
  "fehler": "",
  "gesehen": [
-  "5bbaf48c",
+  "0195ebd5",
   "7945a447",
+  "5bbaf48c",
   "8314911c",
   "776b7d77",
   "27d5609d",
@@ -291,15 +292,7 @@
   "81a98a3a",
   "b4aae85d",
   "af27f68d",
-  "0c287fc4",
-  "996780c1",
-  "f7e8b903",
-  "2f684504",
-  "003735a0",
-  "5e7c7265",
-  "317b4cfc",
-  "6b60508d",
-  "d8aad28a"
+  "0c287fc4"
  ],
- "stand": "2026-12-26T22:37:17+00:00"
+ "stand": "2026-12-26T23:14:52+00:00"
 }
