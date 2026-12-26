@@ -13,8 +13,8 @@
      "link": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "Eskalation der Kämpfe im Grenzgebiet zwischen Sudan und Äthiopien",
-   "was": "Die sudanesische Armee beschuldigt die RSF-Paramilitärs, vom äthiopischen Gebiet aus anzugreifen; auch äthiopische Orte wurden von Artillerie getroffen.",
+   "titel": "Gefechte im Grenzgebiet zwischen Sudan und Äthiopien",
+   "was": "Im Grenzgebiet zwischen dem Sudan und Äthiopien kommt es zu schweren Kämpfen zwischen dem sudanesischen Militär und der RSF-Paramilitärgruppe.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -47,8 +47,8 @@
      "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
     }
    ],
-   "titel": "Zahlreiche Tote bei Boko-Haram-Angriff im Tschad",
-   "was": "Bei einem Großangriff der Dschihadisten-Miliz Boko Haram in der Region des Tschadsees nahe der nigerischen Grenze wurden mindestens 56 tschadische Soldaten getötet.",
+   "titel": "Dutzende Soldaten bei Boko-Haram-Angriff im Tschad getötet",
+   "was": "Bei einem schweren Angriff der Terrorgruppe Boko Haram auf eine Militärpatrouille im Tschad wurden mindestens 56 chadische Soldaten getötet.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -69,8 +69,8 @@
      "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
     }
    ],
-   "titel": "Tödliches Feuer in Altenheim im Süden Brasiliens",
-   "was": "Bei einem Brand in einer Senioreneinrichtung im Bundesstaat Santa Catarina sind mindestens 14 Menschen ums Leben gekommen.",
+   "titel": "Tödlicher Brand in Seniorenheim im Süden Brasiliens",
+   "was": "Bei einem Feuer in einem Altenheim im brasilianischen Bundesstaat Santa Catarina sind mindestens 14 Menschen ums Leben gekommen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -99,8 +99,8 @@
      "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
     }
    ],
-   "titel": "Opferzahl nach El-Niño-Erdrutschen in Peru und Ecuador steigt weiter",
-   "was": "In Peru ist die Zahl der Todesopfer durch Erdrutsche auf mindestens 73 gestiegen, während im benachbarten Ecuador mindestens 17 Menschen nach schweren Regenfällen ums Leben kamen.",
+   "titel": "Zahlreiche Tote bei El-Niño-Erdrutschen in Peru und Ecuador",
+   "was": "Durch heftige Regenfälle infolge des El-Niño-Phänomens ist die Zahl der Todesopfer durch Erdrutsche in Peru auf 73 und in Ecuador auf mindestens 17 gestiegen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -117,8 +117,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Erneute Luftraumverletzung über Finnland durch russisches Militärflugzeug",
-   "was": "Finnland untersucht eine mutmaßliche erneute Luftraumverletzung durch das russische Militär, wenige Tage nach dem Abschuss einer vermuteten Rakete.",
+   "titel": "Finnland beschuldigt Russland erneuter Luftraumverletzung",
+   "was": "Das finnische Verteidigungsministerium hat eine Untersuchung eingeleitet, nachdem ein russisches Militärflugzeug mutmaßlich erneut den finnischen Luftraum verletzt hat.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -174,7 +174,7 @@
     }
    ],
    "titel": "Erneute russische Luftangriffe auf Kiew nach Ende der Waffenruhe",
-   "was": "Kurz nach dem Ende der zweitägigen Weihnachtswaffenruhe hat Russland wieder Angriffe mit ballistischen Raketen auf Kiew durchgeführt. Dabei wurden mindestens ein Mensch getötet und zahlreiche weitere verletzt.",
+   "was": "Kurz nach dem Ende einer zweitägigen Weihnachts-Waffenruhe hat Russland Kiew und andere ukrainische Städte erneut mit Raketen angegriffen. Dabei gab es mindestens einen Toten und zahlreiche Verletzte.",
    "stufe": 4,
    "bitcoin": "gering"
   }
@@ -193,11 +193,16 @@
  ],
  "fehler": "",
  "gesehen": [
+  "9b054225",
+  "2ae0ca10",
+  "808cd471",
+  "bf5f2373",
+  "8314911c",
   "d8aad28a",
   "88a7d5eb",
+  "0b9b685c",
   "6bcfb33d",
   "5d4f112d",
-  "8314911c",
   "8893567b",
   "af27f68d",
   "c89fbb4a",
@@ -210,17 +215,14 @@
   "7945a447",
   "f463dab1",
   "09670392",
-  "9b054225",
   "32489070",
   "38722ed9",
   "5bbaf48c",
   "7a6ba70f",
   "6432b58c",
-  "6b60508d",
   "1a63a268",
   "821cf8dc",
   "02070058",
-  "2ae0ca10",
   "69de493b",
   "b5653508",
   "f7121617",
@@ -228,10 +230,7 @@
   "c6d57c18",
   "8473312d",
   "a6721244",
-  "7f68b24c",
-  "4faa7ef9",
-  "4d4bb7c8",
-  "61c29d18"
+  "7f68b24c"
  ],
- "stand": "2026-12-26T14:14:13+00:00"
+ "stand": "2026-12-26T14:54:43+00:00"
 }
