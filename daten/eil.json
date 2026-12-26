@@ -13,8 +13,8 @@
      "link": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "Grenzgefechte und Eskalation zwischen Sudan und Äthiopien",
-   "was": "Der Sudan wirft Äthiopien eine Kriegserklärung vor, nachdem RSF-Paramilitärs mutmaßlich von äthiopischem Territorium aus Angriffe gestartet haben.",
+   "titel": "Eskalation der Kämpfe im Grenzgebiet zwischen Sudan und Äthiopien",
+   "was": "Die sudanesische Armee beschuldigt die RSF-Paramilitärs, vom äthiopischen Gebiet aus anzugreifen; auch äthiopische Orte wurden von Artillerie getroffen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -47,8 +47,8 @@
      "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
     }
    ],
-   "titel": "Schwerer Boko-Haram-Angriff im Tschad",
-   "was": "Bei einem Großangriff der Terrormiliz Boko Haram im Bereich des Tschadsees wurden 56 tschadische Soldaten getötet.",
+   "titel": "Zahlreiche Tote bei Boko-Haram-Angriff im Tschad",
+   "was": "Bei einem Großangriff der Dschihadisten-Miliz Boko Haram in der Region des Tschadsees nahe der nigerischen Grenze wurden mindestens 56 tschadische Soldaten getötet.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -69,8 +69,8 @@
      "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
     }
    ],
-   "titel": "Tödliches Feuer in brasilianischem Seniorenheim",
-   "was": "Bei einem Brand in einem Altenheim im Bundesstaat Santa Catarina sind mindestens 14 Menschen ums Leben gekommen.",
+   "titel": "Tödliches Feuer in Altenheim im Süden Brasiliens",
+   "was": "Bei einem Brand in einer Senioreneinrichtung im Bundesstaat Santa Catarina sind mindestens 14 Menschen ums Leben gekommen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -99,8 +99,8 @@
      "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
     }
    ],
-   "titel": "Opferzahl nach El-Niño-Erdrutschen in Peru und Ecuador steigt",
-   "was": "Heftige Regenfälle und Erdrutsche im Zusammenhang mit El Niño haben in Peru mindestens 73 und in Ecuador mindestens 17 Todesopfer gefordert.",
+   "titel": "Opferzahl nach El-Niño-Erdrutschen in Peru und Ecuador steigt weiter",
+   "was": "In Peru ist die Zahl der Todesopfer durch Erdrutsche auf mindestens 73 gestiegen, während im benachbarten Ecuador mindestens 17 Menschen nach schweren Regenfällen ums Leben kamen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -111,10 +111,14 @@
     {
      "name": "ZDFheute",
      "link": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
     }
    ],
    "titel": "Erneute Luftraumverletzung über Finnland durch russisches Militärflugzeug",
-   "was": "Finnland meldet nach dem Abschuss eines mutmaßlichen Marschflugkörpers ein erneutes Eindringen eines russischen Militärflugzeugs in seinen Luftraum.",
+   "was": "Finnland untersucht eine mutmaßliche erneute Luftraumverletzung durch das russische Militär, wenige Tage nach dem Abschuss einer vermuteten Rakete.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -169,8 +173,8 @@
      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
     }
    ],
-   "titel": "Russische Luftangriffe auf Kiew nach Ende der Waffenruhe",
-   "was": "Kurz nach dem Auslaufen der 48-stündigen Weihnachts-Waffenruhe hat Russland Kiew erneut mit Raketen angegriffen. Dabei wurde mindestens ein Mensch getötet, mehrere verletzt und Teile der Wasserversorgung beschädigt.",
+   "titel": "Erneute russische Luftangriffe auf Kiew nach Ende der Waffenruhe",
+   "was": "Kurz nach dem Ende der zweitägigen Weihnachtswaffenruhe hat Russland wieder Angriffe mit ballistischen Raketen auf Kiew durchgeführt. Dabei wurden mindestens ein Mensch getötet und zahlreiche weitere verletzt.",
    "stufe": 4,
    "bitcoin": "gering"
   }
@@ -185,13 +189,15 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
-  "6bcfb33d",
+  "d8aad28a",
   "88a7d5eb",
+  "6bcfb33d",
+  "5d4f112d",
+  "8314911c",
   "8893567b",
   "af27f68d",
   "c89fbb4a",
@@ -209,7 +215,6 @@
   "38722ed9",
   "5bbaf48c",
   "7a6ba70f",
-  "5d4f112d",
   "6432b58c",
   "6b60508d",
   "1a63a268",
@@ -217,7 +222,6 @@
   "02070058",
   "2ae0ca10",
   "69de493b",
-  "8314911c",
   "b5653508",
   "f7121617",
   "09788570",
@@ -227,9 +231,7 @@
   "7f68b24c",
   "4faa7ef9",
   "4d4bb7c8",
-  "61c29d18",
-  "88ae1fa4",
-  "dc260f6d"
+  "61c29d18"
  ],
- "stand": "2026-12-26T13:34:29+00:00"
+ "stand": "2026-12-26T14:14:13+00:00"
 }
