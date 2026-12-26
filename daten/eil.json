@@ -7,10 +7,14 @@
     {
      "name": "Al Jazeera",
      "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+    },
+    {
+     "name": "Deutsche Welle",
+     "link": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "Sudan nennt äthiopische Unterstützung für RSF eine Kriegserklärung",
-   "was": "Der Sudan wirft Äthiopien vor, die paramilitärischen RSF-Kräfte direkt zu unterstützen, und bezeichnet diese Einmischung als Kriegserklärung.",
+   "titel": "Sudan wirft Äthiopien Unterstützung von RSF-Rebellen vor",
+   "was": "Der Sudan beschuldigt Äthiopien, die paramilitärischen RSF-Truppen bei Angriffen auf sudanesisches Gebiet zu unterstützen, und wertet dies als Kriegserklärung. Äthiopien weist die Vorwürfe zurück.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -39,8 +43,8 @@
      "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
     }
    ],
-   "titel": "Viele Tote bei schwerem Boko-Haram-Angriff im Tschad",
-   "was": "Bei einem Angriff der dschihadistischen Boko-Haram-Miliz auf eine Militärpatrouille im Tschad nahe der Grenze zum Niger wurden 56 Soldaten getötet und 145 verletzt. Bei Gefechten sollen auch über 200 Angreifer getötet worden sein.",
+   "titel": "Dutzende tschadische Soldaten bei Boko-Haram-Angriff getötet",
+   "was": "Bei einem Angriff der dschihadistischen Boko-Haram-Miliz auf eine Militärpatrouille im Tschad nahe der Grenze zum Niger wurden mindestens 56 Soldaten getötet.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -62,7 +66,7 @@
     }
    ],
    "titel": "Tödlicher Großbrand in brasilianischem Seniorenheim",
-   "was": "Bei einem Feuer in einem Altenheim im südbrasilianischen Bundesstaat Santa Catarina sind mindestens 14 Menschen ums Leben gekommen und mehrere weitere verletzt worden.",
+   "was": "Bei einem Feuer in einer Senioreneinrichtung im südbrasilianischen Bundesstaat Santa Catarina sind mindestens 14 Menschen ums Leben gekommen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -91,8 +95,8 @@
      "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
     }
    ],
-   "titel": "Zahlreiche Tote durch Erdrutsche in Peru und Ecuador",
-   "was": "Aufgrund des Wetterphänomens El Niño haben schwere Regenfälle und Erdrutsche in Südamerika Katastrophen ausgelöst. In Peru stieg die Zahl der Todesopfer auf 73, in Ecuador starben mindestens 17 Menschen.",
+   "titel": "Zahlreiche Tote durch El-Niño-Erdrutsche in Peru und Ecuador",
+   "was": "Durch Unwetter und Erdrutsche infolge des El-Niño-Phänomens ist die Zahl der Todesopfer in Peru auf 73 und in Ecuador auf mindestens 17 gestiegen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -162,9 +166,9 @@
     }
    ],
    "titel": "Russland greift Kiew nach Ende der Waffenruhe erneut an",
-   "was": "Nach dem Ende einer 48-stündigen Weihnachts-Waffenruhe hat Russland die ukrainische Hauptstadt Kiew wieder mit Raketen beschossen. Dabei wurden mindestens ein Mensch getötet, mehrere verletzt und Teile der Wasserversorgung beschädigt.",
+   "was": "Kurz nach dem Auslaufen einer 48-stündigen Weihnachts-Waffenruhe hat Russland Kiew erneut mit ballistischen Raketen beschossen. Dabei gab es mindestens einen Toten und mehrere Verletzte.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -177,10 +181,20 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "6b60508d",
+  "1a63a268",
+  "821cf8dc",
+  "5bbaf48c",
+  "6bcfb33d",
+  "02070058",
+  "2ae0ca10",
+  "7d2f9f17",
+  "69de493b",
   "8314911c",
   "b5653508",
   "c89fbb4a",
@@ -188,14 +202,12 @@
   "59a68cc3",
   "8473312d",
   "a6721244",
-  "6bcfb33d",
   "7f68b24c",
   "4faa7ef9",
   "4d4bb7c8",
   "61c29d18",
   "88ae1fa4",
   "dc260f6d",
-  "02070058",
   "1ae576a5",
   "bf870791",
   "54a51620",
@@ -210,10 +222,7 @@
   "8a2f18fb",
   "f8ff97e1",
   "9b054225",
-  "22a9bda6",
-  "d9a66e57",
-  "7c3245f7",
-  "b00708bb"
+  "22a9bda6"
  ],
- "stand": "2026-12-26T09:57:00+00:00"
+ "stand": "2026-12-26T10:38:18+00:00"
 }
