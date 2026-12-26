@@ -1,6 +1,20 @@
 {
  "ereignisse": [
   {
+   "id": "9f92ca6717ab",
+   "zeit": "2026-12-26T21:38:10+00:00",
+   "quellen": [
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "titel": "Israel greift obersten Militärkommandeur der Hisbollah an",
+   "was": "Israel hat bei einem Luftangriff nach eigenen Angaben den obersten Militärchef der Hisbollah ins Visier genommen. Es ist der schwerste Angriff auf die Schiitenmiliz seit dem jüngsten Regierungswechsel in Israel.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "b4aae85d55a2",
    "zeit": "2026-12-26T17:54:47+00:00",
    "quellen": [
@@ -13,8 +27,8 @@
      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
     }
    ],
-   "titel": "Huthi-Raketenangriff auf saudi-arabische Hauptstadt Riad",
-   "was": "Bei einem Raketenangriff der Huthi-Miliz auf die saudi-arabische Hauptstadt Riad sind durch Trümmerteile mindestens zwei Frauen getötet worden.",
+   "titel": "Tote durch Huthi-Raketenangriff auf Riad",
+   "was": "Bei einem Angriff der jemenitischen Huthi-Rebellen auf die saudi-arabische Hauptstadt Riad sind zwei Menschen durch herabstürzende Trümmerteile getötet worden.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -32,7 +46,7 @@
     }
    ],
    "titel": "Kataib Hisbollah verschärft Drohungen gegen US-Botschaft im Irak",
-   "was": "Die irakische Miliz Kataib Hisbollah fordert Anwohner nahe der US-Botschaft in Bagdad zur Evakuierung auf und droht mit Angriffen.",
+   "was": "Die pro-iranische Miliz Kataib Hisbollah hat Anwohner im Umfeld der US-Botschaft in Bagdad zur Evakuierung aufgerufen. Die Gruppe droht im Machtkampf mit der irakischen Regierung und den USA mit Angriffen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -45,8 +59,8 @@
      "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
     }
    ],
-   "titel": "Huthi-Drohnenangriff auf Schule im Jemen",
-   "was": "Bei einem Drohnenangriff der Huthis auf eine Schule für Vertriebene in Taiz wurden mindestens sieben Zivilisten getötet.",
+   "titel": "Tote bei Huthi-Drohnenangriff auf Schule im Jemen",
+   "was": "Ein Drohnenangriff der Huthi-Miliz auf eine Schule mit Binnengeflüchteten in Taiz hat mindestens sieben Menschen getötet und 60 verletzt.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -123,8 +137,8 @@
      "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
     }
    ],
-   "titel": "Schwerer Angriff von Boko Haram im Tschad",
-   "was": "Bei einem Angriff der dschihadistischen Terrormiliz Boko Haram in der Region des Tschadsees wurden mindestens 56 chadische Soldaten getötet.",
+   "titel": "Dutzende Soldaten bei Boko-Haram-Angriff im Tschad getötet",
+   "was": "Kämpfer der Terrorgruppe Boko Haram haben im Tschad einen schweren Angriff verübt, bei dem 56 Soldaten getötet und 145 verwundet wurden.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -195,10 +209,14 @@
     {
      "name": "BBC",
      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
     }
    ],
-   "titel": "Finnland untersucht erneute russische Luftraumverletzung",
-   "was": "Das finnische Verteidigungsministerium hat Ermittlungen wegen des Verdachts einer erneuten Luftraumverletzung durch Russland aufgenommen.",
+   "titel": "Polen und Finnland melden russische Luftraumverletzungen",
+   "was": "Finnland und Polen berichten über neue Grenzverletzungen durch das russische Militär. Die Vorfälle schüren Befürchtungen über eine Ausweitung des Ukraine-Kriegs auf NATO-Staaten.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -223,55 +241,9 @@
      "link": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html"
     }
    ],
-   "titel": "Tödliche Massenpaniken bei Spendenverteilungen in Nigeria",
-   "was": "Bei mehreren Massenpaniken während der Verteilung von Lebensmitteln und Geschenkpaketen sind in Nigeria insgesamt etwa 40 Menschen gestorben.",
+   "titel": "Zahlreiche Tote bei Massenpaniken in Nigeria",
+   "was": "Bei tödlichen Gedrängen während der Verteilung von Lebensmitteln und Geschenken sind in Nigeria insgesamt rund 40 Menschen ums Leben gekommen.",
    "stufe": 4,
-   "bitcoin": "gering"
-  },
-  {
-   "id": "7fc36a6fde48",
-   "zeit": "2026-12-25T21:40:36+00:00",
-   "quellen": [
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html"
-    },
-    {
-     "name": "ZDFheute",
-     "link": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
-    },
-    {
-     "name": "NPR",
-     "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
-    },
-    {
-     "name": "Deutsche Welle",
-     "link": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf"
-    }
-   ],
-   "titel": "Russische Angriffe auf Kiew nach Ende der Feuerpause",
-   "was": "Nach Ablauf der 48-stündigen Weihnachtsfeuerpause hat Russland Kiew erneut mit Raketen beschossen, wobei mindestens ein Mensch getötet und 13 verletzt wurden.",
-   "stufe": 5,
    "bitcoin": "gering"
   }
  ],
@@ -285,10 +257,13 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "9f92ca67",
+  "b87fb1f2",
   "d4f0c66d",
   "8314911c",
   "f619a61a",
@@ -320,11 +295,7 @@
   "6b60508d",
   "d8aad28a",
   "5d35c3f2",
-  "3abb946d",
-  "1b39e0b4",
-  "fc6dc6f1",
-  "df10fb4b",
-  "4d4bb7c8"
+  "3abb946d"
  ],
- "stand": "2026-12-26T21:17:38+00:00"
+ "stand": "2026-12-26T21:55:18+00:00"
 }
