@@ -14,7 +14,7 @@
     }
    ],
    "titel": "Kataib Hisbollah droht mit Angriff auf US-Botschaft im Irak",
-   "was": "Die pro-iranische Miliz Kataib Hisbollah hat Anwohner im Umfeld der US-Botschaft in Bagdad zur Evakuierung aufgefordert. Der Konflikt mit der irakischen Regierung über die Entwaffnung von Milizen spitzt sich damit weiter zu.",
+   "was": "Die pro-iranische Miliz Kataib Hisbollah hat Anwohner im Umfeld der US-Botschaft in Bagdad zur Evakuierung aufgerufen und mit Angriffen gedroht.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -27,8 +27,8 @@
      "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
     }
    ],
-   "titel": "Huthis töten Zivilisten bei Drohnenangriff auf Schule im Jemen",
-   "was": "Ein Drohnenangriff der Huthi-Rebellen auf eine als Notunterkunft genutzte Schule in Taiz hat sieben Zivilisten getötet und 60 weitere verletzt.",
+   "titel": "Tote bei Huthi-Drohnenangriff auf Schule im Jemen",
+   "was": "Ein Drohnenangriff der Huthi-Rebellen auf eine als Notunterkunft genutzte Schule in der Stadt Taiz hat mindestens sieben Zivilisten getötet und Dutzende verletzt.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -106,7 +106,7 @@
     }
    ],
    "titel": "Dutzende Soldaten bei Boko-Haram-Angriff im Tschad getötet",
-   "was": "Bei einem Großangriff von Boko Haram in der Tschadsee-Region sind mindestens 56 tschadische Soldaten getötet und 145 weitere verletzt worden.",
+   "was": "Bei einem Großangriff der Terrorgruppe Boko Haram in der Region des Tschadsees wurden 56 tschadische Soldaten getötet und 145 weitere verletzt.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -162,7 +162,7 @@
     }
    ],
    "titel": "Tödliche Erdrutsche durch El-Niño-Unwetter in Südamerika",
-   "was": "Heftige Regenfälle infolge des Wetterphänomens El Niño haben in Ecuador und Peru Erdrutsche ausgelöst. Dabei kamen mindestens 17 Menschen ums Leben.",
+   "was": "Heftige Regenfälle infolge des Wetterphänomens El Niño haben in Ecuador und Peru Erdrutsche ausgelöst, bei denen zahlreiche Menschen starben.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -180,7 +180,7 @@
     }
    ],
    "titel": "Finnland meldet erneute russische Luftraumverletzung",
-   "was": "Das finnische Verteidigungsministerium untersucht eine mutmaßliche neue Verletzung seines Luftraums durch Russland, kurz nach dem mutmaßlichen Abschuss eines Flugkörpers.",
+   "was": "Das finnische Verteidigungsministerium untersucht eine mutmaßliche neue Verletzung des finnischen Luftraums durch Russland.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -199,10 +199,14 @@
     {
      "name": "BBC",
      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html"
     }
    ],
-   "titel": "Zahlreiche Tote bei Massenpaniken bei Hilfsgüterverteilung in Nigeria",
-   "was": "Bei zwei Vorfällen an aufeinanderfolgenden Tagen sind in Nigeria rund 40 Menschen bei Massenpaniken während der Ausgabe von Lebensmitteln und Hilfspaketen ums Leben gekommen.",
+   "titel": "Zahlreiche Tote bei Massenpaniken in Nigeria",
+   "was": "Bei mehreren Massenpaniken während der Verteilung von Lebensmitteln und Weihnachtsgeschenken sind in Nigeria etwa 40 Menschen ums Leben gekommen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -243,8 +247,8 @@
      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
     }
    ],
-   "titel": "Russland nimmt Luftangriffe auf Kiew nach Weihnachts-Waffenruhe wieder auf",
-   "was": "Unmittelbar nach Ablauf der 48-stündigen Waffenruhe hat Russland die ukrainische Hauptstadt Kiew erneut mit ballistischen Raketen attackiert. Dabei gab es mindestens einen Toten und mehrere Verletzte.",
+   "titel": "Russland nimmt Luftangriffe auf Kiew nach Waffenruhe wieder auf",
+   "was": "Kurz nach dem Ende einer 48-stündigen Weihnachtsfeuerpause hat Russland Kiew erneut mit Raketen angegriffen. Dabei gab es mindestens einen Toten und mehrere Verletzte.",
    "stufe": 5,
    "bitcoin": "gering"
   }
@@ -264,13 +268,18 @@
  ],
  "fehler": "",
  "gesehen": [
+  "f1771dfe",
+  "b22b3a7c",
+  "48bf71ab",
   "8314911c",
   "b16b0156",
   "7945a447",
   "3931d305",
+  "914a6acc",
   "02070058",
   "6bcfb33d",
   "cc276c3a",
+  "81a98a3a",
   "b4aae85d",
   "af27f68d",
   "0c287fc4",
@@ -285,7 +294,6 @@
   "d8aad28a",
   "5d35c3f2",
   "3abb946d",
-  "b22b3a7c",
   "1b39e0b4",
   "fc6dc6f1",
   "df10fb4b",
@@ -296,11 +304,7 @@
   "9b054225",
   "2ae0ca10",
   "808cd471",
-  "bf5f2373",
-  "88a7d5eb",
-  "0b9b685c",
-  "5d4f112d",
-  "8893567b"
+  "bf5f2373"
  ],
- "stand": "2026-12-26T19:07:19+00:00"
+ "stand": "2026-12-26T19:52:12+00:00"
 }
