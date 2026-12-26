@@ -1,0 +1,68 @@
+{
+ "ereignisse": [
+  {
+   "id": "7fc36a6fde48",
+   "zeit": "2026-12-25T21:40:36+00:00",
+   "quellen": [
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html"
+    },
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+    }
+   ],
+   "titel": "Russische Raketenangriffe auf Kiew nach Ablauf der Waffenruhe",
+   "was": "Unmittelbar nach dem Auslaufen einer zweitägigen Weihnachts-Waffenruhe hat Russland wieder Raketen auf die ukrainische Hauptstadt Kiew abgefeuert.",
+   "stufe": 4,
+   "bitcoin": "mittel"
+  }
+ ],
+ "quellen": [
+  "BBC",
+  "Tagesschau",
+  "ZDFheute",
+  "Deutsche Welle",
+  "The Guardian",
+  "New York Times",
+  "NPR",
+  "France 24",
+  "Al Jazeera",
+  "CNBC"
+ ],
+ "fehler": "",
+ "gesehen": [
+  "af27f68d",
+  "59a68cc3",
+  "e33d8f16",
+  "9d028854",
+  "c89fbb4a",
+  "b11f8a71",
+  "8314911c",
+  "82b73eee",
+  "80912da7",
+  "7fb59d79",
+  "b5c8d942",
+  "1b39e0b4",
+  "02070058",
+  "f345eca1",
+  "6bcfb33d",
+  "1796e4ad",
+  "dc30a24d",
+  "7fc36a6f"
+ ],
+ "stand": "2026-12-26T03:17:36+00:00"
+}
