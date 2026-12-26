@@ -1,18 +1,17 @@
 name: Bitbulldaily-Zusammenfassung
 on:
   schedule:
-    - cron: "7,22,37,52 * * * *"
+    - cron: "41 10,20 * * *"
       timezone: "Europe/Berlin"
   workflow_dispatch:
   push:
-    paths: [bitbull.py, bitbull_live.py, .github/workflows/bitbull.yml]
+    paths: [bitbull.py, .github/workflows/bitbull.yml]
 permissions:
   contents: write
-concurrency: bitbull
 jobs:
   fassen:
     runs-on: ubuntu-latest
-    timeout-minutes: 28
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
@@ -22,10 +21,4 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      - run: python bitbull_live.py
-        if: always()
-        env:
-          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      - if: always()
-        run: sh sichern.sh "Bitbulldaily-Zusammenfassung" daten
+      - run: sh sichern.sh "Bitbulldaily-Zusammenfassung" daten

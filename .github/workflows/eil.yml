@@ -1,0 +1,23 @@
+name: Eilmeldungen
+on:
+  schedule:
+    - cron: "6,21,36,51 * * * *"
+  workflow_dispatch:
+  push:
+    paths: [eil.py, .github/workflows/eil.yml]
+permissions:
+  contents: write
+concurrency: eilmeldungen
+jobs:
+  suchen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python eil.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: sh sichern.sh "Eilmeldungen" daten
