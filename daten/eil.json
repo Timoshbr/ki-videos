@@ -14,9 +14,9 @@
     }
    ],
    "titel": "Kataib Hisbollah droht mit Angriff auf US-Botschaft im Irak",
-   "was": "Die pro-iranische Miliz Kataib Hisbollah hat Anwohner im Umfeld der US-Botschaft in Bagdad zur Evakuierung aufgerufen und mit Angriffen gedroht.",
+   "was": "Die vom Iran unterstützte Miliz Kataib Hisbollah hat Bewohner in der Nähe der US-Botschaft im Irak zur Evakuierung aufgefordert und droht mit einem Angriff.",
    "stufe": 4,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "5d35c3f20efe",
@@ -105,8 +105,8 @@
      "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
     }
    ],
-   "titel": "Dutzende Soldaten bei Boko-Haram-Angriff im Tschad getötet",
-   "was": "Bei einem Großangriff der Terrorgruppe Boko Haram in der Region des Tschadsees wurden 56 tschadische Soldaten getötet und 145 weitere verletzt.",
+   "titel": "Schwerer Angriff von Boko Haram im Tschad",
+   "was": "Bei einem Angriff der Dschihadistenmiliz Boko Haram im Tschad wurden Dutzende Soldaten getötet.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -205,8 +205,8 @@
      "link": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html"
     }
    ],
-   "titel": "Zahlreiche Tote bei Massenpaniken in Nigeria",
-   "was": "Bei mehreren Massenpaniken während der Verteilung von Lebensmitteln und Weihnachtsgeschenken sind in Nigeria etwa 40 Menschen ums Leben gekommen.",
+   "titel": "Massenpaniken bei Lebensmittel- und Geschenkeverteilung in Nigeria",
+   "was": "Bei Gedrängen an verschiedenen Orten in Nigeria sind während der Weihnachtstage insgesamt rund 40 Menschen ums Leben gekommen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -245,12 +245,16 @@
     {
      "name": "NPR",
      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+    },
+    {
+     "name": "Deutsche Welle",
+     "link": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "Russland nimmt Luftangriffe auf Kiew nach Waffenruhe wieder auf",
-   "was": "Kurz nach dem Ende einer 48-stündigen Weihnachtsfeuerpause hat Russland Kiew erneut mit Raketen angegriffen. Dabei gab es mindestens einen Toten und mehrere Verletzte.",
+   "titel": "Wiederaufnahme der Luftangriffe auf Kiew nach Waffenruhe",
+   "was": "Kurz nach Ablauf einer Weihnachts-Waffenruhe hat Russland die ukrainische Hauptstadt Kiew mit Raketen angegriffen. Dabei gab es Tote und Verletzte.",
    "stufe": 5,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   }
  ],
  "quellen": [
@@ -263,21 +267,22 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "8314911c",
+  "7945a447",
+  "6bcfb33d",
+  "7d2f9f17",
   "f1771dfe",
+  "2afc317a",
   "b22b3a7c",
   "48bf71ab",
-  "8314911c",
   "b16b0156",
-  "7945a447",
   "3931d305",
   "914a6acc",
   "02070058",
-  "6bcfb33d",
   "cc276c3a",
   "81a98a3a",
   "b4aae85d",
@@ -289,7 +294,6 @@
   "003735a0",
   "5e7c7265",
   "317b4cfc",
-  "7d2f9f17",
   "6b60508d",
   "d8aad28a",
   "5d35c3f2",
@@ -301,10 +305,7 @@
   "f956287b",
   "0421384e",
   "060ba675",
-  "9b054225",
-  "2ae0ca10",
-  "808cd471",
-  "bf5f2373"
+  "9b054225"
  ],
- "stand": "2026-12-26T19:52:12+00:00"
+ "stand": "2026-12-26T20:38:25+00:00"
 }
