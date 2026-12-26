@@ -1,6 +1,20 @@
 {
  "ereignisse": [
   {
+   "id": "dc260f6d60f3",
+   "zeit": "2026-12-26T07:55:15+00:00",
+   "quellen": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+    }
+   ],
+   "titel": "Sudan bezeichnet äthiopische Einmischung als Kriegserklärung",
+   "was": "Der sudanesische Außenminister wirft Äthiopien vor, die RSF-Miliz zu unterstützen, und bezeichnet diese Aggression als Kriegserklärung.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "2d1078a6391a",
    "zeit": "2026-12-26T07:15:13+00:00",
    "quellen": [
@@ -11,10 +25,18 @@
     {
      "name": "The Guardian",
      "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html"
     }
    ],
    "titel": "Schwere Boko-Haram-Angriffe im Tschad",
-   "was": "Bei einem Überfall von Boko-Haram-Kämpfern auf eine Militärpatrouille in der Region um den Tschadsee wurden 56 Soldaten getötet und zahlreiche weitere verletzt.",
+   "was": "Bei einem Angriff der dschihadistischen Boko-Haram-Miliz in der Region des Tschadsees wurden 56 tschadische Soldaten getötet und zahlreiche weitere verletzt.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -36,7 +58,7 @@
     }
    ],
    "titel": "Großbrand in brasilianischem Seniorenheim",
-   "was": "Bei einem Feuer in einem Seniorenheim im brasilianischen Bundesstaat Santa Catarina sind mindestens 14 Menschen gestorben und weitere verletzt worden.",
+   "was": "Bei einem Feuer in einem Altenheim im südbrasilianischen Bundesstaat Santa Catarina sind mindestens 14 Menschen gestorben.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -59,10 +81,14 @@
     {
      "name": "France 24",
      "link": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
     }
    ],
-   "titel": "Tödliche Erdrutsche und Überschwemmungen in Ecuador",
-   "was": "Heftige Regenfälle im Zusammenhang mit dem El-Niño-Phänomen haben in der Provinz Esmeraldas Erdrutsche ausgelöst, bei denen mindestens 17 Menschen ums Leben kamen.",
+   "titel": "Tödliche Erdrutsche in Ecuador",
+   "was": "Nach starken Regenfällen infolge des Wetterphänomens El Niño sind im Norden Ecuadors mindestens 17 Menschen durch Erdrutsche ums Leben gekommen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -128,9 +154,9 @@
     }
    ],
    "titel": "Russische Raketenangriffe auf Kiew nach Waffenruhe",
-   "was": "Unmittelbar nach Ablauf einer 48-stündigen Waffenruhe hat Russland die ukrainische Hauptstadt Kiew mit ballistischen Raketen angegriffen, was zu Verletzten und Schäden an der Infrastruktur führte.",
+   "was": "Kurz nach Ablauf einer 48-stündigen Weihnachtswaffenruhe hat das russische Militär Kiew erneut mit ballistischen Raketen beschossen. Dabei wurden mindestens ein Mensch getötet und mehrere verletzt.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -143,16 +169,18 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "6bcfb33d",
+  "7f68b24c",
+  "4faa7ef9",
+  "4d4bb7c8",
   "61c29d18",
   "88ae1fa4",
   "dc260f6d",
   "02070058",
-  "6bcfb33d",
   "c89fbb4a",
   "1ae576a5",
   "bf870791",
@@ -175,11 +203,7 @@
   "08b269ed",
   "29f12594",
   "9e32b106",
-  "2cc85b7f",
-  "af27f68d",
-  "59a68cc3",
-  "e33d8f16",
-  "9d028854"
+  "2cc85b7f"
  ],
- "stand": "2026-12-26T08:29:03+00:00"
+ "stand": "2026-12-26T09:14:32+00:00"
 }
