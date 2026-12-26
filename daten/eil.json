@@ -14,9 +14,9 @@
     }
    ],
    "titel": "Kataib Hisbollah droht mit Angriff auf US-Botschaft im Irak",
-   "was": "Die Eskalation zwischen der irakischen Regierung und bewaffneten Milizen spitzt sich zu. Die pro-iranische Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft und fordert Anwohner zur Evakuierung auf.",
+   "was": "Die pro-iranische Miliz Kataib Hisbollah hat Anwohner im Umfeld der US-Botschaft in Bagdad zur Evakuierung aufgefordert. Der Konflikt mit der irakischen Regierung über die Entwaffnung von Milizen spitzt sich damit weiter zu.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "5d35c3f20efe",
@@ -28,7 +28,7 @@
     }
    ],
    "titel": "Huthis töten Zivilisten bei Drohnenangriff auf Schule im Jemen",
-   "was": "Bei einem Drohnenangriff der Huthi-Miliz auf eine Schule für Vertriebe in der jemenitischen Stadt Taiz wurden mindestens sieben Zivilisten getötet.",
+   "was": "Ein Drohnenangriff der Huthi-Rebellen auf eine als Notunterkunft genutzte Schule in Taiz hat sieben Zivilisten getötet und 60 weitere verletzt.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -105,8 +105,8 @@
      "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
     }
    ],
-   "titel": "Boko-Haram-Angriff im Tschad fordert 56 Soldatenleben",
-   "was": "Bei einem schweren Angriff von Boko Haram in der Tschadsee-Region wurden 56 tschadische Soldaten getötet und 145 weitere verletzt. Auch hunderte Angreifer sollen ums Leben gekommen sein.",
+   "titel": "Dutzende Soldaten bei Boko-Haram-Angriff im Tschad getötet",
+   "was": "Bei einem Großangriff von Boko Haram in der Tschadsee-Region sind mindestens 56 tschadische Soldaten getötet und 145 weitere verletzt worden.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -161,8 +161,8 @@
      "link": "https://www.zdfheute.de/panorama/el-nino-ecuador-erdrutsche-suedamerika-wetterphaenomen-extremwetter-100.html"
     }
    ],
-   "titel": "Schwere Erdrutsche durch El Niño in Südamerika",
-   "was": "Heftige Regenfälle infolge des El-Niño-Phänomens haben in Ecuador und Peru Erdrutsche ausgelöst, bei denen mehr als 17 Menschen starben.",
+   "titel": "Tödliche Erdrutsche durch El-Niño-Unwetter in Südamerika",
+   "was": "Heftige Regenfälle infolge des Wetterphänomens El Niño haben in Ecuador und Peru Erdrutsche ausgelöst. Dabei kamen mindestens 17 Menschen ums Leben.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -179,8 +179,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Finnland untersucht erneute russische Luftraumverletzung",
-   "was": "Nach dem Verdacht einer erneuten Verletzung des finnischen Luftraums durch Russland hat das Verteidigungsministerium in Helsinki Ermittlungen aufgenommen.",
+   "titel": "Finnland meldet erneute russische Luftraumverletzung",
+   "was": "Das finnische Verteidigungsministerium untersucht eine mutmaßliche neue Verletzung seines Luftraums durch Russland, kurz nach dem mutmaßlichen Abschuss eines Flugkörpers.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -195,10 +195,14 @@
     {
      "name": "Al Jazeera",
      "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Massenpanik bei Hilfsgüterverteilung in Nigeria",
-   "was": "Bei einer Massenpanik während einer Veranstaltung zur Ausgabe von Lebensmitteln und Hilfspaketen in Nigeria sind innerhalb von zwei Tagen insgesamt Dutzende Menschen ums Leben gekommen.",
+   "titel": "Zahlreiche Tote bei Massenpaniken bei Hilfsgüterverteilung in Nigeria",
+   "was": "Bei zwei Vorfällen an aufeinanderfolgenden Tagen sind in Nigeria rund 40 Menschen bei Massenpaniken während der Ausgabe von Lebensmitteln und Hilfspaketen ums Leben gekommen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -239,10 +243,10 @@
      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
     }
    ],
-   "titel": "Russische Luftangriffe auf die Ukraine nach Ende der Waffenruhe",
-   "was": "Nach dem Ende einer 48-stündigen Waffenruhe hat Russland die Ukraine erneut mit ballistischen Raketen und Luftangriffen überzogen. Dabei wurden in Kiew mindestens ein Mensch getötet und zahlreiche weitere verletzt.",
+   "titel": "Russland nimmt Luftangriffe auf Kiew nach Weihnachts-Waffenruhe wieder auf",
+   "was": "Unmittelbar nach Ablauf der 48-stündigen Waffenruhe hat Russland die ukrainische Hauptstadt Kiew erneut mit ballistischen Raketen attackiert. Dabei gab es mindestens einen Toten und mehrere Verletzte.",
    "stufe": 5,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -260,6 +264,13 @@
  ],
  "fehler": "",
  "gesehen": [
+  "8314911c",
+  "b16b0156",
+  "7945a447",
+  "3931d305",
+  "02070058",
+  "6bcfb33d",
+  "cc276c3a",
   "b4aae85d",
   "af27f68d",
   "0c287fc4",
@@ -267,20 +278,16 @@
   "f7e8b903",
   "2f684504",
   "003735a0",
-  "8314911c",
   "5e7c7265",
   "317b4cfc",
-  "3931d305",
   "7d2f9f17",
   "6b60508d",
   "d8aad28a",
-  "63263efe",
   "5d35c3f2",
   "3abb946d",
   "b22b3a7c",
   "1b39e0b4",
   "fc6dc6f1",
-  "7945a447",
   "df10fb4b",
   "4d4bb7c8",
   "f956287b",
@@ -292,12 +299,8 @@
   "bf5f2373",
   "88a7d5eb",
   "0b9b685c",
-  "6bcfb33d",
   "5d4f112d",
-  "8893567b",
-  "c89fbb4a",
-  "c45dcfc6",
-  "631dae45"
+  "8893567b"
  ],
- "stand": "2026-12-26T18:17:04+00:00"
+ "stand": "2026-12-26T19:07:19+00:00"
 }
