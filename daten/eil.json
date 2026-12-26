@@ -13,8 +13,8 @@
      "link": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "Sudan wirft Äthiopien Unterstützung von RSF-Rebellen vor",
-   "was": "Die sudanesische Armee beschuldigt das Nachbarland Äthiopien, Angriffen der RSF-Paramilitärs von seinem Territorium aus Schutz zu gewähren. Äthiopien weist die Vorwürfe zurück.",
+   "titel": "Sudan wirft Äthiopien Kriegserklärung durch RSF-Unterstützung vor",
+   "was": "Der Sudan beschuldigt das Nachbarland Äthiopien, die RSF-Paramilitärs bei Angriffen auf sudanesisches Territorium zu unterstützen, und spricht von einer Kriegserklärung. An der Grenze kam es zu Gefechten.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -41,10 +41,14 @@
     {
      "name": "Al Jazeera",
      "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
     }
    ],
    "titel": "Dutzende tschadische Soldaten bei Boko-Haram-Angriff getötet",
-   "was": "Bei einem Überfall der islamistischen Miliz Boko Haram im Tschad nahe der Grenze zum Niger wurden mindestens 56 Soldaten getötet und zahlreiche weitere verletzt.",
+   "was": "Bei einem Großangriff der islamistischen Miliz Boko Haram in der Tschadsee-Region wurden mindestens 56 tschadische Soldaten getötet und über 140 verletzt.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -66,7 +70,7 @@
     }
    ],
    "titel": "Tödlicher Großbrand in brasilianischem Seniorenheim",
-   "was": "Bei einem Feuer in einem Seniorenheim im südbrasilianischen Bundesstaat Santa Catarina starben am ersten Weihnachtsfeiertag mindestens 14 Menschen.",
+   "was": "Bei einem Feuer in einem Altenheim im südbrasilianischen Bundesstaat Santa Catarina sind mindestens 14 Menschen gestorben und mehrere verletzt worden.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -96,7 +100,7 @@
     }
    ],
    "titel": "Zahlreiche Tote durch El-Niño-Erdrutsche in Peru und Ecuador",
-   "was": "Durch extreme Unwetter und Erdrutsche in Peru und Ecuador sind bisher insgesamt mindestens 90 Menschen ums Leben gekommen.",
+   "was": "Durch heftige Regenfälle und Erdrutsche infolge des Wetterphänomens El Niño sind in Peru und Ecuador insgesamt über 90 Menschen ums Leben gekommen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -165,8 +169,8 @@
      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
     }
    ],
-   "titel": "Russland greift Kiew nach Ende der Waffenruhe erneut an",
-   "was": "Nach dem Ablauf einer zweitägigen Weihnachts-Waffenruhe hat Russland Kiew und weitere Städte in der Ukraine erneut mit Raketen angegriffen. Dabei gab es mindestens einen Toten und mehrere Verletzte.",
+   "titel": "Russische Raketenangriffe auf Kiew nach Ende der Waffenruhe",
+   "was": "Nach dem Ende der 48-stündigen Weihnachts-Waffenruhe hat Russland Kiew erneut mit ballistischen Raketen angegriffen. Dabei wurden mindestens ein Mensch getötet, mehrere verletzt und Teile der Wasserversorgung beschädigt.",
    "stufe": 4,
    "bitcoin": "gering"
   }
@@ -186,9 +190,13 @@
  ],
  "fehler": "",
  "gesehen": [
+  "af27f68d",
+  "09670392",
+  "9b054225",
+  "32489070",
   "38722ed9",
   "5bbaf48c",
-  "d2b94659",
+  "7a6ba70f",
   "5d4f112d",
   "6432b58c",
   "6b60508d",
@@ -221,10 +229,7 @@
   "e5304beb",
   "d9b3091c",
   "bacffbe6",
-  "ebabcee6",
-  "fbe1831e",
-  "8a2f18fb",
-  "f8ff97e1"
+  "ebabcee6"
  ],
- "stand": "2026-12-26T11:16:01+00:00"
+ "stand": "2026-12-26T11:54:05+00:00"
 }
