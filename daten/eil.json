@@ -9,9 +9,9 @@
      "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
     }
    ],
-   "titel": "Sudan bezeichnet äthiopische Einmischung als Kriegserklärung",
-   "was": "Der sudanesische Außenminister wirft Äthiopien vor, die RSF-Miliz zu unterstützen, und bezeichnet diese Aggression als Kriegserklärung.",
-   "stufe": 3,
+   "titel": "Sudan nennt äthiopische Unterstützung für RSF eine Kriegserklärung",
+   "was": "Der Sudan wirft Äthiopien vor, die paramilitärischen RSF-Kräfte direkt zu unterstützen, und bezeichnet diese Einmischung als Kriegserklärung.",
+   "stufe": 4,
    "bitcoin": "gering"
   },
   {
@@ -33,10 +33,14 @@
     {
      "name": "Tagesschau",
      "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
     }
    ],
-   "titel": "Schwere Boko-Haram-Angriffe im Tschad",
-   "was": "Bei einem Angriff der dschihadistischen Boko-Haram-Miliz in der Region des Tschadsees wurden 56 tschadische Soldaten getötet und zahlreiche weitere verletzt.",
+   "titel": "Viele Tote bei schwerem Boko-Haram-Angriff im Tschad",
+   "was": "Bei einem Angriff der dschihadistischen Boko-Haram-Miliz auf eine Militärpatrouille im Tschad nahe der Grenze zum Niger wurden 56 Soldaten getötet und 145 verletzt. Bei Gefechten sollen auch über 200 Angreifer getötet worden sein.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -57,8 +61,8 @@
      "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
     }
    ],
-   "titel": "Großbrand in brasilianischem Seniorenheim",
-   "was": "Bei einem Feuer in einem Altenheim im südbrasilianischen Bundesstaat Santa Catarina sind mindestens 14 Menschen gestorben.",
+   "titel": "Tödlicher Großbrand in brasilianischem Seniorenheim",
+   "was": "Bei einem Feuer in einem Altenheim im südbrasilianischen Bundesstaat Santa Catarina sind mindestens 14 Menschen ums Leben gekommen und mehrere weitere verletzt worden.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -87,8 +91,8 @@
      "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
     }
    ],
-   "titel": "Tödliche Erdrutsche in Ecuador",
-   "was": "Nach starken Regenfällen infolge des Wetterphänomens El Niño sind im Norden Ecuadors mindestens 17 Menschen durch Erdrutsche ums Leben gekommen.",
+   "titel": "Zahlreiche Tote durch Erdrutsche in Peru und Ecuador",
+   "was": "Aufgrund des Wetterphänomens El Niño haben schwere Regenfälle und Erdrutsche in Südamerika Katastrophen ausgelöst. In Peru stieg die Zahl der Todesopfer auf 73, in Ecuador starben mindestens 17 Menschen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -151,12 +155,16 @@
     {
      "name": "France 24",
      "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
     }
    ],
-   "titel": "Russische Raketenangriffe auf Kiew nach Waffenruhe",
-   "was": "Kurz nach Ablauf einer 48-stündigen Weihnachtswaffenruhe hat das russische Militär Kiew erneut mit ballistischen Raketen beschossen. Dabei wurden mindestens ein Mensch getötet und mehrere verletzt.",
+   "titel": "Russland greift Kiew nach Ende der Waffenruhe erneut an",
+   "was": "Nach dem Ende einer 48-stündigen Weihnachts-Waffenruhe hat Russland die ukrainische Hauptstadt Kiew wieder mit Raketen beschossen. Dabei wurden mindestens ein Mensch getötet, mehrere verletzt und Teile der Wasserversorgung beschädigt.",
    "stufe": 4,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   }
  ],
  "quellen": [
@@ -173,6 +181,13 @@
  ],
  "fehler": "",
  "gesehen": [
+  "8314911c",
+  "b5653508",
+  "c89fbb4a",
+  "f7121617",
+  "59a68cc3",
+  "8473312d",
+  "a6721244",
   "6bcfb33d",
   "7f68b24c",
   "4faa7ef9",
@@ -181,7 +196,6 @@
   "88ae1fa4",
   "dc260f6d",
   "02070058",
-  "c89fbb4a",
   "1ae576a5",
   "bf870791",
   "54a51620",
@@ -199,11 +213,7 @@
   "22a9bda6",
   "d9a66e57",
   "7c3245f7",
-  "b00708bb",
-  "08b269ed",
-  "29f12594",
-  "9e32b106",
-  "2cc85b7f"
+  "b00708bb"
  ],
- "stand": "2026-12-26T09:14:32+00:00"
+ "stand": "2026-12-26T09:57:00+00:00"
 }
