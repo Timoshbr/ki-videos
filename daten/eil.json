@@ -1,6 +1,38 @@
 {
  "ereignisse": [
   {
+   "id": "29f125940e3f",
+   "zeit": "2026-12-26T03:31:11+00:00",
+   "quellen": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "titel": "Tödliche Erdrutsche in Ecuador",
+   "was": "In der Provinz Esmeraldas in Ecuador haben durch heftige Regenfälle ausgelöste Erdrutsche und Überschwemmungen mindestens 17 Menschen das Leben gekostet.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
+   "id": "1b39e0b40a45",
+   "zeit": "2026-12-25T23:55:27+00:00",
+   "quellen": [
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+    }
+   ],
+   "titel": "Massenpanik mit Toten in Nigeria",
+   "was": "Bei einer Massenpanik während einer Weihnachtsveranstaltung in der nigerianischen Stadt Calabar sind mindestens 19 Menschen getötet worden.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "7fc36a6fde48",
    "zeit": "2026-12-25T21:40:36+00:00",
    "quellen": [
@@ -25,10 +57,10 @@
      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
     }
    ],
-   "titel": "Russische Raketenangriffe auf Kiew nach Ende der Waffenruhe",
-   "was": "Unmittelbar nach dem Auslaufen einer zweitägigen Weihnachts-Waffenruhe hat Russland Kiew erneut mit ballistischen Raketen angegriffen. Dabei wurde unter anderem eine Infrastrukturanlage getroffen.",
+   "titel": "Erneute russische Angriffe auf Kiew nach Waffenruhe",
+   "was": "Unmittelbar nach dem Ende einer zweitägigen Waffenruhe haben russische Raketenangriffe die ukrainische Hauptstadt Kiew getroffen und zu Schäden sowie Verletzten geführt.",
    "stufe": 4,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   }
  ],
  "quellen": [
@@ -41,11 +73,13 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "c89fbb4a",
+  "d9a66e57",
+  "7c3245f7",
   "b00708bb",
   "08b269ed",
   "29f12594",
@@ -55,7 +89,6 @@
   "59a68cc3",
   "e33d8f16",
   "9d028854",
-  "c89fbb4a",
   "b11f8a71",
   "8314911c",
   "82b73eee",
@@ -63,10 +96,7 @@
   "7fb59d79",
   "b5c8d942",
   "1b39e0b4",
-  "02070058",
-  "f345eca1",
-  "6bcfb33d",
-  "1796e4ad"
+  "02070058"
  ],
- "stand": "2026-12-26T04:08:37+00:00"
+ "stand": "2026-12-26T05:05:02+00:00"
 }
