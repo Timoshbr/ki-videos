@@ -1,6 +1,24 @@
 {
  "ereignisse": [
   {
+   "id": "b4aae85d55a2",
+   "zeit": "2026-12-26T17:54:47+00:00",
+   "quellen": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
+    }
+   ],
+   "titel": "Huthi-Raketenangriff auf saudi-arabische Hauptstadt Riad",
+   "was": "Bei einem Raketenangriff der Huthi-Miliz auf die saudi-arabische Hauptstadt Riad sind durch Trümmerteile mindestens zwei Frauen getötet worden.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "3931d305784d",
    "zeit": "2026-12-26T16:53:01+00:00",
    "quellen": [
@@ -13,10 +31,10 @@
      "link": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html"
     }
    ],
-   "titel": "Kataib Hisbollah droht mit Angriff auf US-Botschaft im Irak",
-   "was": "Die vom Iran unterstützte Miliz Kataib Hisbollah hat Bewohner in der Nähe der US-Botschaft im Irak zur Evakuierung aufgefordert und droht mit einem Angriff.",
+   "titel": "Kataib Hisbollah verschärft Drohungen gegen US-Botschaft im Irak",
+   "was": "Die irakische Miliz Kataib Hisbollah fordert Anwohner nahe der US-Botschaft in Bagdad zur Evakuierung auf und droht mit Angriffen.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "5d35c3f20efe",
@@ -27,8 +45,8 @@
      "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
     }
    ],
-   "titel": "Tote bei Huthi-Drohnenangriff auf Schule im Jemen",
-   "was": "Ein Drohnenangriff der Huthi-Rebellen auf eine als Notunterkunft genutzte Schule in der Stadt Taiz hat mindestens sieben Zivilisten getötet und Dutzende verletzt.",
+   "titel": "Huthi-Drohnenangriff auf Schule im Jemen",
+   "was": "Bei einem Drohnenangriff der Huthis auf eine Schule für Vertriebene in Taiz wurden mindestens sieben Zivilisten getötet.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -106,7 +124,7 @@
     }
    ],
    "titel": "Schwerer Angriff von Boko Haram im Tschad",
-   "was": "Bei einem Angriff der Dschihadistenmiliz Boko Haram im Tschad wurden Dutzende Soldaten getötet.",
+   "was": "Bei einem Angriff der dschihadistischen Terrormiliz Boko Haram in der Region des Tschadsees wurden mindestens 56 chadische Soldaten getötet.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -179,8 +197,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Finnland meldet erneute russische Luftraumverletzung",
-   "was": "Das finnische Verteidigungsministerium untersucht eine mutmaßliche neue Verletzung des finnischen Luftraums durch Russland.",
+   "titel": "Finnland untersucht erneute russische Luftraumverletzung",
+   "was": "Das finnische Verteidigungsministerium hat Ermittlungen wegen des Verdachts einer erneuten Luftraumverletzung durch Russland aufgenommen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -205,8 +223,8 @@
      "link": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html"
     }
    ],
-   "titel": "Massenpaniken bei Lebensmittel- und Geschenkeverteilung in Nigeria",
-   "was": "Bei Gedrängen an verschiedenen Orten in Nigeria sind während der Weihnachtstage insgesamt rund 40 Menschen ums Leben gekommen.",
+   "titel": "Tödliche Massenpaniken bei Spendenverteilungen in Nigeria",
+   "was": "Bei mehreren Massenpaniken während der Verteilung von Lebensmitteln und Geschenkpaketen sind in Nigeria insgesamt etwa 40 Menschen gestorben.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -251,10 +269,10 @@
      "link": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "Wiederaufnahme der Luftangriffe auf Kiew nach Waffenruhe",
-   "was": "Kurz nach Ablauf einer Weihnachts-Waffenruhe hat Russland die ukrainische Hauptstadt Kiew mit Raketen angegriffen. Dabei gab es Tote und Verletzte.",
+   "titel": "Russische Angriffe auf Kiew nach Ende der Feuerpause",
+   "was": "Nach Ablauf der 48-stündigen Weihnachtsfeuerpause hat Russland Kiew erneut mit Raketen beschossen, wobei mindestens ein Mensch getötet und 13 verletzt wurden.",
    "stufe": 5,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -271,11 +289,17 @@
  ],
  "fehler": "",
  "gesehen": [
+  "d4f0c66d",
   "8314911c",
+  "f619a61a",
+  "cc276c3a",
+  "f30ca553",
+  "98abf65f",
   "7945a447",
   "6bcfb33d",
   "7d2f9f17",
   "f1771dfe",
+  "b76f39a3",
   "2afc317a",
   "b22b3a7c",
   "48bf71ab",
@@ -283,7 +307,6 @@
   "3931d305",
   "914a6acc",
   "02070058",
-  "cc276c3a",
   "81a98a3a",
   "b4aae85d",
   "af27f68d",
@@ -301,11 +324,7 @@
   "1b39e0b4",
   "fc6dc6f1",
   "df10fb4b",
-  "4d4bb7c8",
-  "f956287b",
-  "0421384e",
-  "060ba675",
-  "9b054225"
+  "4d4bb7c8"
  ],
- "stand": "2026-12-26T20:38:25+00:00"
+ "stand": "2026-12-26T21:17:38+00:00"
 }
