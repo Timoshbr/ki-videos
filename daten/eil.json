@@ -17,10 +17,10 @@
      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
     }
    ],
-   "titel": "Israel meldet Tötung von Hisbollah-Militärchef",
-   "was": "Israel hat nach eigenen Angaben bei einem gezielten Luftangriff nahe Beirut den Militärchef der Hisbollah getötet.",
+   "titel": "Israelischer Angriff auf ranghohen Hisbollah-Kommandeur bei Beirut",
+   "was": "Israel hat bei einem Luftangriff nahe Beirut nach eigenen Angaben den militärischen Chef der Hisbollah ins Visier genommen und getötet. Es handelt sich um den schwersten Bruch der Waffenruhe seit Juni.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "b4aae85d55a2",
@@ -35,8 +35,8 @@
      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
     }
    ],
-   "titel": "Tote bei Huthi-Angriff auf Riad",
-   "was": "Bei einem Angriff der Huthi-Rebellen auf die saudische Hauptstadt Riad sind zwei Menschen getötet worden.",
+   "titel": "Todesopfer bei Huthi-Angriff auf Riad",
+   "was": "Bei einem Angriff der jemenitischen Huthi-Rebellen auf die saudi-arabische Hauptstadt Riad sind zwei Menschen getötet worden.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -222,14 +222,18 @@
  ],
  "fehler": "",
  "gesehen": [
+  "e351fd0b",
+  "09781ebd",
+  "b92b8df6",
+  "7ee653da",
   "15bdc6b5",
+  "10b07c6e",
   "6bcfb33d",
   "9f92ca67",
   "03b63284",
   "7945a447",
   "aab88379",
   "1dcdd691",
-  "e351fd0b",
   "0195ebd5",
   "5bbaf48c",
   "8314911c",
@@ -240,9 +244,7 @@
   "f619a61a",
   "cc276c3a",
   "f30ca553",
-  "98abf65f",
-  "7d2f9f17",
-  "f1771dfe"
+  "98abf65f"
  ],
- "stand": "2026-12-27T01:39:11+00:00"
+ "stand": "2026-12-27T02:31:51+00:00"
 }
