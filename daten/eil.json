@@ -1,6 +1,38 @@
 {
  "ereignisse": [
   {
+   "id": "373d5f6dcaa4",
+   "zeit": "2026-12-27T08:36:45+00:00",
+   "quellen": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss"
+    }
+   ],
+   "titel": "Massenpanik bei Wohltätigkeitsveranstaltung in Nigeria",
+   "was": "Bei Massenpaniken während Weihnachts-Wohltätigkeitsveranstaltungen in Nigeria wurden in zwei Tagen mindestens 39 Menschen getötet.",
+   "stufe": 4,
+   "bitcoin": "gering"
+  },
+  {
+   "id": "0a244baf62ef",
+   "zeit": "2026-12-27T07:55:00+00:00",
+   "quellen": [
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/politik/ausland/usa-kuba-militaereinsatz-kapitulation-100.html"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
+    }
+   ],
+   "titel": "US-Militär erhöht Druck auf Kuba",
+   "was": "Die US-Regierung verlegt Tankflugzeuge und Kriegsschiffe nahe Kuba, während ein möglicher Militäreinsatz im Raum steht.",
+   "stufe": 4,
+   "bitcoin": "mittel"
+  },
+  {
    "id": "ab72f91f3669",
    "zeit": "2026-12-27T06:03:04+00:00",
    "quellen": [
@@ -178,6 +210,9 @@
  ],
  "fehler": "",
  "gesehen": [
+  "8314911c",
+  "3fae9fa8",
+  "373d5f6d",
   "90d671ea",
   "0a244baf",
   "54cccd87",
@@ -206,8 +241,7 @@
   "7e276e9f",
   "efa1a17d",
   "2e3de16a",
-  "d02be9b9",
-  "a2200b6d"
+  "d02be9b9"
  ],
- "stand": "2026-12-27T08:19:28+00:00"
+ "stand": "2026-12-27T09:06:44+00:00"
 }
