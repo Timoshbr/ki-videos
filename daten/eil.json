@@ -27,8 +27,8 @@
      "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
     }
    ],
-   "titel": "US-Militär verlegt Tankflugzeuge nahe Kuba",
-   "was": "Die USA haben Tankflugzeuge und ein Kriegsschiff nahe Kuba verlegt und damit Spekulationen über einen möglichen US-Militäreinsatz genährt. Kubas Präsident reagierte unbeeindruckt.",
+   "titel": "USA verlegen Tankflugzeuge nahe Kuba",
+   "was": "Die US-Luftwaffe hat Tankflugzeuge und ein Kriegsschiff nahe Kuba verlegt, was Spekulationen über einen bevorstehenden US-Militäreinsatz schürt.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -117,8 +117,8 @@
      "link": "https://www.zdfheute.de/politik/ausland/hisbollah-generalstabschef-tot-angriff-israel-100.html"
     }
    ],
-   "titel": "Hisbollah-Generalstabschef bei israelischem Luftangriff getötet",
-   "was": "Die israelische Armee hat den ranghöchsten Militärkommandeur der Hisbollah, Bilal Abu Issa, bei einem gezielten Luftangriff im Libanon getötet. Die Hisbollah hat den Tod ihres Generalstabschefs bestätigt.",
+   "titel": "Hisbollah bestätigt Tod ihres Generalstabschefs",
+   "was": "Die libanesische Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa nach einem israelischen Luftangriff nahe Beirut offiziell bestätigt.",
    "stufe": 4,
    "bitcoin": "mittel"
   },
@@ -171,32 +171,6 @@
    "was": "Ein Drohnenangriff der Huthi-Miliz auf eine Schule mit Binnengeflüchteten in Taiz hat mindestens sieben Menschen getötet und 60 verletzt.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "1a63a2680dcc",
-   "zeit": "2026-12-26T10:12:49+00:00",
-   "quellen": [
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
-    },
-    {
-     "name": "Deutsche Welle",
-     "link": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html"
-    }
-   ],
-   "titel": "Ebola-Todesopfer in der Demokratischen Republik Kongo übersteigen 7.000",
-   "was": "Die Zahl der Opfer des aktuellen Ebola-Ausbruchs in der DR Kongo ist auf über 7.000 gestiegen. Bislang existieren keine wirksamen Impfstoffe gegen den dortigen Erregertyp.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -214,7 +188,15 @@
  ],
  "fehler": "",
  "gesehen": [
+  "40b90987",
+  "bc7cc261",
+  "6f8d53d1",
+  "353f4765",
+  "a7cf0309",
+  "18976dcf",
+  "ea10c2ef",
   "6bcfb33d",
+  "66fcdf6d",
   "09781ebd",
   "4fe19158",
   "3fae9fa8",
@@ -235,7 +217,6 @@
   "a1eeda6c",
   "0be1a47d",
   "6fb8eee9",
-  "bc7cc261",
   "9f92ca67",
   "10b07c6e",
   "9e9ed10a",
@@ -244,11 +225,7 @@
   "776b7d77",
   "d6b5fce3",
   "bd84b81e",
-  "c079e9b7",
-  "e351fd0b",
-  "49709757",
-  "184ad85d",
-  "0c287fc4"
+  "c079e9b7"
  ],
- "stand": "2026-12-27T09:58:36+00:00"
+ "stand": "2026-12-27T10:38:54+00:00"
 }
