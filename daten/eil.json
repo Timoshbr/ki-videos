@@ -1,6 +1,20 @@
 {
  "ereignisse": [
   {
+   "id": "04a0fe4c6d80",
+   "zeit": "2026-12-27T13:20:31+00:00",
+   "quellen": [
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/video/panorama-paraguay-ueberschwemmungen-video-100.html"
+    }
+   ],
+   "titel": "Starke Überschwemmungen in Paraguay",
+   "was": "In Paraguay sind rund 200.000 Menschen von schweren Überschwemmungen betroffen. Die Regierung spricht von einer Klimakatastrophe.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "125abf5c5fbe",
    "zeit": "2026-12-27T11:17:39+00:00",
    "quellen": [
@@ -13,8 +27,8 @@
      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Hitzewelle und Todesopfer durch El Niño in Bolivien",
-   "was": "Infolge einer extremen, durch das Klimaphänomen El Niño ausgelösten Hitzewelle in Bolivien sind innerhalb von drei Tagen 13 Menschen gestorben.",
+   "titel": "Todesopfer durch Hitzewelle in Bolivien",
+   "was": "In Bolivien sind durch extreme Temperaturen infolge des El-Niño-Phänomens mindestens 13 Menschen gestorben.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -28,7 +42,7 @@
     }
    ],
    "titel": "Tote durch Brand in Seniorenheim in Brasilien",
-   "was": "Bei einem verheerenden Brand in einem Seniorenheim in Brasilien am Weihnachtstag sind mehr als ein Dutzend Menschen ums Leben gekommen.",
+   "was": "Bei einem Brand in einem Altenheim im Süden Brasiliens sind mindestens 14 Bewohner ums Leben gekommen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -64,7 +78,7 @@
     }
    ],
    "titel": "US-Militärpräsenz nahe Kuba verstärkt",
-   "was": "Die USA haben Tankflugzeuge und ein Kriegsschiff nahe Kuba verlegt und erhöhen den Druck auf das Land. US-Abgeordnete warnen vor einem unkonstitutionellen Militäreinsatz ohne Zustimmung des Kongresses.",
+   "was": "Die USA haben Tankflugzeuge und ein Kriegsschiff nahe Kuba verlegt, was politische Diskussionen über einen möglichen Militäreinsatz auslöst.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -96,7 +110,7 @@
     }
    ],
    "titel": "Tote bei Massenpanik vor Konzert in Kamerun",
-   "was": "Vor einem Stadion in Kamerun ist es am Eingang zu einem Konzert zu einer Massenpanik gekommen, bei der mindestens neun Menschen zu Tode getrampelt wurden.",
+   "was": "Bei einer Massenpanik vor einem Konzert im Hauptstadion in Kamerun wurden mindestens neun Frauen zu Tode getrampelt.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -162,9 +176,9 @@
     }
    ],
    "titel": "Tötung von Hisbollah-Kommandeur und Eskalation im Libanon",
-   "was": "Bei einem israelischen Luftschlag wurde der Generalstabschef der Hisbollah, Bilal Abu Issa, getötet. Israel weitet daraufhin seine Luftangriffe im Libanon und der Bekaa-Vbene aus.",
+   "was": "Nach der Tötung des Hisbollah-Generalstabschefs Abu Issa durch einen israelischen Luftangriff nahe Beirut hat die israelische Armee weitere Luftangriffe im libanesischen Bekaa-Tal geflogen.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "b4aae85d55a2",
@@ -184,7 +198,7 @@
     }
    ],
    "titel": "Todesopfer in Riad durch Huthi-Raketeneinschlag",
-   "was": "In der saudi-arabischen Hauptstadt Riad sind zwei Frauen durch Trümmerteile einer abgefangenen Huthi-Rakete getötet worden. Es sind die ersten zivilen Todesopfer in Riad durch Angriffe der Huthi-Miliz seit Monaten.",
+   "was": "In der saudi-arabischen Hauptstadt Riad sind zwei Frauen durch Trümmerteile einer abgefangenen Huthi-Rakete getötet worden.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -205,20 +219,6 @@
    "was": "Die pro-iranische Miliz Kataib Hisbollah hat Anwohner im Umfeld der US-Botschaft in Bagdad aufgefordert, das Gebiet zu verlassen, was die Spannungen im Irak weiter verschärft.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "5d35c3f20efe",
-   "zeit": "2026-12-26T16:23:08+00:00",
-   "quellen": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
-    }
-   ],
-   "titel": "Tote bei Huthi-Drohnenangriff auf Schule im Jemen",
-   "was": "Ein Drohnenangriff der Huthi-Miliz auf eine Schule mit Binnengeflüchteten in Taiz hat mindestens sieben Menschen getötet und 60 verletzt.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -236,12 +236,14 @@
  ],
  "fehler": "",
  "gesehen": [
+  "c432fd0c",
+  "6bcfb33d",
   "8314911c",
   "58f47530",
-  "6bcfb33d",
   "7a259e80",
   "353f4765",
   "592a876d",
+  "04a0fe4c",
   "ed422351",
   "30e08324",
   "e6e93b25",
@@ -271,9 +273,7 @@
   "584fed75",
   "5b3a60c2",
   "f1c14383",
-  "8a8043de",
-  "373d5f6d",
-  "90d671ea"
+  "8a8043de"
  ],
- "stand": "2026-12-27T13:59:58+00:00"
+ "stand": "2026-12-27T14:38:10+00:00"
 }
