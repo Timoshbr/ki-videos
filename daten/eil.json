@@ -1,6 +1,20 @@
 {
  "ereignisse": [
   {
+   "id": "bf2a2e3a22fa",
+   "zeit": "2026-12-27T15:19:49+00:00",
+   "quellen": [
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
+    }
+   ],
+   "titel": "Ukraine setzt erstmals eigene ballistische Rakete auf russischem Gebiet ein",
+   "was": "Laut Präsident Selenskyj hat die ukrainische Armee erstmals eine selbst entwickelte ballistische Rakete gegen ein Ziel auf russischem Territorium abgefeuert.",
+   "stufe": 4,
+   "bitcoin": "gering"
+  },
+  {
    "id": "04a0fe4c6d80",
    "zeit": "2026-12-27T13:20:31+00:00",
    "quellen": [
@@ -14,7 +28,7 @@
     }
    ],
    "titel": "Schwere Überschwemmungen in Paraguay und Nachbarländern",
-   "was": "Durch El Niño ausgelöste Überschwemmungen haben in Paraguay, Brasilien und Ecuador schwere Schäden verursacht. In Paraguay sind rund 200.000 Menschen betroffen.",
+   "was": "Heftige Regenfälle durch das El-Niño-Phänomen haben in Paraguay rund 200.000 Menschen getroffen. Auch in Brasilien und Ecuador kommt es zu großflächigen Evakuierungen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -32,7 +46,7 @@
     }
    ],
    "titel": "Todesopfer durch Hitzewelle in Bolivien",
-   "was": "Eine extreme Hitzewelle mit Temperaturen von bis zu 40 Grad hat in Bolivien mindestens 13 Menschenleben gefordert.",
+   "was": "In Bolivien sind infolge einer extremen El-Niño-Hitzewelle mit Temperaturen bis zu 40 Grad mindestens 13 Menschen gestorben.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -115,10 +129,14 @@
     {
      "name": "Al Jazeera",
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html"
     }
    ],
-   "titel": "Mindestens 21 Tote bei Massenpanik vor Konzert in Kamerun",
-   "was": "Vor einem Stadion in Kamerun kam es am Einlass zu einem Konzert des Rappers Tiakola zu einer Massenpanik. Dabei wurden mindestens 21 Menschen getötet.",
+   "titel": "Zahlreiche Tote bei Massenpanik vor Konzert in Kamerun",
+   "was": "Vor einem Rap-Konzert in der Hauptstadt Kameruns kam es am Einlass zu einer schweren Massenpanik, bei der mindestens 21 Menschen getrampelt und getötet wurden.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -188,7 +206,7 @@
     }
    ],
    "titel": "Hisbollah-Generalstabschef bei israelischem Angriff getötet",
-   "was": "Bei einem israelischen Luftangriff nahe Beirut wurde der Generalstabschef der Hisbollah, Abu Issa, getötet. Israel führte im Anschluss weitere Angriffe im Libanon durch.",
+   "was": "Israel hat den Generalstabschef der Hisbollah bei einem gezielten Luftangriff nahe Beirut getötet. Als Reaktion und Folgemaßnahme führt die israelische Armee schwere Angriffswellen im libanesischen Bekaa-Tal durch.",
    "stufe": 4,
    "bitcoin": "mittel"
   },
@@ -210,26 +228,8 @@
     }
    ],
    "titel": "Todesopfer in Riad durch Trümmer einer Huthi-Rakete",
-   "was": "In der saudi-arabischen Hauptstadt Riad wurden zwei Frauen durch herabstürzende Trümmer einer abgefangenen Huthi-Rakete getötet.",
+   "was": "In der saudi-arabischen Hauptstadt Riad wurden zwei Frauen durch herabstürzende Trümmerteile einer abgefangenen Huthi-Rakete getötet.",
    "stufe": 3,
-   "bitcoin": "gering"
-  },
-  {
-   "id": "3931d305784d",
-   "zeit": "2026-12-26T16:53:01+00:00",
-   "quellen": [
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html"
-    }
-   ],
-   "titel": "Kataib Hisbollah fordert Räumung von Viertel nahe US-Botschaft in Bagdad",
-   "was": "Die pro-iranische Miliz Kataib Hisbollah hat Anwohner im Umfeld der US-Botschaft in Bagdad aufgefordert, das Gebiet zu verlassen, was die Spannungen im Irak weiter verschärft.",
-   "stufe": 4,
    "bitcoin": "gering"
   }
  ],
@@ -247,7 +247,16 @@
  ],
  "fehler": "",
  "gesehen": [
+  "9f92ca67",
+  "8314911c",
+  "3c48e364",
+  "cade74b4",
+  "619e0b98",
+  "f904532c",
+  "c52a69ea",
+  "fcb1b6aa",
   "b93d75a3",
+  "6f8d53d1",
   "77a411f0",
   "54e7fa43",
   "73c54e41",
@@ -255,8 +264,6 @@
   "bf2a2e3a",
   "eef8fcc4",
   "89d465f9",
-  "f904532c",
-  "8314911c",
   "01c93329",
   "8e38cba3",
   "98c27c9a",
@@ -273,7 +280,6 @@
   "30e08324",
   "d88a3b77",
   "e6e93b25",
-  "9f92ca67",
   "8abadba1",
   "5d4f112d",
   "895e4dd8",
@@ -283,13 +289,7 @@
   "125abf5c",
   "f35f95b4",
   "249fd04e",
-  "c5497c1f",
-  "b286c986",
-  "40b90987",
-  "bc7cc261",
-  "6f8d53d1",
-  "a7cf0309",
-  "18976dcf"
+  "c5497c1f"
  ],
- "stand": "2026-12-27T15:56:10+00:00"
+ "stand": "2026-12-27T16:39:27+00:00"
 }
