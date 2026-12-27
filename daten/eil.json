@@ -7,10 +7,14 @@
     {
      "name": "ZDFheute",
      "link": "https://www.zdfheute.de/video/panorama-paraguay-ueberschwemmungen-video-100.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss"
     }
    ],
-   "titel": "Schwere Überschwemmungen in Paraguay",
-   "was": "Rund 200.000 Menschen sind in Paraguay von spürbar steigenden Wasserständen und Überschwemmungen betroffen.",
+   "titel": "Schwere Überschwemmungen in Paraguay und Nachbarländern",
+   "was": "Durch El Niño ausgelöste Überschwemmungen haben in Paraguay, Brasilien und Ecuador schwere Schäden verursacht. In Paraguay sind rund 200.000 Menschen betroffen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -28,7 +32,7 @@
     }
    ],
    "titel": "Todesopfer durch Hitzewelle in Bolivien",
-   "was": "Extreme Temperaturen von bis zu 40 Grad haben in Bolivien mindestens 13 Menschen das Leben gekostet.",
+   "was": "Eine extreme Hitzewelle mit Temperaturen von bis zu 40 Grad hat in Bolivien mindestens 13 Menschenleben gefordert.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -42,7 +46,7 @@
     }
    ],
    "titel": "Zahlreiche Tote bei Brand in brasilianischem Seniorenheim",
-   "was": "Bei einem Feuer in einem Altenheim im Süden Brasiliens sind mindestens 14 Bewohner ums Leben gekommen.",
+   "was": "Bei einem Feuer in einem Seniorenheim im Süden Brasiliens sind mindestens 14 Bewohner ums Leben gekommen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -114,7 +118,7 @@
     }
    ],
    "titel": "Mindestens 21 Tote bei Massenpanik vor Konzert in Kamerun",
-   "was": "Bei einer Massenpanik am Eingang zu einem Stadion vor dem Konzert des französischen Rappers Tiakola in Kameruns Hauptstadt wurden mindestens 21 Menschen getötet.",
+   "was": "Vor einem Stadion in Kamerun kam es am Einlass zu einem Konzert des Rappers Tiakola zu einer Massenpanik. Dabei wurden mindestens 21 Menschen getötet.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -183,8 +187,8 @@
      "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
     }
    ],
-   "titel": "Tötung von Hisbollah-Generalstabschef und israelische Angriffe im Libanon",
-   "was": "Israel hat den Generalstabschef der Hisbollah bei einem gezielten Luftangriff nahe Beirut getötet. Im Anschluss führte das israelische Militär Wellen von Luftangriffen im libanesischen Bekaa-Tal durch.",
+   "titel": "Hisbollah-Generalstabschef bei israelischem Angriff getötet",
+   "was": "Bei einem israelischen Luftangriff nahe Beirut wurde der Generalstabschef der Hisbollah, Abu Issa, getötet. Israel führte im Anschluss weitere Angriffe im Libanon durch.",
    "stufe": 4,
    "bitcoin": "mittel"
   },
@@ -205,8 +209,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Todesopfer in Riad durch Trümmer abgefangener Huthi-Rakete",
-   "was": "In der saudi-arabischen Hauptstadt Riad wurden zwei Frauen durch herabstürzende Trümmerteile einer abgefangenen Huthi-Rakete getötet.",
+   "titel": "Todesopfer in Riad durch Trümmer einer Huthi-Rakete",
+   "was": "In der saudi-arabischen Hauptstadt Riad wurden zwei Frauen durch herabstürzende Trümmer einer abgefangenen Huthi-Rakete getötet.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -239,13 +243,21 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "b93d75a3",
+  "77a411f0",
+  "54e7fa43",
+  "73c54e41",
+  "63b46aa4",
+  "bf2a2e3a",
+  "eef8fcc4",
+  "89d465f9",
   "f904532c",
   "8314911c",
+  "01c93329",
   "8e38cba3",
   "98c27c9a",
   "19d46ec2",
@@ -266,7 +278,6 @@
   "5d4f112d",
   "895e4dd8",
   "109ee987",
-  "c6c5400c",
   "e14f15f8",
   "17b670dd",
   "125abf5c",
@@ -278,14 +289,7 @@
   "bc7cc261",
   "6f8d53d1",
   "a7cf0309",
-  "18976dcf",
-  "ea10c2ef",
-  "66fcdf6d",
-  "09781ebd",
-  "4fe19158",
-  "3fae9fa8",
-  "584fed75",
-  "5b3a60c2"
+  "18976dcf"
  ],
- "stand": "2026-12-27T15:18:14+00:00"
+ "stand": "2026-12-27T15:56:10+00:00"
 }
