@@ -9,8 +9,8 @@
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss"
     }
    ],
-   "titel": "Dutzende Tote bei Massenpaniken in Nigeria",
-   "was": "Bei mehreren Massenpaniken während Weihnachts-Wohltätigkeitsveranstaltungen in Nigeria sind mindestens 39 Menschen ums Leben gekommen.",
+   "titel": "Zahlreiche Tote bei Massenpaniken in Nigeria",
+   "was": "Bei Massenpaniken während mehrerer Weihnachts-Wohltätigkeitsveranstaltungen in Nigeria sind mindestens 39 Menschen ums Leben gekommen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -25,10 +25,14 @@
     {
      "name": "Tagesschau",
      "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss"
     }
    ],
-   "titel": "USA verlegen Militärkräfte nahe Kuba",
-   "was": "Die USA erhöhen den Druck auf Kuba und haben Tankflugzeuge sowie ein Kriegsschiff in die Region verlegt, was Spekulationen über einen Militäreinsatz schürt.",
+   "titel": "US-Militärpräsenz nahe Kuba verstärkt",
+   "was": "Die USA haben Tankflugzeuge und ein Kriegsschiff nahe Kuba verlegt und erhöhen den Druck auf das Land. US-Abgeordnete warnen vor einem unkonstitutionellen Militäreinsatz ohne Zustimmung des Kongresses.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -59,8 +63,8 @@
      "link": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert"
     }
    ],
-   "titel": "Tödliche Massenpanik vor Konzert in Kamerun",
-   "was": "Am Eingang eines Stadions in der Hauptstadt Kameruns wurden vor einem Konzert des französischen Rappers Tiakola mindestens neun Menschen getötet.",
+   "titel": "Tote bei Massenpanik vor Konzert in Kamerun",
+   "was": "Vor einem Stadion in Kamerun ist es am Eingang zu einem Konzert zu einer Massenpanik gekommen, bei der mindestens neun Menschen zu Tode getrampelt wurden.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -125,8 +129,8 @@
      "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "Israelische Luftangriffe auf Hisbollah-Ziele im Libanon",
-   "was": "Nach der Tötung des Hisbollah-Generalstabschefs Abu Issa hat Israel eine Welle von Luftangriffen im Bekaa-Tal im Osten des Libanon durchgeführt.",
+   "titel": "Israel weitet Luftangriffe im Libanon nach Tötung von Hisbollah-Kommandeur aus",
+   "was": "Nach der gezielten Tötung des Generalstabschefs der Hisbollah durch Israel hat die israelische Armee eine Welle neuer Luftangriffe auf das Bekaa-Tal im östlichen Libanon gestartet. Die Hisbollah hat den Tod ihres Kommandeurs bestätigt.",
    "stufe": 4,
    "bitcoin": "mittel"
   },
@@ -141,10 +145,14 @@
     {
      "name": "New York Times",
      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Todesopfer bei Huthi-Angriff auf Riad",
-   "was": "Bei einem Angriff der jemenitischen Huthi-Rebellen auf die saudi-arabische Hauptstadt Riad sind zwei Menschen getötet worden.",
+   "titel": "Todesopfer in Riad durch Huthi-Raketeneinschlag",
+   "was": "In der saudi-arabischen Hauptstadt Riad sind zwei Frauen durch Trümmerteile einer abgefangenen Huthi-Rakete getötet worden. Es sind die ersten zivilen Todesopfer in Riad durch Angriffe der Huthi-Miliz seit Monaten.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -189,34 +197,34 @@
   "The Guardian",
   "New York Times",
   "NPR",
-  "France 24",
   "Al Jazeera",
   "CNBC",
   "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "9f92ca67",
+  "8abadba1",
+  "5d4f112d",
+  "6bcfb33d",
+  "895e4dd8",
+  "109ee987",
   "c6c5400c",
   "e14f15f8",
   "17b670dd",
-  "125abf5c",
   "f35f95b4",
   "249fd04e",
   "c5497c1f",
   "b286c986",
   "40b90987",
   "bc7cc261",
-  "6f8d53d1",
   "353f4765",
   "a7cf0309",
   "18976dcf",
-  "ea10c2ef",
-  "6bcfb33d",
   "66fcdf6d",
   "09781ebd",
   "4fe19158",
   "3fae9fa8",
-  "584fed75",
   "5b3a60c2",
   "f1c14383",
   "8a8043de",
@@ -224,17 +232,10 @@
   "373d5f6d",
   "90d671ea",
   "0a244baf",
-  "54cccd87",
   "706be9c1",
   "77a411f0",
   "7945a447",
-  "748405ef",
-  "123bb483",
-  "a1eeda6c",
-  "0be1a47d",
-  "6fb8eee9",
-  "9f92ca67",
-  "10b07c6e"
+  "748405ef"
  ],
- "stand": "2026-12-27T12:09:13+00:00"
+ "stand": "2026-12-27T13:15:52+00:00"
 }
