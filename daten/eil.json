@@ -11,12 +11,16 @@
     {
      "name": "The Guardian",
      "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
     }
    ],
-   "titel": "Israelischer Luftangriff auf Hisbollah-Militärchef nahe Beirut",
-   "was": "Israel hat bei einem Luftangriff südlich von Beirut nach eigenen Angaben den obersten Militärkommandeur der Hisbollah ins Visier genommen. Der Angriff gilt als schwerste Verletzung der seit Juni bestehenden Waffenruhe.",
+   "titel": "Israel meldet Tötung von Hisbollah-Militärchef bei Luftangriff nahe Beirut",
+   "was": "Bei einem israelischen Luftschlag südlich von Beirut ist nach israelischen Militärangaben der Stabschef und oberste Kommandeur des militärischen Flügels der Hisbollah getötet worden.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "b4aae85d55a2",
@@ -31,8 +35,8 @@
      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
     }
    ],
-   "titel": "Tote durch Huthi-Raketenangriff auf Riad",
-   "was": "Bei einem Raketenangriff der jemenitischen Huthi-Rebellen auf die saudische Hauptstadt Riad sind durch herabstürzende Trümmer zwei Frauen getötet worden.",
+   "titel": "Tote bei Huthi-Angriff auf saudische Hauptstadt Riad",
+   "was": "Bei einem Angriff der jemenitischen Huthi-Rebellen auf Riad sind nach offiziellen Angaben mindestens zwei Menschen ums Leben gekommen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -50,7 +54,7 @@
     }
    ],
    "titel": "Kataib Hisbollah fordert Räumung von Viertel nahe US-Botschaft in Bagdad",
-   "was": "Die pro-iranische Miliz Kataib Hisbollah hat Anwohner nahe der US-Botschaft in Bagdad aufgerufen, das Gebiet zu verlassen. Die Drohung verschärft die Spannungen zwischen bewaffneten Milizen, der irakischen Führung und den USA.",
+   "was": "Die pro-iranische Miliz Kataib Hisbollah hat Anwohner im Umfeld der US-Botschaft in Bagdad aufgefordert, das Gebiet zu verlassen, was die Spannungen im Irak weiter verschärft.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -219,34 +223,8 @@
      "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
     }
    ],
-   "titel": "Russische Kampfjets verletzen Luftraum von Polen und Finnland",
-   "was": "Polen und Finnland haben neue Verletzungen ihres Luftraums durch das russische Militär gemeldet. Dies schürt Sorgen vor einer weiteren Eskalation zwischen Russland und NATO-Staaten.",
-   "stufe": 4,
-   "bitcoin": "gering"
-  },
-  {
-   "id": "1b39e0b40a45",
-   "zeit": "2026-12-25T23:55:27+00:00",
-   "quellen": [
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html"
-    }
-   ],
-   "titel": "Dutzende Tote bei Massenpaniken bei Essensausgaben in Nigeria",
-   "was": "Bei tödlichen Massenpaniken während der Ausgabe von Lebensmitteln und Weihnachtsgeschenken sind in Nigeria insgesamt rund 40 Menschen ums Leben gekommen.",
+   "titel": "Polen und Finnland melden neue russische Luftraumverletzungen",
+   "was": "Polen und Finnland haben neue Vorfälle gemeldet, bei denen russische Militärflugzeuge in ihren Luftraum eingedrungen sein sollen.",
    "stufe": 4,
    "bitcoin": "gering"
   }
@@ -266,9 +244,12 @@
  ],
  "fehler": "",
  "gesehen": [
+  "03b63284",
+  "7945a447",
+  "aab88379",
+  "1dcdd691",
   "e351fd0b",
   "0195ebd5",
-  "7945a447",
   "5bbaf48c",
   "8314911c",
   "776b7d77",
@@ -290,9 +271,7 @@
   "b16b0156",
   "3931d305",
   "914a6acc",
-  "02070058",
-  "81a98a3a",
-  "b4aae85d"
+  "02070058"
  ],
- "stand": "2026-12-26T23:51:07+00:00"
+ "stand": "2026-12-27T00:31:55+00:00"
 }
