@@ -17,10 +17,10 @@
      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
     }
    ],
-   "titel": "Israel meldet Tötung von Hisbollah-Militärchef bei Luftangriff nahe Beirut",
-   "was": "Bei einem israelischen Luftschlag südlich von Beirut ist nach israelischen Militärangaben der Stabschef und oberste Kommandeur des militärischen Flügels der Hisbollah getötet worden.",
+   "titel": "Israel meldet Tötung von Hisbollah-Militärchef",
+   "was": "Israel hat nach eigenen Angaben bei einem gezielten Luftangriff nahe Beirut den Militärchef der Hisbollah getötet.",
    "stufe": 4,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "b4aae85d55a2",
@@ -35,8 +35,8 @@
      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
     }
    ],
-   "titel": "Tote bei Huthi-Angriff auf saudische Hauptstadt Riad",
-   "was": "Bei einem Angriff der jemenitischen Huthi-Rebellen auf Riad sind nach offiziellen Angaben mindestens zwei Menschen ums Leben gekommen.",
+   "titel": "Tote bei Huthi-Angriff auf Riad",
+   "was": "Bei einem Angriff der Huthi-Rebellen auf die saudische Hauptstadt Riad sind zwei Menschen getötet worden.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -205,28 +205,6 @@
    "was": "Heftige Regenfälle infolge des Wetterphänomens El Niño haben in Ecuador und Peru Erdrutsche ausgelöst, bei denen zahlreiche Menschen starben.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "82b73eeee1d0",
-   "zeit": "2026-12-26T01:06:00+00:00",
-   "quellen": [
-    {
-     "name": "ZDFheute",
-     "link": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
-    }
-   ],
-   "titel": "Polen und Finnland melden neue russische Luftraumverletzungen",
-   "was": "Polen und Finnland haben neue Vorfälle gemeldet, bei denen russische Militärflugzeuge in ihren Luftraum eingedrungen sein sollen.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -244,6 +222,9 @@
  ],
  "fehler": "",
  "gesehen": [
+  "15bdc6b5",
+  "6bcfb33d",
+  "9f92ca67",
   "03b63284",
   "7945a447",
   "aab88379",
@@ -254,24 +235,14 @@
   "8314911c",
   "776b7d77",
   "27d5609d",
-  "9f92ca67",
   "b87fb1f2",
   "d4f0c66d",
   "f619a61a",
   "cc276c3a",
   "f30ca553",
   "98abf65f",
-  "6bcfb33d",
   "7d2f9f17",
-  "f1771dfe",
-  "b76f39a3",
-  "2afc317a",
-  "b22b3a7c",
-  "48bf71ab",
-  "b16b0156",
-  "3931d305",
-  "914a6acc",
-  "02070058"
+  "f1771dfe"
  ],
- "stand": "2026-12-27T00:31:55+00:00"
+ "stand": "2026-12-27T01:39:11+00:00"
 }
