@@ -1,6 +1,20 @@
 {
  "ereignisse": [
   {
+   "id": "15bdc6b57126",
+   "zeit": "2026-12-27T01:31:00+00:00",
+   "quellen": [
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/politik/ausland/polen-drohne-luftraum-ukraine-krieg-russland-100.html"
+    }
+   ],
+   "titel": "Mutmaßlich russische Drohne in polnischem Luftraum",
+   "was": "Eine mutmaßlich russische Drohne ist in den Luftraum des NATO-Landes Polen eingedrungen. Dem Militär zufolge kam sie vermutlich vom Kurs ab.",
+   "stufe": 4,
+   "bitcoin": "hoch"
+  },
+  {
    "id": "9f92ca6717ab",
    "zeit": "2026-12-26T21:38:10+00:00",
    "quellen": [
@@ -17,8 +31,8 @@
      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
     }
    ],
-   "titel": "Israelischer Luftangriff auf Hisbollah-Kommandeur nahe Beirut",
-   "was": "Israel hat bei einem gezielten Luftangriff in der Nähe von Beirut den militärischen Chef der Hisbollah ins Visier genommen.",
+   "titel": "Israelischer Luftangriff auf Hisbollah-Kommandeur",
+   "was": "Ein israelischer Luftangriff in der Nähe von Beirut zielte auf einen Hisbollah-Kommandeur ab. Dies bedroht die fragile Waffenruhe im Libanon.",
    "stufe": 4,
    "bitcoin": "mittel"
   },
@@ -171,40 +185,6 @@
    "was": "Bei einem Feuer in einem Altenheim im südbrasilianischen Bundesstaat Santa Catarina sind mindestens 14 Senioren ums Leben gekommen.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "29f125940e3f",
-   "zeit": "2026-12-26T03:31:11+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
-    },
-    {
-     "name": "ZDFheute",
-     "link": "https://www.zdfheute.de/panorama/el-nino-ecuador-erdrutsche-suedamerika-wetterphaenomen-extremwetter-100.html"
-    }
-   ],
-   "titel": "Tödliche Erdrutsche durch El-Niño-Unwetter in Südamerika",
-   "was": "Heftige Regenfälle infolge des Wetterphänomens El Niño haben in Ecuador und Peru Erdrutsche ausgelöst, bei denen zahlreiche Menschen starben.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -222,6 +202,12 @@
  ],
  "fehler": "",
  "gesehen": [
+  "77a411f0",
+  "184ad85d",
+  "0c287fc4",
+  "7e276e9f",
+  "efa1a17d",
+  "2e3de16a",
   "d02be9b9",
   "a2200b6d",
   "e351fd0b",
@@ -236,12 +222,7 @@
   "7945a447",
   "aab88379",
   "1dcdd691",
-  "0195ebd5",
-  "5bbaf48c",
-  "8314911c",
-  "776b7d77",
-  "27d5609d",
-  "b87fb1f2"
+  "0195ebd5"
  ],
- "stand": "2026-12-27T03:24:26+00:00"
+ "stand": "2026-12-27T04:28:12+00:00"
 }
