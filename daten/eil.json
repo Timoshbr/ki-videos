@@ -9,8 +9,8 @@
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss"
     }
    ],
-   "titel": "Massenpanik bei Wohltätigkeitsveranstaltung in Nigeria",
-   "was": "Bei Massenpaniken während Weihnachts-Wohltätigkeitsveranstaltungen in Nigeria wurden in zwei Tagen mindestens 39 Menschen getötet.",
+   "titel": "Dutzende Tote bei Massenpaniken in Nigeria",
+   "was": "Bei Gedränge und Massenpaniken während Weihnachts-Wohltätigkeitsveranstaltungen in Nigeria sind binnen zwei Tagen mindestens 39 Menschen getötet worden.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -27,10 +27,10 @@
      "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
     }
    ],
-   "titel": "US-Militär erhöht Druck auf Kuba",
-   "was": "Die US-Regierung verlegt Tankflugzeuge und Kriegsschiffe nahe Kuba, während ein möglicher Militäreinsatz im Raum steht.",
+   "titel": "US-Militär verlegt Tankflugzeuge nahe Kuba",
+   "was": "Die USA haben Tankflugzeuge und ein Kriegsschiff nahe Kuba verlegt und damit Spekulationen über einen möglichen US-Militäreinsatz genährt. Kubas Präsident reagierte unbeeindruckt.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "ab72f91f3669",
@@ -41,8 +41,8 @@
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss"
     }
    ],
-   "titel": "Aktivschütze in Einkaufszentrum in New Jersey",
-   "was": "Nach Schüssen eines bewaffneten Täters in der American Dream Mall in New Jersey suchten Einkäufer panisch Schutz.",
+   "titel": "Panik nach Schüssen in Einkaufszentrum in New Jersey",
+   "was": "Ein bewaffneter Täter hat in der American Dream Mall in New Jersey Schüsse abgegeben und Kunden auf der Flucht in Panik versetzt.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -55,8 +55,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Massenpanik vor Konzert in Kamerun",
-   "was": "Bei einem Massenandrang vor einem Stadionkonzert in der Hauptstadt Yaoundé sind mehrere Menschen getötet worden.",
+   "titel": "Neun Tote bei Massenpanik vor Konzert in Kamerun",
+   "was": "Vor einem Stadionkonzert des Musikers Tiakola in Kamerun kam es am Einlass zu einer Massenpanik, bei der neun Menschen zu Tode getrampelt wurden.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -69,8 +69,8 @@
      "link": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
     }
    ],
-   "titel": "Großflächiger Cyberangriff auf australischen Online-Händler",
-   "was": "Der Baumarktriese Bunnings hat Online-Kunden gewarnt, dass sie möglicherweise von einem Hackerangriff betroffen sind.",
+   "titel": "Großflächiger Cyberangriff auf australische Handelskonzerne",
+   "was": "Der australische Baumarktkonzern Bunnings hat seine Online-Kunden nach einem Hackerangriff vor einem Datenleck gewarnt. Auch Electrolux meldet den Diebstahl von Kreditkartendaten Tausender Kunden.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -111,10 +111,14 @@
     {
      "name": "France 24",
      "link": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
+    },
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/politik/ausland/hisbollah-generalstabschef-tot-angriff-israel-100.html"
     }
    ],
-   "titel": "Hisbollah-Kommandant bei israelischem Luftangriff getötet",
-   "was": "Die Hisbollah hat den Tod ihres Generalstabschefs Abu Issa bei einem israelischen Luftangriff nahe Beirut bestätigt.",
+   "titel": "Hisbollah-Generalstabschef bei israelischem Luftangriff getötet",
+   "was": "Die israelische Armee hat den ranghöchsten Militärkommandeur der Hisbollah, Bilal Abu Issa, bei einem gezielten Luftangriff im Libanon getötet. Die Hisbollah hat den Tod ihres Generalstabschefs bestätigt.",
    "stufe": 4,
    "bitcoin": "mittel"
   },
@@ -210,8 +214,15 @@
  ],
  "fehler": "",
  "gesehen": [
-  "8314911c",
+  "6bcfb33d",
+  "09781ebd",
+  "4fe19158",
   "3fae9fa8",
+  "584fed75",
+  "5b3a60c2",
+  "f1c14383",
+  "8a8043de",
+  "8314911c",
   "373d5f6d",
   "90d671ea",
   "0a244baf",
@@ -237,11 +248,7 @@
   "e351fd0b",
   "49709757",
   "184ad85d",
-  "0c287fc4",
-  "7e276e9f",
-  "efa1a17d",
-  "2e3de16a",
-  "d02be9b9"
+  "0c287fc4"
  ],
- "stand": "2026-12-27T09:06:44+00:00"
+ "stand": "2026-12-27T09:58:36+00:00"
 }
