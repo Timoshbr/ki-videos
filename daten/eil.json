@@ -133,11 +133,19 @@
     {
      "name": "Tagesschau",
      "link": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
     }
    ],
-   "titel": "Zahlreiche Tote bei Massenpanik vor Konzert in Kamerun",
-   "was": "Vor einem Rap-Konzert in der Hauptstadt Kameruns kam es am Einlass zu einer schweren Massenpanik, bei der mindestens 21 Menschen getrampelt und getötet wurden.",
-   "stufe": 3,
+   "titel": "Mindestens 21 Tote bei Massenpanik vor Konzert in Kamerun",
+   "was": "Vor einem Konzert des französischen Rappers Tiakola in Kameruns Hauptstadt Yaoundé kam es zu einer Massenpanik, bei der mindestens 21 Menschen getötet und Dutzende weitere verletzt wurden.",
+   "stufe": 4,
    "bitcoin": "gering"
   },
   {
@@ -243,10 +251,20 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "d88a3b77",
+  "bd84b81e",
+  "32816431",
+  "6dce20bd",
+  "9027f02a",
+  "7587f58a",
+  "49eca435",
+  "135d9442",
+  "72e809ec",
   "9f92ca67",
   "8314911c",
   "3c48e364",
@@ -278,7 +296,6 @@
   "04a0fe4c",
   "ed422351",
   "30e08324",
-  "d88a3b77",
   "e6e93b25",
   "8abadba1",
   "5d4f112d",
@@ -286,10 +303,7 @@
   "109ee987",
   "e14f15f8",
   "17b670dd",
-  "125abf5c",
-  "f35f95b4",
-  "249fd04e",
-  "c5497c1f"
+  "125abf5c"
  ],
- "stand": "2026-12-27T16:39:27+00:00"
+ "stand": "2026-12-27T17:17:22+00:00"
 }
