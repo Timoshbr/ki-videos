@@ -9,8 +9,22 @@
      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Massenpanik bei Konzert in Kamerun",
-   "was": "Bei einem Gedränge vor einem Stadionkonzert in Yaoundé sind mehrere Menschen ums Leben gekommen.",
+   "titel": "Massenpanik vor Konzert in Kamerun",
+   "was": "Bei einem Massenandrang vor einem Stadionkonzert in der Hauptstadt Yaoundé sind mehrere Menschen getötet worden.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
+   "id": "e351fd0bf641",
+   "zeit": "2026-12-27T04:26:39+00:00",
+   "quellen": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+    }
+   ],
+   "titel": "Großflächiger Cyberangriff auf australischen Online-Händler",
+   "was": "Der Baumarktriese Bunnings hat Online-Kunden gewarnt, dass sie möglicherweise von einem Hackerangriff betroffen sind.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -47,10 +61,14 @@
     {
      "name": "Tagesschau",
      "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
     }
    ],
-   "titel": "Tötung des Hisbollah-Kommandanten",
-   "was": "Bei einem israelischen Luftangriff nahe Beirut wurde der Stabschef und Militärkommandant der Hisbollah getötet.",
+   "titel": "Tötung von Hisbollah-Kommandant bei israelischem Luftangriff",
+   "was": "Bei einem israelischen Luftangriff nahe Beirut wurde der Stabschef und hochrangige Hisbollah-Kommandant getötet.",
    "stufe": 4,
    "bitcoin": "mittel"
   },
@@ -198,6 +216,9 @@
  ],
  "fehler": "",
  "gesehen": [
+  "9e9ed10a",
+  "1fefefc8",
+  "776b7d77",
   "77a411f0",
   "9f92ca67",
   "d6b5fce3",
@@ -218,11 +239,7 @@
   "7ee653da",
   "15bdc6b5",
   "10b07c6e",
-  "6bcfb33d",
-  "03b63284",
-  "7945a447",
-  "aab88379",
-  "1dcdd691"
+  "6bcfb33d"
  ],
- "stand": "2026-12-27T05:23:44+00:00"
+ "stand": "2026-12-27T06:16:18+00:00"
 }
