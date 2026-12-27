@@ -7,10 +7,14 @@
     {
      "name": "Al Jazeera",
      "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
     }
    ],
-   "titel": "Rasanter Ebola-Ausbruch in der Demokratischen Republik Kongo",
-   "was": "In der Demokratischen Republik Kongo ist die Zahl der Ebola-Fälle sprunghaft auf rund 14.000 gestiegen. Es handelt sich um den am schnellsten wachsenden Ausbruch der tödlichen Infektionskrankheit in dem Land.",
+   "titel": "Ebola-Ausbruch in DR Kongo steigt auf über 14.000 Fälle",
+   "was": "Seit Ausbruch der Epidemie im Mai wurden in der Demokratischen Republik Kongo mehr als 14.000 Fälle und über 7.000 Todesopfer registriert.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -25,12 +29,16 @@
     {
      "name": "Al Jazeera",
      "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html"
     }
    ],
    "titel": "Ukraine setzt erstmals eigene ballistische Rakete auf russischem Gebiet ein",
-   "was": "Die Ukraine hat nach eigenen Angaben erstmals eine selbst entwickelte ballistische Rakete auf russisches Territorium abgefeuert.",
+   "was": "Die Ukraine hat erstmals eine selbst entwickelte ballistische Rakete gegen eine Fabrik auf russischem Territorium eingesetzt.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "89d465f94817",
@@ -41,10 +49,40 @@
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
     }
    ],
-   "titel": "Angriffe auf Schiffe in der Straße von Hormus",
-   "was": "Im Zuge des Konflikts mit dem Iran wurden Handelsschiffe in der Straße von Hormus angegriffen. Dabei kamen Seeleute ums Leben und es traten Ölverschmutzungen aus.",
+   "titel": "Tödliche Angriffe auf Schiffe in der Straße von Hormus",
+   "was": "Bei anhaltenden Angriffen auf Handelsschiffe in der Straße von Hormus wurden Seeleute getötet und Ölpesten ausgelöst.",
    "stufe": 4,
-   "bitcoin": "hoch"
+   "bitcoin": "mittel"
+  },
+  {
+   "id": "7a259e8067f8",
+   "zeit": "2026-12-27T13:36:18+00:00",
+   "quellen": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+    }
+   ],
+   "titel": "Israel tötet obersten Hizbullah-Militärchef nahe Beirut",
+   "was": "Das israelische Militär hat bei einem gezielten Luftangriff nahe Beirut den Chef des Militärstabs der Hizbullah getötet.",
+   "stufe": 4,
+   "bitcoin": "mittel"
   },
   {
    "id": "04a0fe4c6d80",
@@ -59,8 +97,8 @@
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss"
     }
    ],
-   "titel": "Schwere Überschwemmungen in Paraguay und Nachbarländern",
-   "was": "Durch vom Wetterphänomen El Niño verursachte Überschwemmungen wurden in Paraguay rund 200.000 Menschen beeinträchtigt. Auch Ecuador und Brasilien sind betroffen.",
+   "titel": "Schwere Überschwemmungen in Paraguay, Brasilien und Ecuador",
+   "was": "Extreme Regenfälle durch El Niño führen in mehreren südamerikanischen Ländern zu Überschwemmungen und Evakuierungen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -77,8 +115,8 @@
      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Todesopfer durch Hitzewelle in Bolivien",
-   "was": "In Bolivien sind infolge einer extremen Hitzewelle mit Temperaturen bis zu 40 Grad mindestens 13 Menschen gestorben.",
+   "titel": "Mindestens 13 Tote durch Hitzewelle in Bolivien",
+   "was": "In Bolivien sind während einer extremen El-Niño-Hitzewelle mit Temperaturen von bis zu 40 Grad mindestens 13 Menschen gestorben.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -180,7 +218,7 @@
     }
    ],
    "titel": "Mindestens 21 Tote bei Massenpanik vor Konzert in Kamerun",
-   "was": "Vor einem Konzert des französischen Rappers Tiakola im Stadion von Yaoundé ist es zu einer Massenpanik gekommen, bei der mindestens 21 Menschen starben.",
+   "was": "Vor einem Rap-Konzert in der Hauptstadium von Kamerun ist es am Einlass zu einer tödlichen Massenpanik gekommen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -197,20 +235,6 @@
    "was": "Der australische Baumarktkonzern Bunnings hat seine Online-Kunden nach einem Hackerangriff vor einem Datenleck gewarnt. Auch Electrolux meldet den Diebstahl von Kreditkartendaten Tausender Kunden.",
    "stufe": 3,
    "bitcoin": "gering"
-  },
-  {
-   "id": "15bdc6b57126",
-   "zeit": "2026-12-27T01:31:00+00:00",
-   "quellen": [
-    {
-     "name": "ZDFheute",
-     "link": "https://www.zdfheute.de/politik/ausland/polen-drohne-luftraum-ukraine-krieg-russland-100.html"
-    }
-   ],
-   "titel": "Mutmaßlich russische Drohne in polnischem Luftraum",
-   "was": "Eine mutmaßlich russische Drohne ist in den Luftraum des NATO-Landes Polen eingedrungen. Dem Militär zufolge kam sie vermutlich vom Kurs ab.",
-   "stufe": 4,
-   "bitcoin": "hoch"
   }
  ],
  "quellen": [
@@ -228,6 +252,12 @@
  ],
  "fehler": "",
  "gesehen": [
+  "bf2a2e3a",
+  "5a3b93d8",
+  "619e0b98",
+  "25009719",
+  "6931c4df",
+  "7587f58a",
   "d2a11d8d",
   "f904532c",
   "09213cad",
@@ -243,14 +273,12 @@
   "32816431",
   "6dce20bd",
   "9027f02a",
-  "7587f58a",
   "49eca435",
   "135d9442",
   "72e809ec",
   "8314911c",
   "3c48e364",
   "cade74b4",
-  "619e0b98",
   "c52a69ea",
   "fcb1b6aa",
   "b93d75a3",
@@ -259,7 +287,6 @@
   "54e7fa43",
   "73c54e41",
   "63b46aa4",
-  "bf2a2e3a",
   "eef8fcc4",
   "89d465f9",
   "01c93329",
@@ -272,11 +299,7 @@
   "58f47530",
   "7a259e80",
   "353f4765",
-  "592a876d",
-  "04a0fe4c",
-  "ed422351",
-  "30e08324",
-  "e6e93b25"
+  "592a876d"
  ],
- "stand": "2026-12-27T18:45:18+00:00"
+ "stand": "2026-12-27T19:25:33+00:00"
 }
