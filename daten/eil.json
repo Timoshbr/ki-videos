@@ -17,10 +17,10 @@
      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
     }
    ],
-   "titel": "Israelischer Angriff auf ranghohen Hisbollah-Kommandeur bei Beirut",
-   "was": "Israel hat bei einem Luftangriff nahe Beirut nach eigenen Angaben den militärischen Chef der Hisbollah ins Visier genommen und getötet. Es handelt sich um den schwersten Bruch der Waffenruhe seit Juni.",
+   "titel": "Israelischer Luftangriff auf Hisbollah-Kommandeur nahe Beirut",
+   "was": "Israel hat bei einem gezielten Luftangriff in der Nähe von Beirut den militärischen Chef der Hisbollah ins Visier genommen.",
    "stufe": 4,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "b4aae85d55a2",
@@ -222,6 +222,8 @@
  ],
  "fehler": "",
  "gesehen": [
+  "d02be9b9",
+  "a2200b6d",
   "e351fd0b",
   "09781ebd",
   "b92b8df6",
@@ -239,12 +241,7 @@
   "8314911c",
   "776b7d77",
   "27d5609d",
-  "b87fb1f2",
-  "d4f0c66d",
-  "f619a61a",
-  "cc276c3a",
-  "f30ca553",
-  "98abf65f"
+  "b87fb1f2"
  ],
- "stand": "2026-12-27T02:31:51+00:00"
+ "stand": "2026-12-27T03:24:26+00:00"
 }
