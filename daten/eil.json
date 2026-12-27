@@ -14,8 +14,8 @@
     }
    ],
    "titel": "Sudan erklärt Äthiopien zum Aggressorstaat",
-   "was": "Der Sudan wirft der paramilitärischen RSF vor, Angriffe von äthiopischem Territorium aus durchgeführt zu haben, und erklärt Äthiopien offiziell zum Aggressorstaat. Äthiopien bestreitet die Vorwürfe.",
-   "stufe": 3,
+   "was": "Der Sudan beschuldigt Äthiopien, Angriffen der RSF-Paramilitärs von äthiopischem Territorium aus Vorschub geleistet zu haben.",
+   "stufe": 4,
    "bitcoin": "gering"
   },
   {
@@ -53,8 +53,8 @@
      "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html"
     }
    ],
-   "titel": "Ukraine setzt eigene ballistische Rakete auf russischem Gebiet ein",
-   "was": "Die Ukraine hat erstmals eine selbst entwickelte ballistische Rakete für Angriffe auf russisches Territorium eingesetzt.",
+   "titel": "Ukraine setzt eigene ballistische Rakete in Russland ein",
+   "was": "Die Ukraine hat erstmals eine selbst entwickelte ballistische Rakete auf ein Ziel auf russischem Territorium abgefeuert.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -67,10 +67,10 @@
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
     }
    ],
-   "titel": "Schiffsangriffe in der Straße von Hormus dauern an",
-   "was": "In der Straße von Hormus kommt es im Zuge des Iran-Konflikts weiterhin zu Angriffen auf Handelsschiffe und Ölpesten.",
+   "titel": "Fortgesetzte Schiffsangriffe in der Straße von Hormus",
+   "was": "Im Zuge der militärischen Auseinandersetzungen geraten in der Straße von Hormus weiterhin Handelsschiffe unter Beschuss.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "hoch"
   },
   {
    "id": "7a259e8067f8",
@@ -95,12 +95,16 @@
     {
      "name": "The Guardian",
      "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html"
     }
    ],
-   "titel": "Israelische Angriffe im Libanon nach Tötung von Hizbullah-Chef",
-   "was": "Nach der Tötung des obersten Hizbullah-Militärchefs hat Israel neue Luftangriffe im Libanon durchgeführt, während Tausende Menschen am Trauerzug des Kommandeurs teilnahmen.",
+   "titel": "Israelische Luftangriffe im Libanon dauern an",
+   "was": "Nach der Tötung des Militärchefs der Hizbullah hat Israel seine Luftangriffe im Libanon weiter intensiviert.",
    "stufe": 4,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "04a0fe4c6d80",
@@ -256,6 +260,9 @@
  ],
  "fehler": "",
  "gesehen": [
+  "1df7d8a0",
+  "8314911c",
+  "1829b34c",
   "985cafff",
   "61c02dfa",
   "43e8a472",
@@ -283,7 +290,6 @@
   "49eca435",
   "135d9442",
   "72e809ec",
-  "8314911c",
   "3c48e364",
   "cade74b4",
   "c52a69ea",
@@ -299,8 +305,7 @@
   "01c93329",
   "8e38cba3",
   "98c27c9a",
-  "19d46ec2",
-  "eb048608"
+  "19d46ec2"
  ],
- "stand": "2026-12-27T20:06:05+00:00"
+ "stand": "2026-12-27T20:43:25+00:00"
 }
