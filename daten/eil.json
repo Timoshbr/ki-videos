@@ -13,8 +13,8 @@
      "link": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html"
     }
    ],
-   "titel": "Sudan erklärt Äthiopien nach angeblichen Grenzantritten zum Aggressorstaat",
-   "was": "Der Sudan beschuldigt Äthiopien, Angriffen der paramilitärischen RSF von seinem Territorium aus Raum zu geben, und hat Äthiopien offiziell zum Aggressorstaat erklärt.",
+   "titel": "Sudan erklärt Äthiopien nach angeblichen Angriffen zum Aggressorstaat",
+   "was": "Der Sudan beschuldigt Äthiopien, grenzüberschreitende Angriffe der RSF-Paramilitärs von seinem Territorium aus zugelassen zu haben, und erklärt das Nachbarland zum Aggressorstaat. Äthiopien weist die Vorwürfe zurück.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -31,8 +31,8 @@
      "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
     }
    ],
-   "titel": "Ebola-Ausbruch in DR Kongo steigt auf über 14.000 Fälle",
-   "was": "Das Gesundheitsministerium der Demokratischen Republik Kongo meldet einen Anstieg auf über 14.000 bestätigte Ebola-Fälle und mehr als 7.000 Todesopfer seit Mai.",
+   "titel": "Zahl der Ebola-Fälle in der DR Kongo steigt auf über 14.000",
+   "was": "Im Zuge des Ausbruchs in der Demokratischen Republik Kongo wurden seit Mai über 14.000 Fälle und mehr als 7.000 Todesopfer registriert.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -57,8 +57,8 @@
      "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
     }
    ],
-   "titel": "Ukraine setzt erstmals eigene ballistische Rakete ein",
-   "was": "Bei erneuten russischen Angriffen auf die Ukraine starben mindestens zwölf Menschen, während die Ukraine erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet einsetzte und Drohnen in Nachbarländern abstürzten.",
+   "titel": "Ukraine setzt erstmals eigene ballistische Rakete gegen Ziel in Russland ein",
+   "was": "Die Ukraine meldet den ersten Einsatz einer selbst entwickelten ballistischen Rakete auf russischem Territorium. Bei erneuten russischen Angriffen wurden auch Drohnenabstürze in Moldau und Polen gemeldet.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -105,8 +105,8 @@
      "link": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html"
     }
    ],
-   "titel": "Israel intensiviert Luftangriffe auf Hisbollah im Libanon",
-   "was": "Israel hat eine Welle von Luftangriffen auf Waffenlager und Stellungen der Hisbollah in der Bekaa-Ebene gestartet, nachdem zuvor ein hochrangiger Kommandeur der Gruppe gezielt getötet wurde.",
+   "titel": "Israel intensiviert Luftangriffe auf Hisbollah-Ziele im Libanon",
+   "was": "Die israelische Armee führt schwere Luftangriffe auf Stellungen und Waffenlager der Hisbollah in der Bekaa-Ebene durch.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -197,10 +197,14 @@
     {
      "name": "The Guardian",
      "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+    },
+    {
+     "name": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html"
     }
    ],
-   "titel": "Zunehmende US-Spannungen und Militärmanöver nahe Kuba",
-   "was": "US-Abgeordnete warnen vor einer Eskalation mit Kuba, während die USA Militärmanöver in der Region durchführen und Berichte über kubanische Drohnen- und Raketenbauten für Unruhe sorgen.",
+   "titel": "Wachsende US-Spannungen und Militärmanöver nahe Kuba",
+   "was": "US-Abgeordnete warnen vor einem Konflikt mit Kuba, während das US-Militär Manöver nahe der Insel durchführt und Drohungen zwischen den Ländern zunehmen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -252,7 +256,7 @@
     }
    ],
    "titel": "Mehr als 20 Tote bei Massenpanik vor Konzert in Kamerun",
-   "was": "Bei einer Massenpanik am Eingang eines Stadions vor dem Konzert des Rappers Tiakola in Yaoundé sind mindestens 21 Menschen getötet und mehr als 30 verletzt worden.",
+   "was": "Vor einem Stadion in Yaoundé kam es am Einlass zu einem Rap-Konzert zu einer Massenpanik, bei der mindestens 21 Menschen starben.",
    "stufe": 4,
    "bitcoin": "gering"
   }
@@ -272,6 +276,8 @@
  ],
  "fehler": "",
  "gesehen": [
+  "b1ad0dcd",
+  "57d6a6e6",
   "f904532c",
   "8314911c",
   "9237bb46",
@@ -300,10 +306,7 @@
   "33c7c681",
   "06e7932c",
   "93c4d5ec",
-  "9f92ca67",
-  "daf5b8e3",
-  "32816431",
-  "9027f02a"
+  "9f92ca67"
  ],
- "stand": "2026-12-27T22:39:23+00:00"
+ "stand": "2026-12-27T23:16:23+00:00"
 }
