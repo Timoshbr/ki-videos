@@ -10,7 +10,7 @@
     }
    ],
    "titel": "Dutzende Tote bei Massenpaniken in Nigeria",
-   "was": "Bei Gedränge und Massenpaniken während Weihnachts-Wohltätigkeitsveranstaltungen in Nigeria sind binnen zwei Tagen mindestens 39 Menschen getötet worden.",
+   "was": "Bei mehreren Massenpaniken während Weihnachts-Wohltätigkeitsveranstaltungen in Nigeria sind mindestens 39 Menschen ums Leben gekommen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -27,8 +27,8 @@
      "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
     }
    ],
-   "titel": "USA verlegen Tankflugzeuge nahe Kuba",
-   "was": "Die US-Luftwaffe hat Tankflugzeuge und ein Kriegsschiff nahe Kuba verlegt, was Spekulationen über einen bevorstehenden US-Militäreinsatz schürt.",
+   "titel": "USA verlegen Militärkräfte nahe Kuba",
+   "was": "Die USA erhöhen den Druck auf Kuba und haben Tankflugzeuge sowie ein Kriegsschiff in die Region verlegt, was Spekulationen über einen Militäreinsatz schürt.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -53,10 +53,14 @@
     {
      "name": "BBC",
      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert"
     }
    ],
-   "titel": "Neun Tote bei Massenpanik vor Konzert in Kamerun",
-   "was": "Vor einem Stadionkonzert des Musikers Tiakola in Kamerun kam es am Einlass zu einer Massenpanik, bei der neun Menschen zu Tode getrampelt wurden.",
+   "titel": "Tödliche Massenpanik vor Konzert in Kamerun",
+   "was": "Am Eingang eines Stadions in der Hauptstadt Kameruns wurden vor einem Konzert des französischen Rappers Tiakola mindestens neun Menschen getötet.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -115,10 +119,14 @@
     {
      "name": "ZDFheute",
      "link": "https://www.zdfheute.de/politik/ausland/hisbollah-generalstabschef-tot-angriff-israel-100.html"
+    },
+    {
+     "name": "Deutsche Welle",
+     "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "Hisbollah bestätigt Tod ihres Generalstabschefs",
-   "was": "Die libanesische Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa nach einem israelischen Luftangriff nahe Beirut offiziell bestätigt.",
+   "titel": "Israelische Luftangriffe auf Hisbollah-Ziele im Libanon",
+   "was": "Nach der Tötung des Hisbollah-Generalstabschefs Abu Issa hat Israel eine Welle von Luftangriffen im Bekaa-Tal im Osten des Libanon durchgeführt.",
    "stufe": 4,
    "bitcoin": "mittel"
   },
@@ -183,10 +191,17 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "c6c5400c",
+  "e14f15f8",
+  "17b670dd",
+  "125abf5c",
+  "f35f95b4",
+  "249fd04e",
   "c5497c1f",
   "b286c986",
   "40b90987",
@@ -219,11 +234,7 @@
   "0be1a47d",
   "6fb8eee9",
   "9f92ca67",
-  "10b07c6e",
-  "9e9ed10a",
-  "ab72f91f",
-  "1fefefc8",
-  "776b7d77"
+  "10b07c6e"
  ],
- "stand": "2026-12-27T11:25:26+00:00"
+ "stand": "2026-12-27T12:09:13+00:00"
 }
