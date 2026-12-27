@@ -7,12 +7,30 @@
     {
      "name": "Tagesschau",
      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
     }
    ],
    "titel": "Ukraine setzt erstmals eigene ballistische Rakete auf russischem Gebiet ein",
-   "was": "Laut Präsident Selenskyj hat die ukrainische Armee erstmals eine selbst entwickelte ballistische Rakete gegen ein Ziel auf russischem Territorium abgefeuert.",
+   "was": "Die Ukraine hat nach eigenen Angaben erstmals eine selbst entwickelte ballistische Rakete auf russisches Territorium abgefeuert.",
    "stufe": 4,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
+  },
+  {
+   "id": "89d465f94817",
+   "zeit": "2026-12-27T15:06:02+00:00",
+   "quellen": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
+    }
+   ],
+   "titel": "Angriffe auf Schiffe in der Straße von Hormus",
+   "was": "Im Zuge des Konflikts mit dem Iran wurden Handelsschiffe in der Straße von Hormus angegriffen. Dabei kamen Seeleute ums Leben und es traten Ölverschmutzungen aus.",
+   "stufe": 4,
+   "bitcoin": "hoch"
   },
   {
    "id": "04a0fe4c6d80",
@@ -28,7 +46,7 @@
     }
    ],
    "titel": "Schwere Überschwemmungen in Paraguay und Nachbarländern",
-   "was": "Heftige Regenfälle durch das El-Niño-Phänomen haben in Paraguay rund 200.000 Menschen getroffen. Auch in Brasilien und Ecuador kommt es zu großflächigen Evakuierungen.",
+   "was": "Durch vom Wetterphänomen El Niño verursachte Überschwemmungen wurden in Paraguay rund 200.000 Menschen beeinträchtigt. Auch Ecuador und Brasilien sind betroffen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -46,7 +64,7 @@
     }
    ],
    "titel": "Todesopfer durch Hitzewelle in Bolivien",
-   "was": "In Bolivien sind infolge einer extremen El-Niño-Hitzewelle mit Temperaturen bis zu 40 Grad mindestens 13 Menschen gestorben.",
+   "was": "In Bolivien sind infolge einer extremen Hitzewelle mit Temperaturen bis zu 40 Grad mindestens 13 Menschen gestorben.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -107,10 +125,14 @@
     {
      "name": "Al Jazeera",
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police"
     }
    ],
    "titel": "Panik nach Schüssen in Einkaufszentrum in New Jersey",
-   "was": "Ein bewaffneter Täter hat in der American Dream Mall in New Jersey Schüsse abgegeben und Kunden auf der Flucht in Panik versetzt.",
+   "was": "Schüsse in einem der größten Einkaufszentren der USA lösten einen Polizeieinsatz aus. Verletzte wurden nicht gemeldet.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -144,7 +166,7 @@
     }
    ],
    "titel": "Mindestens 21 Tote bei Massenpanik vor Konzert in Kamerun",
-   "was": "Vor einem Konzert des französischen Rappers Tiakola in Kameruns Hauptstadt Yaoundé kam es zu einer Massenpanik, bei der mindestens 21 Menschen getötet und Dutzende weitere verletzt wurden.",
+   "was": "Vor einem Konzert des französischen Rappers Tiakola im Stadion von Yaoundé ist es zu einer Massenpanik gekommen, bei der mindestens 21 Menschen starben.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -214,31 +236,9 @@
     }
    ],
    "titel": "Hisbollah-Generalstabschef bei israelischem Angriff getötet",
-   "was": "Israel hat den Generalstabschef der Hisbollah bei einem gezielten Luftangriff nahe Beirut getötet. Als Reaktion und Folgemaßnahme führt die israelische Armee schwere Angriffswellen im libanesischen Bekaa-Tal durch.",
+   "was": "Bei einem israelischen Luftangriff nahe Beirut wurde der Generalstabschef der Hisbollah getötet. Tausende Menschen nahmen an den Trauerfeierlichkeiten teil.",
    "stufe": 4,
    "bitcoin": "mittel"
-  },
-  {
-   "id": "b4aae85d55a2",
-   "zeit": "2026-12-26T17:54:47+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "titel": "Todesopfer in Riad durch Trümmer einer Huthi-Rakete",
-   "was": "In der saudi-arabischen Hauptstadt Riad wurden zwei Frauen durch herabstürzende Trümmerteile einer abgefangenen Huthi-Rakete getötet.",
-   "stufe": 3,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -256,6 +256,8 @@
  ],
  "fehler": "",
  "gesehen": [
+  "9f92ca67",
+  "daf5b8e3",
   "d88a3b77",
   "bd84b81e",
   "32816431",
@@ -265,7 +267,6 @@
   "49eca435",
   "135d9442",
   "72e809ec",
-  "9f92ca67",
   "8314911c",
   "3c48e364",
   "cade74b4",
@@ -300,10 +301,7 @@
   "8abadba1",
   "5d4f112d",
   "895e4dd8",
-  "109ee987",
-  "e14f15f8",
-  "17b670dd",
-  "125abf5c"
+  "109ee987"
  ],
- "stand": "2026-12-27T17:17:22+00:00"
+ "stand": "2026-12-27T17:52:27+00:00"
 }
