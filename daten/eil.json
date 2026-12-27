@@ -14,7 +14,7 @@
     }
    ],
    "titel": "Sudan erklärt Äthiopien zum Aggressorstaat",
-   "was": "Der Sudan beschuldigt Äthiopien, Angriffen der RSF-Paramilitärs von äthiopischem Territorium aus Vorschub geleistet zu haben.",
+   "was": "Der Sudan hat Äthiopien nach mutmaßlichen Angriffen der RSF-Paramilitärs von äthiopischem Gebiet aus zum Aggressorstaat erklärt. Äthiopien weist die Vorwürfe zurück.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -31,8 +31,8 @@
      "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
     }
    ],
-   "titel": "Ebola-Fälle in DR Kongo steigen auf über 14.000",
-   "was": "Im Kongo wurden seit Ausbruch der Epidemie über 14.000 Ebola-Fälle und mehr als 7.000 Todesfälle registriert.",
+   "titel": "Über 14.000 Ebola-Fälle in der DR Kongo",
+   "was": "Beim Ebola-Ausbruch in der Demokratischen Republik Kongo sind laut Gesundheitsministerium mittlerweile mehr als 14.000 Fälle und über 7.000 Todesopfer registriert worden.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -51,10 +51,14 @@
     {
      "name": "New York Times",
      "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
     }
    ],
-   "titel": "Ukraine setzt eigene ballistische Rakete in Russland ein",
-   "was": "Die Ukraine hat erstmals eine selbst entwickelte ballistische Rakete auf ein Ziel auf russischem Territorium abgefeuert.",
+   "titel": "Ukraine setzt eigene ballistische Rakete ein – Drohnen über Nachbarländern",
+   "was": "Die Ukraine hat nach eigenen Angaben erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet eingesetzt. Bei schweren russischen Angriffen gab es mindestens zwölf Tote, während Polen und Moldau Drohnenabstürze auf ihrem Staatsgebiet meldeten.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -102,9 +106,9 @@
     }
    ],
    "titel": "Israelische Luftangriffe im Libanon dauern an",
-   "was": "Nach der Tötung des Militärchefs der Hizbullah hat Israel seine Luftangriffe im Libanon weiter intensiviert.",
+   "was": "Israel hat nach der gezielten Tötung eines ranghohen Hisbollah-Militärchefs eine neue Welle von Luftangriffen auf Ziele der Miliz im Libanon geflogen.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "04a0fe4c6d80",
@@ -120,7 +124,7 @@
     }
    ],
    "titel": "Schwere El-Niño-Überschwemmungen in Südamerika",
-   "was": "Starke Überschwemmungen durch El Niño zwingen Familien in Paraguay, Brasilien und Ecuador zur Evakuierung.",
+   "was": "Vom Wetterphänomen El Niño ausgelöste schwere Überschwemmungen zwingen Familien in Paraguay, Brasilien und Ecuador zur Flucht.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -185,10 +189,14 @@
     {
      "name": "Al Jazeera",
      "link": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
     }
    ],
-   "titel": "US-Militärpräsenz nahe Kuba durch Tankflugzeuge verstärkt",
-   "was": "Die US-Luftwaffe hat Tankflugzeuge nahe Kuba verlegt und erhöht den Druck auf das Land, was Spekulationen über einen möglichen US-Militäreinsatz auslöst.",
+   "titel": "Spannungen und US-Militärpräsenz nahe Kuba",
+   "was": "Die USA halten Militärmanöver in der Nähe Kubas ab, während US-Parlamentarier vor einem Angriff warnen und Kubas Staatsführung Widerstand ankündigt.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -239,8 +247,8 @@
      "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
     }
    ],
-   "titel": "Tote bei Massenpanik vor Konzert in Kamerun",
-   "was": "Bei einer Massenpanik vor einem Rap-Konzert im Hauptstadt-Stadion von Kamerun sind mindestens 21 Menschen ums Leben gekommen.",
+   "titel": "Mindestens 21 Tote bei Massenpanik vor Konzert in Kamerun",
+   "was": "Bei einem großen Fan-Andrang vor dem Stadionkonzert des französischen Rappers Tiakola in Yaoundé kam es zu einer Massenpanik. Mindestens 21 Menschen kamen ums Leben und Dutzende wurden verletzt.",
    "stufe": 4,
    "bitcoin": "gering"
   }
@@ -260,9 +268,13 @@
  ],
  "fehler": "",
  "gesehen": [
+  "f3660c7f",
+  "7f392bd1",
+  "6dce20bd",
+  "54e7fa43",
+  "6c783cdc",
   "1df7d8a0",
   "8314911c",
-  "1829b34c",
   "985cafff",
   "61c02dfa",
   "43e8a472",
@@ -285,7 +297,6 @@
   "daf5b8e3",
   "bd84b81e",
   "32816431",
-  "6dce20bd",
   "9027f02a",
   "49eca435",
   "135d9442",
@@ -297,15 +308,8 @@
   "b93d75a3",
   "6f8d53d1",
   "77a411f0",
-  "54e7fa43",
   "73c54e41",
-  "63b46aa4",
-  "eef8fcc4",
-  "89d465f9",
-  "01c93329",
-  "8e38cba3",
-  "98c27c9a",
-  "19d46ec2"
+  "63b46aa4"
  ],
- "stand": "2026-12-27T20:43:25+00:00"
+ "stand": "2026-12-27T21:18:48+00:00"
 }
