@@ -1,6 +1,38 @@
 {
  "ereignisse": [
   {
+   "id": "125abf5c5fbe",
+   "zeit": "2026-12-27T11:17:39+00:00",
+   "quellen": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/el-nino-to-persist-well-into-2027"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "titel": "Hitzewelle und Todesopfer durch El Niño in Bolivien",
+   "was": "Infolge einer extremen, durch das Klimaphänomen El Niño ausgelösten Hitzewelle in Bolivien sind innerhalb von drei Tagen 13 Menschen gestorben.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
+   "id": "b286c986a5bc",
+   "zeit": "2026-12-27T10:33:45+00:00",
+   "quellen": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss"
+    }
+   ],
+   "titel": "Tote durch Brand in Seniorenheim in Brasilien",
+   "was": "Bei einem verheerenden Brand in einem Seniorenheim in Brasilien am Weihnachtstag sind mehr als ein Dutzend Menschen ums Leben gekommen.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "373d5f6dcaa4",
    "zeit": "2026-12-27T08:36:45+00:00",
    "quellen": [
@@ -129,8 +161,8 @@
      "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "Israel weitet Luftangriffe im Libanon nach Tötung von Hisbollah-Kommandeur aus",
-   "was": "Nach der gezielten Tötung des Generalstabschefs der Hisbollah durch Israel hat die israelische Armee eine Welle neuer Luftangriffe auf das Bekaa-Tal im östlichen Libanon gestartet. Die Hisbollah hat den Tod ihres Kommandeurs bestätigt.",
+   "titel": "Tötung von Hisbollah-Kommandeur und Eskalation im Libanon",
+   "was": "Bei einem israelischen Luftschlag wurde der Generalstabschef der Hisbollah, Bilal Abu Issa, getötet. Israel weitet daraufhin seine Luftangriffe im Libanon und der Bekaa-Vbene aus.",
    "stufe": 4,
    "bitcoin": "mittel"
   },
@@ -197,45 +229,51 @@
   "The Guardian",
   "New York Times",
   "NPR",
+  "France 24",
   "Al Jazeera",
   "CNBC",
   "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "8314911c",
+  "58f47530",
+  "6bcfb33d",
+  "7a259e80",
+  "353f4765",
+  "592a876d",
+  "ed422351",
+  "30e08324",
+  "e6e93b25",
   "9f92ca67",
   "8abadba1",
   "5d4f112d",
-  "6bcfb33d",
   "895e4dd8",
   "109ee987",
   "c6c5400c",
   "e14f15f8",
   "17b670dd",
+  "125abf5c",
   "f35f95b4",
   "249fd04e",
   "c5497c1f",
   "b286c986",
   "40b90987",
   "bc7cc261",
-  "353f4765",
+  "6f8d53d1",
   "a7cf0309",
   "18976dcf",
+  "ea10c2ef",
   "66fcdf6d",
   "09781ebd",
   "4fe19158",
   "3fae9fa8",
+  "584fed75",
   "5b3a60c2",
   "f1c14383",
   "8a8043de",
-  "8314911c",
   "373d5f6d",
-  "90d671ea",
-  "0a244baf",
-  "706be9c1",
-  "77a411f0",
-  "7945a447",
-  "748405ef"
+  "90d671ea"
  ],
- "stand": "2026-12-27T13:15:52+00:00"
+ "stand": "2026-12-27T13:59:58+00:00"
 }
