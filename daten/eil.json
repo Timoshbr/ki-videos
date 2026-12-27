@@ -13,8 +13,8 @@
      "link": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html"
     }
    ],
-   "titel": "Sudan erklärt Äthiopien zum Aggressorstaat",
-   "was": "Der Sudan hat Äthiopien nach mutmaßlichen Angriffen der RSF-Paramilitärs von äthiopischem Gebiet aus zum Aggressorstaat erklärt. Äthiopien weist die Vorwürfe zurück.",
+   "titel": "Sudan wirft Äthiopien Angriffe vor und erklärt Land zum Aggressorstaat",
+   "was": "Der Sudan hat Äthiopien zum Aggressorstaat erklärt und wirft paramilitärischen Einheiten grenzüberschreitende Angriffe von äthiopischem Boden aus vor. Äthiopien bestreitet die Vorwürfe.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -31,8 +31,8 @@
      "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
     }
    ],
-   "titel": "Über 14.000 Ebola-Fälle in der DR Kongo",
-   "was": "Beim Ebola-Ausbruch in der Demokratischen Republik Kongo sind laut Gesundheitsministerium mittlerweile mehr als 14.000 Fälle und über 7.000 Todesopfer registriert worden.",
+   "titel": "Zahl der Ebola-Fälle in DR Kongo steigt auf über 14.000",
+   "was": "Die Behörden in der Demokratischen Republik Kongo melden mehr als 14.000 Ebola-Fälle und über 7.000 Tote seit Beginn des Ausbruchs im Mai.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -58,7 +58,7 @@
     }
    ],
    "titel": "Ukraine setzt eigene ballistische Rakete ein – Drohnen über Nachbarländern",
-   "was": "Die Ukraine hat nach eigenen Angaben erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet eingesetzt. Bei schweren russischen Angriffen gab es mindestens zwölf Tote, während Polen und Moldau Drohnenabstürze auf ihrem Staatsgebiet meldeten.",
+   "was": "Die Ukraine hat erstmals eine selbst entwickelte ballistische Rakete gegen ein Ziel in Russland eingesetzt. Gleichzeitig meldeten Moldau und Polen Drohneneinschläge auf ihrem Staatsgebiet nach russischen Angriffswellen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -105,8 +105,8 @@
      "link": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html"
     }
    ],
-   "titel": "Israelische Luftangriffe im Libanon dauern an",
-   "was": "Israel hat nach der gezielten Tötung eines ranghohen Hisbollah-Militärchefs eine neue Welle von Luftangriffen auf Ziele der Miliz im Libanon geflogen.",
+   "titel": "Israel setzt Luftangriffe gegen Hisbollah im Libanon fort",
+   "was": "Nach der Tötung eines Hisbollah-Militärkommandeurs hat Israel erneut Ziele in der Bekaa-Ebene angegriffen, während zeitgleich die Trauerfeier für den Getöteten stattfand.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -193,10 +193,14 @@
     {
      "name": "NPR",
      "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
     }
    ],
-   "titel": "Spannungen und US-Militärpräsenz nahe Kuba",
-   "was": "Die USA halten Militärmanöver in der Nähe Kubas ab, während US-Parlamentarier vor einem Angriff warnen und Kubas Staatsführung Widerstand ankündigt.",
+   "titel": "Wachsende Spannungen und US-Militärmanöver nahe Kuba",
+   "was": "Donald Trump verschärft seine Rhetorik gegen Kuba angesichts mutmaßlicher Waffenprogramme, während die USA Militärübungen in der Region abhalten und US-Politiker vor einer Eskalation warnen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -248,7 +252,7 @@
     }
    ],
    "titel": "Mindestens 21 Tote bei Massenpanik vor Konzert in Kamerun",
-   "was": "Bei einem großen Fan-Andrang vor dem Stadionkonzert des französischen Rappers Tiakola in Yaoundé kam es zu einer Massenpanik. Mindestens 21 Menschen kamen ums Leben und Dutzende wurden verletzt.",
+   "was": "Beim Einlass zu einem Konzert des französischen Rappers Tiakola in einem Stadion in Yaoundé kam es zu einer Massenpanik, bei der mindestens 21 Menschen ums Leben kamen.",
    "stufe": 4,
    "bitcoin": "gering"
   }
@@ -268,9 +272,13 @@
  ],
  "fehler": "",
  "gesehen": [
+  "9237bb46",
+  "9fce2e33",
+  "bd84b81e",
   "f3660c7f",
   "7f392bd1",
   "6dce20bd",
+  "f9ecd9a2",
   "54e7fa43",
   "6c783cdc",
   "1df7d8a0",
@@ -292,10 +300,8 @@
   "33c7c681",
   "06e7932c",
   "93c4d5ec",
-  "9237bb46",
   "9f92ca67",
   "daf5b8e3",
-  "bd84b81e",
   "32816431",
   "9027f02a",
   "49eca435",
@@ -304,12 +310,7 @@
   "3c48e364",
   "cade74b4",
   "c52a69ea",
-  "fcb1b6aa",
-  "b93d75a3",
-  "6f8d53d1",
-  "77a411f0",
-  "73c54e41",
-  "63b46aa4"
+  "fcb1b6aa"
  ],
- "stand": "2026-12-27T21:18:48+00:00"
+ "stand": "2026-12-27T21:55:51+00:00"
 }
