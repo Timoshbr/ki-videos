@@ -161,24 +161,6 @@
    "was": "Die Zahl der Opfer des aktuellen Ebola-Ausbruchs in der DR Kongo ist auf über 7.000 gestiegen. Bislang existieren keine wirksamen Impfstoffe gegen den dortigen Erregertyp.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "dc260f6d60f3",
-   "zeit": "2026-12-26T07:55:15+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
-    },
-    {
-     "name": "Deutsche Welle",
-     "link": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf"
-    }
-   ],
-   "titel": "Gefechte im Grenzgebiet zwischen Sudan und Äthiopien",
-   "was": "Im Grenzgebiet zwischen dem Sudan und Äthiopien kommt es zu schweren Kämpfen zwischen dem sudanesischen Militär und der RSF-Paramilitärgruppe.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -196,10 +178,17 @@
  ],
  "fehler": "",
  "gesehen": [
+  "90d671ea",
+  "0a244baf",
+  "54cccd87",
+  "706be9c1",
+  "77a411f0",
   "7945a447",
+  "748405ef",
   "123bb483",
   "a1eeda6c",
   "0be1a47d",
+  "6fb8eee9",
   "bc7cc261",
   "9f92ca67",
   "10b07c6e",
@@ -207,7 +196,6 @@
   "ab72f91f",
   "1fefefc8",
   "776b7d77",
-  "77a411f0",
   "d6b5fce3",
   "bd84b81e",
   "c079e9b7",
@@ -219,12 +207,7 @@
   "efa1a17d",
   "2e3de16a",
   "d02be9b9",
-  "a2200b6d",
-  "dac5730f",
-  "09781ebd",
-  "b92b8df6",
-  "7ee653da",
-  "15bdc6b5"
+  "a2200b6d"
  ],
- "stand": "2026-12-27T07:26:33+00:00"
+ "stand": "2026-12-27T08:19:28+00:00"
 }
