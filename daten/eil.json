@@ -34,7 +34,7 @@
     }
    ],
    "titel": "US-Militär greift Ziele in Kuba an",
-   "was": "Die USA haben nach Angaben von US-Präsident Donald Trump Präzisionsschläge gegen eine Militäranlage und eine Schiffswerft im Hafen von Havanna durchgeführt. Ziel sei die Zerstörung des kubanischen Drohnen- und Raketenprogramms gewesen.",
+   "was": "Die USA haben nach Angaben von US-Präsident Trump Präzisionsangriffe auf militärische Anlagen und den Hafen von Havanna durchgeführt. Ziel sei die Zerstörung des kubanischen Drohnen- und Raketenprogramms gewesen.",
    "stufe": 5,
    "bitcoin": "mittel"
   },
@@ -197,20 +197,6 @@
    "was": "Bei einem Feuer in einem Seniorenheim im Süden Brasiliens sind mindestens 14 Bewohner ums Leben gekommen.",
    "stufe": 3,
    "bitcoin": "gering"
-  },
-  {
-   "id": "373d5f6dcaa4",
-   "zeit": "2026-12-27T08:36:45+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss"
-    }
-   ],
-   "titel": "Zahlreiche Tote bei Massenpaniken in Nigeria",
-   "was": "Bei Massenpaniken während mehrerer Weihnachts-Wohltätigkeitsveranstaltungen in Nigeria sind mindestens 39 Menschen ums Leben gekommen.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -230,35 +216,41 @@
  "gesehen": [
   "00b3e1b2",
   "a0e11766",
-  "7e54c5f2",
   "1425c7ff",
+  "c827b4b5",
+  "b7c9c1c2",
+  "bf73bd0a",
   "a60a064d",
+  "6b70f1ef",
   "f9c0ff56",
+  "56ce11e9",
+  "6bcfb33d",
+  "95e76b94",
+  "d2ed8e25",
+  "bd84b81e",
+  "5fc0271b",
+  "342fa719",
+  "7e54c5f2",
   "d4df80c1",
   "e8a5a86e",
   "71a5337f",
   "336a1314",
+  "9383efc3",
   "c668deab",
   "a4a3d392",
   "8314911c",
   "ef5d97b5",
-  "6bcfb33d",
   "621fe596",
-  "342fa719",
   "ab840895",
   "b9e276ce",
   "1a9d02be",
-  "bf73bd0a",
-  "b7c9c1c2",
   "3062f967",
   "9990bba9",
   "894805bc",
   "ba2a2124",
   "8576f305",
   "52797a36",
-  "7023789f",
-  "dc81833d",
-  "b4b013de"
+  "7023789f"
  ],
- "stand": "2026-12-28T08:15:15+00:00"
+ "stand": "2026-12-28T09:28:36+00:00"
 }
