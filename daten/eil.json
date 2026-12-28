@@ -207,8 +207,8 @@
      "link": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
     }
    ],
-   "titel": "Mögliche US-Militäraktion gegen Kuba droht",
-   "was": "US-Präsident Donald Trump droht mit einer militärischen Aktion gegen Kuba, was bei US-Abgeordneten und Gesetzgebern scharfe Warnungen vor einem neuen bewaffneten Konflikt auslöst.",
+   "titel": "Mögliche US-Militäraktion gegen Kuba",
+   "was": "Die USA erhöhen den Druck auf Kuba weiter und ein Militäreinsatz steht im Raum, was bei US-Gesetzgebern und Beobachtern Sorgen auslöst.",
    "stufe": 4,
    "bitcoin": "mittel"
   },
@@ -229,40 +229,6 @@
    "was": "Schüsse in der American Dream Mall in New Jersey lösten eine Panik und einen Großeinsatz der Polizei aus. Verletzte wurden bisher nicht gemeldet.",
    "stufe": 3,
    "bitcoin": "gering"
-  },
-  {
-   "id": "77a411f00231",
-   "zeit": "2026-12-27T05:20:03+00:00",
-   "quellen": [
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html"
-    },
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
-    }
-   ],
-   "titel": "Mehr als 20 Tote bei Massenpanik vor Konzert in Kamerun",
-   "was": "Vor einem Stadion in Yaoundé kam es am Einlass zu einem Rap-Konzert zu einer Massenpanik, bei der mindestens 21 Menschen starben.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -275,11 +241,15 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "b7c9c1c2",
+  "9990bba9",
+  "ab840895",
+  "894805bc",
+  "fcf055f1",
   "ba2a2124",
   "8576f305",
   "52797a36",
@@ -293,15 +263,7 @@
   "6bcfb33d",
   "eb70ace2",
   "803ad72e",
-  "3fd00e95",
-  "9990bba9",
-  "00895a20",
-  "1f792099",
-  "4228a7be",
-  "b1ad0dcd",
-  "57d6a6e6",
-  "f904532c",
-  "8314911c"
+  "3fd00e95"
  ],
- "stand": "2026-12-28T04:25:44+00:00"
+ "stand": "2026-12-28T05:39:05+00:00"
 }
