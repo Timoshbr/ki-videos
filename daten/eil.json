@@ -33,8 +33,8 @@
      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
     }
    ],
-   "titel": "US-Militär greift Ziele in Kuba an",
-   "was": "Die USA haben nach Angaben von US-Präsident Trump Präzisionsangriffe auf militärische Anlagen und den Hafen von Havanna durchgeführt. Ziel sei die Zerstörung des kubanischen Drohnen- und Raketenprogramms gewesen.",
+   "titel": "US-Militär führt Luftangriffe auf Ziele in Kuba aus",
+   "was": "Das US-Militär hat nach Angaben von US-Präsident Trump gezielte Präzisionsschläge gegen militärische Anlagen und Drohnenprogramme in Havanna durchgeführt. Die kubanische Regierung verurteilte den Angriff scharf als Verstoß gegen das Völkerrecht.",
    "stufe": 5,
    "bitcoin": "mittel"
   },
@@ -216,23 +216,32 @@
  "gesehen": [
   "00b3e1b2",
   "a0e11766",
+  "bd84b81e",
+  "6bcfb33d",
+  "f9c0ff56",
+  "98730c07",
+  "e8a5a86e",
   "1425c7ff",
+  "b16b0156",
+  "971a95aa",
+  "893f210d",
+  "92172ba0",
+  "69d48ca9",
+  "53772bf4",
+  "8a2522d3",
+  "342fa719",
   "c827b4b5",
   "b7c9c1c2",
   "bf73bd0a",
   "a60a064d",
   "6b70f1ef",
-  "f9c0ff56",
   "56ce11e9",
-  "6bcfb33d",
+  "2ec0d5ce",
   "95e76b94",
   "d2ed8e25",
-  "bd84b81e",
   "5fc0271b",
-  "342fa719",
   "7e54c5f2",
   "d4df80c1",
-  "e8a5a86e",
   "71a5337f",
   "336a1314",
   "9383efc3",
@@ -246,11 +255,7 @@
   "1a9d02be",
   "3062f967",
   "9990bba9",
-  "894805bc",
-  "ba2a2124",
-  "8576f305",
-  "52797a36",
-  "7023789f"
+  "894805bc"
  ],
- "stand": "2026-12-28T09:28:36+00:00"
+ "stand": "2026-12-28T10:28:21+00:00"
 }
