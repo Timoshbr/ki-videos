@@ -9,8 +9,8 @@
      "link": "https://www.tagesschau.de/ausland/afrika/massaker-mosambik-kirche-100.html"
     }
    ],
-   "titel": "Massenmord in Mosambik",
-   "was": "Im Norden von Mosambik haben islamistische Terroristen 34 Christen ermordet. Hunderttausende Menschen sind aufgrund der anhaltenden Angriffe auf der Flucht.",
+   "titel": "Massenmord an Christen in Mosambik",
+   "was": "Bei einem Angriff mutmaßlich islamistischer Terroristen auf eine Kirche im Norden Mosambiks sind mindestens 34 Christen ermordet worden.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -21,10 +21,14 @@
     {
      "name": "The Guardian",
      "link": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss"
     }
    ],
-   "titel": "Sikh-Tempel-Schießerei in Kalifornien",
-   "was": "Bei einer Schießerei in einem Sikh-Tempel im Norden Kaliforniens wurden mindestens sechs Menschen verletzt und in Krankenhäuser eingeliefert. Ein Tatverdächtiger wurde festgenommen.",
+   "titel": "Schießerei in Sikh-Tempel in Kalifornien",
+   "was": "Bei einer Schießerei in einem Sikh-Tempel im kalifornischen San Joaquin County wurden mindestens sechs Menschen verletzt.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -70,7 +74,7 @@
     }
    ],
    "titel": "US-Militärschläge gegen Kuba",
-   "was": "Das US-Militär hat nach Angaben von US-Präsident Trump gezielte Angriffe auf militärische Anlagen in Kuba ausgeführt. Die Regierung in Havanna verurteilte den Angriff als völkerrechtswidrig, kündigte jedoch an, eine größere militärische Eskalation vermeiden zu wollen.",
+   "was": "Die Streitkräfte der USA haben nach Angaben von Präsident Donald Trump gezielte Luftangriffe auf militärische Anlagen und ein Drohnenprogramm in der kubanischen Hauptstadt Havanna durchgeführt. International stießen die Angriffe auf scharfe Kritik.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -81,10 +85,14 @@
     {
      "name": "ZDFheute",
      "link": "https://www.zdfheute.de/video/leverkusen-hauseinsturz-video-102.html"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
     }
    ],
-   "titel": "Hauseinsturz in Leverkusen",
-   "was": "In Leverkusen ist am Morgen ein Mehrfamilienhaus eingestürzt. Rettungskräfte fanden eine tote Person unter den Trümmern, während elf Menschen vermisst werden.",
+   "titel": "Tote nach Hauseinsturz in Leverkusen",
+   "was": "Nach einer Explosion ist in Leverkusen ein Mehrfamilienhaus eingestürzt. Mindestens zwei Menschen kamen dabei ums Leben.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -173,27 +181,41 @@
   "The Guardian",
   "New York Times",
   "NPR",
+  "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "ef9c5084",
   "00b3e1b2",
+  "0f065605",
   "a0e11766",
+  "b2b3a215",
+  "a0969a6a",
+  "1425c7ff",
+  "52f20613",
+  "87fe2056",
   "32f1cdbe",
+  "e8a5a86e",
+  "2cc1124f",
+  "44d79dd1",
+  "f4b4e94d",
+  "9f8eedb2",
+  "98730c07",
+  "c1a08373",
+  "351fff84",
+  "d0e78ed7",
+  "e7e29d2e",
+  "8314911c",
+  "2e8a2f45",
   "d6eb897f",
   "c283edf0",
-  "1425c7ff",
   "6bcfb33d",
-  "98730c07",
-  "0f065605",
   "d2ed8e25",
   "92c2d6b3",
-  "d0e78ed7",
   "825f361f",
   "7644bfee",
-  "8314911c",
   "98673368",
   "c2ec393a",
   "e1cc3f5f",
@@ -220,11 +242,12 @@
   "704da69c",
   "025c25e5",
   "bd84b81e",
-  "e8a5a86e",
   "b16b0156",
   "971a95aa",
   "d88a3b77",
-  "893f210d",
+  "92172ba0",
+  "ef32b57f",
+  "69d48ca9",
   "53772bf4",
   "4c68a6ea",
   "15232d32",
@@ -232,13 +255,8 @@
   "c827b4b5",
   "b7c9c1c2",
   "bf73bd0a",
-  "18577eb6",
-  "56ce11e9",
-  "2ec0d5ce",
-  "95e76b94",
-  "61a4b967",
-  "5fc0271b",
-  "7e54c5f2"
+  "bb1a1b90",
+  "18577eb6"
  ],
- "stand": "2026-12-28T13:44:09+00:00"
+ "stand": "2026-12-28T14:39:25+00:00"
 }
