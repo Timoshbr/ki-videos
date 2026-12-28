@@ -1,53 +1,45 @@
 {
- "id": "YCIg_Jp6CpM",
- "titel": "BITCOIN: Die letzte große Entscheidung des Jahres?!",
+ "id": "FyOYbfNAUtU",
+ "titel": "ES ESKALIERT: Wie tief fällt Bitcoin JETZT?!",
  "kanal": "Bitbull",
- "datum": "2026-12-27T09:46:02Z",
- "link": "https://www.youtube.com/watch?v=YCIg_Jp6CpM",
- "einschaetzung": "steigend",
+ "datum": "2026-12-28T08:22:15Z",
+ "link": "https://www.youtube.com/watch?v=FyOYbfNAUtU",
+ "einschaetzung": "gemischt",
  "kernaussagen": [
-  "Der Bitcoin-Preis notierte kurz vor 50000 US-Dollar nach einer kleinen Korrektur.",
-  "Das Bitcoin-Spotvolumen trocknet wie in den Vorjahren über die Feiertage aus.",
-  "Das Short-Interest beim Bitcoin-ETF von BlackRock hat einen Höchststand von drei Jahren erreicht.",
-  "Angriffe von Hackern auf Kryptowährungen haben 2026 stark zugenommen.",
-  "Im 4-Stunden-Chart deutet sich ein bullisches Continuation-Pattern in Form eines Ascending Triangle an."
+  "Geopolitische Spannungen zwischen den USA, Kuba, China und dem Iran belasten den Kryptomarkt.",
+  "Bitcoin zeigt im 4-Stunden-Chart ein Double Top innerhalb eines aufsteigenden Dreiecks.",
+  "Die Bitcoin-Mining-Schwierigkeit verzeichnete einen deutlichen Rückgang von 14,6 %.",
+  "Massive Liquidationen von Long-Positionen erhöhen den Druck auf den Markt.",
+  "Eine steigende USDT-Dominanz signalisiert den Rückzug vieler Anleger in Stablecoins."
  ],
  "marken": [
   {
-   "preis": "50000 US-Dollar",
-   "bedeutung": "Zusand des Kurses kurz davor"
+   "preis": "48.000 USD",
+   "bedeutung": "Kurzfristige Unterstützung"
   },
   {
-   "preis": "47400 US-Dollar",
-   "bedeutung": "Bereich der Liquidierung"
+   "preis": "45.000 USD",
+   "bedeutung": "Unterer Liquiditätsbereich"
   },
   {
-   "preis": "44000 US-Dollar",
-   "bedeutung": "Gesamter Liquidierungsblock"
+   "preis": "51.600 USD",
+   "bedeutung": "Starker Widerstand und Liquiditätsblock darüber"
   },
   {
-   "preis": "48600 US-Dollar",
-   "bedeutung": "Untergrenze für den Start am Montag"
-  },
-  {
-   "preis": "50400 US-Dollar",
-   "bedeutung": "Notwendiger Tagesschlusskurs für schnellen Anstieg"
-  },
-  {
-   "preis": "60000 US-Dollar",
-   "bedeutung": "Ziel nach oben"
+   "preis": "40.000 USD",
+   "bedeutung": "Kritische Unterstützung auf dem Tageschart"
   }
  ],
  "szenarien": [
-  "Bei einem Durchbruch über 52000 US-Dollar kann der Kurs schnell steigen.",
-  "Im 4-Stunden-Chart bildet sich ein Ascending Triangle als bullisches Fortsetzungsmuster.",
-  "Nach einer Seitwärtsphase in den nächsten Wochen wird ein Ausbruch nach oben erwartet."
+  "Ein Bruch der Aufwärtstrendlinie kann den Kurs zügig auf 45.000 bis 43.000 USD drücken.",
+  "An der unteren Liquiditätszone ist ein kurzfristiger Bounce zurück zum Monats-VWAP möglich.",
+  "Eine weitere geopolitische Eskalation könnte Bitcoin unter die Marke von 40.000 USD fallen lassen."
  ],
  "warnungen": [
-  "Hackerangriffe auf Kryptowährungen verzeichnen ein neues Rekordhoch.",
-  "Man sollte sich vor gehebelten Produkten im Markt in Acht nehmen.",
-  "Ein Kursrutsch unter den Bärenmarkt-Boden wird als unwahrscheinlich erachtet."
+  "Bei hoher Volatilität sollten Gewinne aus Daytrades konsequent mitgenommen werden.",
+  "Altcoins drohen bei weiter fallendem Bitcoin-Kurs überproportional stark einzubrechen.",
+  "Vermeide FOMO-Käufe und halte an einem klaren Risikomanagement fest."
  ],
- "modell": "gemini-3.5-flash-lite",
- "stand": "2026-12-27T10:19:26+00:00"
+ "modell": "gemini-3.6-flash",
+ "stand": "2026-12-28T10:30:11+00:00"
 }
