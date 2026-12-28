@@ -13,8 +13,8 @@
      "link": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html"
     }
    ],
-   "titel": "Sudan erklärt Äthiopien nach angeblichen Angriffen zum Aggressorstaat",
-   "was": "Der Sudan beschuldigt Äthiopien, grenzüberschreitende Angriffe der RSF-Paramilitärs von seinem Territorium aus zugelassen zu haben, und erklärt das Nachbarland zum Aggressorstaat. Äthiopien weist die Vorwürfe zurück.",
+   "titel": "Sudan erklärt Äthiopien nach Grensangriffen zum Aggressorstaat",
+   "was": "Sudan hat Äthiopien offiziell zum Aggressorstaat erklärt, nachdem paramilitärische Verbände grenzüberschreitende Angriffe von äthiopischem Gebiet aus gestartet haben sollen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -57,10 +57,10 @@
      "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
     }
    ],
-   "titel": "Ukraine setzt erstmals eigene ballistische Rakete gegen Ziel in Russland ein",
-   "was": "Die Ukraine meldet den ersten Einsatz einer selbst entwickelten ballistischen Rakete auf russischem Territorium. Bei erneuten russischen Angriffen wurden auch Drohnenabstürze in Moldau und Polen gemeldet.",
+   "titel": "Eskalation im Ukraine-Krieg mit Todesopfern und Luftraumverletzungen",
+   "was": "Bei neuen russischen Angriffen in der Ukraine wurden mindestens zwölf Menschen getötet, während auch Drohneneinschläge in Nachbarländern gemeldet wurden.",
    "stufe": 4,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "89d465f94817",
@@ -201,12 +201,16 @@
     {
      "name": "CNBC",
      "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
     }
    ],
-   "titel": "Wachsende US-Spannungen und Militärmanöver nahe Kuba",
-   "was": "US-Abgeordnete warnen vor einem Konflikt mit Kuba, während das US-Militär Manöver nahe der Insel durchführt und Drohungen zwischen den Ländern zunehmen.",
+   "titel": "Mögliche US-Militäraktion gegen Kuba droht",
+   "was": "US-Präsident Donald Trump droht mit einer militärischen Aktion gegen Kuba, was bei US-Abgeordneten und Gesetzgebern scharfe Warnungen vor einem neuen bewaffneten Konflikt auslöst.",
    "stufe": 4,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "ab72f91f3669",
@@ -271,11 +275,16 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "eb70ace2",
+  "803ad72e",
   "3fd00e95",
+  "9990bba9",
+  "00895a20",
   "1f792099",
   "b1ad0dcd",
   "57d6a6e6",
@@ -294,19 +303,7 @@
   "985cafff",
   "61c02dfa",
   "43e8a472",
-  "bf2a2e3a",
-  "5a3b93d8",
-  "619e0b98",
-  "25009719",
-  "6931c4df",
-  "7587f58a",
-  "d2a11d8d",
-  "09213cad",
-  "d88a3b77",
-  "3fe667f4",
-  "33c7c681",
-  "06e7932c",
-  "93c4d5ec"
+  "bf2a2e3a"
  ],
- "stand": "2026-12-27T23:52:24+00:00"
+ "stand": "2026-12-28T01:08:14+00:00"
 }
