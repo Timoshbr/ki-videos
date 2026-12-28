@@ -1,6 +1,34 @@
 {
  "ereignisse": [
   {
+   "id": "c827b4b5fc58",
+   "zeit": "2026-12-28T09:14:03+00:00",
+   "quellen": [
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/afrika/massaker-mosambik-kirche-100.html"
+    }
+   ],
+   "titel": "Massenmord in Mosambik",
+   "was": "Im Norden von Mosambik haben islamistische Terroristen 34 Christen ermordet. Hunderttausende Menschen sind aufgrund der anhaltenden Angriffe auf der Flucht.",
+   "stufe": 4,
+   "bitcoin": "gering"
+  },
+  {
+   "id": "95e76b943686",
+   "zeit": "2026-12-28T08:24:49+00:00",
+   "quellen": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california"
+    }
+   ],
+   "titel": "Sikh-Tempel-Schießerei in Kalifornien",
+   "was": "Bei einer Schießerei in einem Sikh-Tempel im Norden Kaliforniens wurden mindestens sechs Menschen verletzt und in Krankenhäuser eingeliefert. Ein Tatverdächtiger wurde festgenommen.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "c668deaba0e0",
    "zeit": "2026-12-28T07:14:26+00:00",
    "quellen": [
@@ -35,12 +63,30 @@
     {
      "name": "BBC",
      "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
     }
    ],
-   "titel": "US-Militärschläge auf Ziele in Kuba",
-   "was": "Die USA haben Luftangriffe auf militärische Anlagen und eine Werft in Havanna durchgeführt, um nach eigenen Angaben ein kubanisches Drohnenprogramm zu zerstören. Die kubanische Regierung verurteilt die Attacken als schweren Bruch des Völkerrechts.",
+   "titel": "US-Militärschläge gegen Kuba",
+   "was": "Die USA haben nach Angaben von Präsident Trump gezielte Angriffe auf militärische Anlagen und ein Drohnenprogramm in Havanna ausgeführt. Kuba verurteilt den Militärschlag als völkerrechtswidriges Vergehen, während international Bestürzung und Reaktionen folgen.",
    "stufe": 5,
    "bitcoin": "mittel"
+  },
+  {
+   "id": "ef5d97b5a144",
+   "zeit": "2026-12-28T06:48:00+00:00",
+   "quellen": [
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/video/leverkusen-hauseinsturz-video-102.html"
+    }
+   ],
+   "titel": "Hauseinsturz in Leverkusen",
+   "was": "In Leverkusen ist am Morgen ein Mehrfamilienhaus eingestürzt. Rettungskräfte fanden eine tote Person unter den Trümmern, während elf Menschen vermisst werden.",
+   "stufe": 3,
+   "bitcoin": "gering"
   },
   {
    "id": "33c7c6815726",
@@ -179,28 +225,43 @@
   "The Guardian",
   "New York Times",
   "NPR",
+  "France 24",
   "Al Jazeera",
   "CNBC",
   "UN News"
  ],
  "fehler": "",
  "gesehen": [
-  "f9c0ff56",
   "98730c07",
+  "e1cc3f5f",
   "00b3e1b2",
+  "31362c18",
+  "716fb665",
+  "98673368",
+  "b19761b6",
+  "7644bfee",
+  "8a2522d3",
+  "c107fe9f",
+  "26cf87c7",
+  "a0e11766",
+  "1425c7ff",
+  "76d681ef",
+  "c9a771a1",
+  "850110ad",
+  "c283edf0",
+  "d9174d62",
+  "6bcfb33d",
+  "b381f1c1",
+  "f9c0ff56",
   "d0c8d4d6",
   "923da9d9",
-  "716fb665",
-  "1425c7ff",
-  "a0e11766",
-  "6bcfb33d",
+  "3c442ee9",
   "a60a064d",
+  "8caa04c4",
   "2f1dec50",
-  "24fc0a0d",
   "a8942f08",
   "22758d9d",
   "704da69c",
-  "7644bfee",
   "025c25e5",
   "bd84b81e",
   "e8a5a86e",
@@ -208,25 +269,28 @@
   "971a95aa",
   "d88a3b77",
   "893f210d",
+  "92172ba0",
+  "69d48ca9",
   "53772bf4",
   "4c68a6ea",
-  "8a2522d3",
   "15232d32",
   "342fa719",
   "c827b4b5",
   "b7c9c1c2",
   "bf73bd0a",
+  "6b70f1ef",
   "18577eb6",
   "56ce11e9",
   "2ec0d5ce",
   "95e76b94",
   "d2ed8e25",
+  "61a4b967",
   "5fc0271b",
   "7e54c5f2",
   "d4df80c1",
+  "71a5337f",
   "336a1314",
   "9383efc3",
-  "c668deab",
   "a4a3d392",
   "8314911c",
   "ef5d97b5",
@@ -235,5 +299,5 @@
   "b9e276ce",
   "1a9d02be"
  ],
- "stand": "2026-12-28T11:24:49+00:00"
+ "stand": "2026-12-28T12:25:49+00:00"
 }
