@@ -1,6 +1,44 @@
 {
  "ereignisse": [
   {
+   "id": "c668deaba0e0",
+   "zeit": "2026-12-28T07:14:26+00:00",
+   "quellen": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
+    },
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/politik/ausland/trump-us-militaer-kuba-angegriffen-100.html"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration"
+    },
+    {
+     "name": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
+    }
+   ],
+   "titel": "US-Militär greift Ziele in Kuba an",
+   "was": "Die USA haben nach Angaben von US-Präsident Donald Trump Präzisionsschläge gegen eine Militäranlage und eine Schiffswerft im Hafen von Havanna durchgeführt. Ziel sei die Zerstörung des kubanischen Drohnen- und Raketenprogramms gewesen.",
+   "stufe": 5,
+   "bitcoin": "mittel"
+  },
+  {
    "id": "33c7c6815726",
    "zeit": "2026-12-27T18:04:36+00:00",
    "quellen": [
@@ -173,44 +211,6 @@
    "was": "Bei Massenpaniken während mehrerer Weihnachts-Wohltätigkeitsveranstaltungen in Nigeria sind mindestens 39 Menschen ums Leben gekommen.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "0a244baf62ef",
-   "zeit": "2026-12-27T07:55:00+00:00",
-   "quellen": [
-    {
-     "name": "ZDFheute",
-     "link": "https://www.zdfheute.de/politik/ausland/usa-kuba-militaereinsatz-kapitulation-100.html"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss"
-    },
-    {
-     "name": "NPR",
-     "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
-    },
-    {
-     "name": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
-    }
-   ],
-   "titel": "Mögliche US-Militäraktion gegen Kuba",
-   "was": "Die USA erhöhen den Druck auf Kuba weiter und ein Militäreinsatz steht im Raum, was bei US-Gesetzgebern und Beobachtern Sorgen auslöst.",
-   "stufe": 4,
-   "bitcoin": "mittel"
   }
  ],
  "quellen": [
@@ -228,26 +228,37 @@
  ],
  "fehler": "",
  "gesehen": [
+  "00b3e1b2",
+  "a0e11766",
+  "7e54c5f2",
+  "1425c7ff",
+  "a60a064d",
+  "f9c0ff56",
+  "d4df80c1",
+  "e8a5a86e",
+  "71a5337f",
+  "336a1314",
+  "c668deab",
+  "a4a3d392",
+  "8314911c",
+  "ef5d97b5",
+  "6bcfb33d",
+  "621fe596",
   "342fa719",
   "ab840895",
-  "6bcfb33d",
+  "b9e276ce",
   "1a9d02be",
   "bf73bd0a",
   "b7c9c1c2",
   "3062f967",
   "9990bba9",
   "894805bc",
-  "fcf055f1",
   "ba2a2124",
   "8576f305",
   "52797a36",
   "7023789f",
   "dc81833d",
-  "b4b013de",
-  "c86ede70",
-  "54e7fa43",
-  "62a2a864",
-  "94daf26f"
+  "b4b013de"
  ],
- "stand": "2026-12-28T06:45:56+00:00"
+ "stand": "2026-12-28T08:15:15+00:00"
 }
