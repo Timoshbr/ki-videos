@@ -74,9 +74,9 @@
     }
    ],
    "titel": "US-Militärschläge gegen Kuba",
-   "was": "Die Streitkräfte der USA haben nach Angaben von Präsident Donald Trump gezielte Luftangriffe auf militärische Anlagen und ein Drohnenprogramm in der kubanischen Hauptstadt Havanna durchgeführt. International stießen die Angriffe auf scharfe Kritik.",
+   "was": "Die Streitkräfte der USA haben militärische Ziele und eine Werft in der kubanischen Hauptstadt Havanna aus der Luft angegriffen. Kuba reagierte mit dem Abbruch der diplomatischen Beziehungen zu den USA.",
    "stufe": 5,
-   "bitcoin": "hoch"
+   "bitcoin": "mittel"
   },
   {
    "id": "ef5d97b5a144",
@@ -92,7 +92,7 @@
     }
    ],
    "titel": "Tote nach Hauseinsturz in Leverkusen",
-   "was": "Nach einer Explosion ist in Leverkusen ein Mehrfamilienhaus eingestürzt. Mindestens zwei Menschen kamen dabei ums Leben.",
+   "was": "In Leverkusen ist ein Mehrfamilienhaus nach einer Explosion eingestürzt. Es gibt mindestens zwei Tote und mehrere Verletzte sowie Vermisste.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -131,46 +131,6 @@
    "was": "Im Zuge des Ausbruchs in der Demokratischen Republik Kongo wurden seit Mai über 14.000 Fälle und mehr als 7.000 Todesopfer registriert.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "bf2a2e3a22fa",
-   "zeit": "2026-12-27T15:19:49+00:00",
-   "quellen": [
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
-    }
-   ],
-   "titel": "Eskalation im Ukraine-Krieg mit Todesopfern und Luftraumverletzungen",
-   "was": "Bei neuen russischen Angriffen in der Ukraine wurden mindestens zwölf Menschen getötet, während auch Drohneneinschläge in Nachbarländern gemeldet wurden.",
-   "stufe": 4,
-   "bitcoin": "mittel"
-  },
-  {
-   "id": "89d465f94817",
-   "zeit": "2026-12-27T15:06:02+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
-    }
-   ],
-   "titel": "Fortgesetzte Schiffsangriffe in der Straße von Hormus",
-   "was": "Im Zuge der militärischen Auseinandersetzungen geraten in der Straße von Hormus weiterhin Handelsschiffe unter Beschuss.",
-   "stufe": 4,
-   "bitcoin": "hoch"
   }
  ],
  "quellen": [
@@ -183,17 +143,36 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
-  "ef9c5084",
   "00b3e1b2",
-  "0f065605",
+  "98730c07",
+  "4d6c862d",
+  "ede7930c",
+  "6e4f8d27",
+  "d0e78ed7",
+  "07e5a02e",
+  "679b3349",
+  "29aa499d",
+  "6b97067e",
+  "ef9c5084",
+  "cf4cb8ac",
+  "14f474f5",
+  "8314911c",
   "a0e11766",
+  "99a5ef83",
+  "ad5902f5",
+  "001932d8",
+  "af3b6702",
+  "508d900e",
+  "1425c7ff",
+  "0f065605",
+  "8c0f3507",
   "b2b3a215",
   "a0969a6a",
-  "1425c7ff",
   "52f20613",
   "87fe2056",
   "32f1cdbe",
@@ -202,15 +181,11 @@
   "44d79dd1",
   "f4b4e94d",
   "9f8eedb2",
-  "98730c07",
   "c1a08373",
   "351fff84",
-  "d0e78ed7",
   "e7e29d2e",
-  "8314911c",
   "2e8a2f45",
   "d6eb897f",
-  "c283edf0",
   "6bcfb33d",
   "d2ed8e25",
   "92c2d6b3",
@@ -226,15 +201,15 @@
   "8a2522d3",
   "c107fe9f",
   "26cf87c7",
+  "ecc3f06c",
+  "8e789c6c",
   "76d681ef",
   "c9a771a1",
   "d9174d62",
   "b381f1c1",
   "f9c0ff56",
   "d0c8d4d6",
-  "923da9d9",
   "3c442ee9",
-  "a60a064d",
   "8caa04c4",
   "2f1dec50",
   "a8942f08",
@@ -242,21 +217,7 @@
   "704da69c",
   "025c25e5",
   "bd84b81e",
-  "b16b0156",
-  "971a95aa",
-  "d88a3b77",
-  "92172ba0",
-  "ef32b57f",
-  "69d48ca9",
-  "53772bf4",
-  "4c68a6ea",
-  "15232d32",
-  "342fa719",
-  "c827b4b5",
-  "b7c9c1c2",
-  "bf73bd0a",
-  "bb1a1b90",
-  "18577eb6"
+  "b16b0156"
  ],
- "stand": "2026-12-28T14:39:25+00:00"
+ "stand": "2026-12-28T15:33:28+00:00"
 }
