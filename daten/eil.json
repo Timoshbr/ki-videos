@@ -211,24 +211,6 @@
    "was": "Die USA erhöhen den Druck auf Kuba weiter und ein Militäreinsatz steht im Raum, was bei US-Gesetzgebern und Beobachtern Sorgen auslöst.",
    "stufe": 4,
    "bitcoin": "mittel"
-  },
-  {
-   "id": "ab72f91f3669",
-   "zeit": "2026-12-27T06:03:04+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police"
-    }
-   ],
-   "titel": "Großeinsatz nach Schüssen in Einkaufszentrum in New Jersey",
-   "was": "Schüsse in der American Dream Mall in New Jersey lösten eine Panik und einen Großeinsatz der Polizei aus. Verletzte wurden bisher nicht gemeldet.",
-   "stufe": 3,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -241,13 +223,19 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
-  "b7c9c1c2",
-  "9990bba9",
+  "342fa719",
   "ab840895",
+  "6bcfb33d",
+  "1a9d02be",
+  "bf73bd0a",
+  "b7c9c1c2",
+  "3062f967",
+  "9990bba9",
   "894805bc",
   "fcf055f1",
   "ba2a2124",
@@ -259,11 +247,7 @@
   "c86ede70",
   "54e7fa43",
   "62a2a864",
-  "94daf26f",
-  "6bcfb33d",
-  "eb70ace2",
-  "803ad72e",
-  "3fd00e95"
+  "94daf26f"
  ],
- "stand": "2026-12-28T05:39:05+00:00"
+ "stand": "2026-12-28T06:45:56+00:00"
 }
