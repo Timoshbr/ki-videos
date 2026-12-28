@@ -77,10 +77,10 @@
      "link": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "US-Militärschläge gegen Kuba und diplomatische Krise",
-   "was": "Nach den US-Luftangriffen auf Hafen- und Militäranlagen in Havanna hat Kuba die diplomatischen Beziehungen zu den USA abgebrochen und betont, man werde die USA niemals angreifen. US-Präsident Trump verteidigte die Angriffe mit einer angeblichen Bedrohung durch kubanische Drohnen und schloss weitere militärische Maßnahmen nicht aus.",
+   "titel": "US-Militärschlag gegen Kuba",
+   "was": "Die USA haben Luftschläge auf eine Militäranlage in Havanna durchgeführt. Kuba hat daraufhin die diplomatischen Beziehungen zu den USA abgebrochen.",
    "stufe": 5,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "ef5d97b5a144",
@@ -111,19 +111,26 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
-  "00b3e1b2",
-  "0c4f98ab",
+  "351fff84",
   "1425c7ff",
-  "76127b90",
   "98730c07",
-  "d0e78ed7",
-  "716fb665",
-  "2194f0e0",
   "ef9c5084",
+  "c79bb0a9",
+  "30e452d2",
+  "da8dd8ec",
+  "5dead9e9",
+  "2194f0e0",
+  "d0e78ed7",
+  "b7fb50d7",
+  "0918727d",
+  "0c4f98ab",
+  "76127b90",
+  "716fb665",
   "317fe3b1",
   "4a3b4281",
   "6f4156fd",
@@ -131,7 +138,6 @@
   "26575ccf",
   "29aa499d",
   "5a874ff2",
-  "c79bb0a9",
   "8a24f0f7",
   "153e53c0",
   "c7706217",
@@ -143,10 +149,8 @@
   "9fa89a5e",
   "978f6012",
   "a7a80a83",
-  "52469624",
   "aeb0f71b",
   "8314911c",
-  "351fff84",
   "7aced9b9",
   "26cf87c7",
   "798ae8cc",
@@ -174,14 +178,7 @@
   "1a1a6a7c",
   "15232d32",
   "99bb9501",
-  "6ea502ac",
-  "ede7930c",
-  "6e4f8d27",
-  "07e5a02e",
-  "6b97067e",
-  "cf4cb8ac",
-  "14f474f5",
-  "99a5ef83"
+  "6ea502ac"
  ],
- "stand": "2026-12-28T20:44:45+00:00"
+ "stand": "2026-12-28T21:26:15+00:00"
 }
