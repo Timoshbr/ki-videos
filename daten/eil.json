@@ -78,9 +78,9 @@
     }
    ],
    "titel": "US-Militärschlag gegen Kuba",
-   "was": "Die Streitkräfte der USA haben Luftangriffe auf Militär- und Werftanlagen in der kubanischen Hauptstadt Havanna durchgeführt. US-Präsident Trump begründete die Angriffe mit einer angeblichen Bedrohung durch ein kubanisches Drohnen- und Raketenprogramm.",
+   "was": "Das US-Militär hat Ziele in Kuba, darunter eine Marine-Werft in Havanna, angegriffen. US-Präsident Trump rechtfertigte den Schlag als Erfolg gegen ein angebliches Drohnen- und Raketenprogramm, während international scharfe Kritik und Sorge vor weiterer Eskalation laut wurden.",
    "stufe": 5,
-   "bitcoin": "mittel"
+   "bitcoin": "hoch"
   },
   {
    "id": "ef5d97b5a144",
@@ -99,42 +99,6 @@
    "was": "Nach einer Explosion ist ein Mehrfamilienhaus in Leverkusen eingestürzt, wobei mindestens zwei Personen ums Leben kamen und mehrere vermisst werden.",
    "stufe": 3,
    "bitcoin": "gering"
-  },
-  {
-   "id": "33c7c6815726",
-   "zeit": "2026-12-27T18:04:36+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html"
-    }
-   ],
-   "titel": "Sudan erklärt Äthiopien nach Grensangriffen zum Aggressorstaat",
-   "was": "Sudan hat Äthiopien offiziell zum Aggressorstaat erklärt, nachdem paramilitärische Verbände grenzüberschreitende Angriffe von äthiopischem Gebiet aus gestartet haben sollen.",
-   "stufe": 4,
-   "bitcoin": "gering"
-  },
-  {
-   "id": "06e7932c5a51",
-   "zeit": "2026-12-27T18:01:45+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss"
-    },
-    {
-     "name": "NPR",
-     "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
-    }
-   ],
-   "titel": "Zahl der Ebola-Fälle in der DR Kongo steigt auf über 14.000",
-   "was": "Im Zuge des Ausbruchs in der Demokratischen Republik Kongo wurden seit Mai über 14.000 Fälle und mehr als 7.000 Todesopfer registriert.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -152,12 +116,19 @@
  ],
  "fehler": "",
  "gesehen": [
-  "a0e11766",
+  "978f6012",
   "00b3e1b2",
   "ef9c5084",
+  "a7a80a83",
+  "8314911c",
+  "351fff84",
+  "d0e78ed7",
+  "7aced9b9",
   "26cf87c7",
   "798ae8cc",
+  "c6a0162f",
   "6d85b2ec",
+  "eb3fe6ac",
   "1425c7ff",
   "b19761b6",
   "98730c07",
@@ -173,7 +144,6 @@
   "e26d7788",
   "f878df04",
   "f904146e",
-  "8314911c",
   "b1860613",
   "8a2522d3",
   "342fa719",
@@ -184,10 +154,7 @@
   "4d6c862d",
   "1a1a6a7c",
   "f4b4e94d",
-  "d0e78ed7",
   "15232d32",
-  "679b3349",
-  "e0be2d9b",
   "99bb9501",
   "6d3621ae",
   "ede7930c",
@@ -214,14 +181,11 @@
   "2e8a2f45",
   "6bcfb33d",
   "d2ed8e25",
-  "92c2d6b3",
-  "825f361f",
   "7644bfee",
   "98673368",
   "c2ec393a",
   "e1cc3f5f",
-  "31362c18",
-  "716fb665"
+  "31362c18"
  ],
- "stand": "2026-12-28T17:25:16+00:00"
+ "stand": "2026-12-28T18:18:08+00:00"
 }
