@@ -1,6 +1,24 @@
 {
  "ereignisse": [
   {
+   "id": "5fdac20e6ec1",
+   "zeit": "2026-12-29T06:29:50+00:00",
+   "quellen": [
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+    },
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-putin-stubb-ukraine-krieg-100.html"
+    }
+   ],
+   "titel": "Putin entschuldigt sich für Raketeneintritt in Finnland",
+   "was": "Der russische Präsident Wladimir Putin hat offiziell bestätigt, dass eine russische Rakete in den finnischen Luftraum eingedrungen ist, und dies als technischen Defekt bezeichnet.",
+   "stufe": 4,
+   "bitcoin": "mittel"
+  },
+  {
    "id": "001932d87db1",
    "zeit": "2026-12-29T03:38:53+00:00",
    "quellen": [
@@ -75,10 +93,14 @@
     {
      "name": "Tagesschau",
      "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6094479/cuba-vows-defiance-after-u-s-military-strikes-on-havana"
     }
    ],
-   "titel": "US-Luftangriffe auf Kuba und internationale Reaktionen",
-   "was": "Nach US-Luftangriffen auf Kuba droht US-Präsident Trump mit weiteren Schlägen, während weltweit Proteste und Sondersitzungen der UN stattfinden.",
+   "titel": "Internationale Kritik an US-Luftangriffen auf Kuba",
+   "was": "Nach den US-Luftangriffen auf Havanna wächst der internationale Druck auf die Trump-Regierung. Sowohl die EU als auch China verurteilen die Aktion als völkerrechtswidrig, während Kuba Widerstand schwört und die US-Begründung einer direkten Bedrohung als falsch zurückweist.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -94,20 +116,6 @@
    "titel": "Sudan erklärt Äthiopien nach Grenzangriffen zum Aggressorstaat",
    "was": "Der Sudan wirft dem Nachbarland Äthiopien vor, grenzüberschreitende Angriffe der RSF-Miliz zuzulassen. Die Regierung in Khartum hat Äthiopien zum Aggressorstaat erklärt und ihren Botschafter zurückgerufen.",
    "stufe": 3,
-   "bitcoin": "gering"
-  },
-  {
-   "id": "c827b4b5fc58",
-   "zeit": "2026-12-28T09:14:03+00:00",
-   "quellen": [
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/ausland/afrika/massaker-mosambik-kirche-100.html"
-    }
-   ],
-   "titel": "Massenmord an Christen in Mosambik",
-   "was": "Bei einem Angriff mutmaßlich islamistischer Terroristen auf eine Kirche im Norden Mosambiks sind mindestens 34 Christen ermordet worden.",
-   "stufe": 4,
    "bitcoin": "gering"
   }
  ],
@@ -126,15 +134,25 @@
  ],
  "fehler": "",
  "gesehen": [
-  "fe13eb41",
-  "e0a6c5e9",
-  "978f6012",
-  "8d6fadba",
-  "f7240dfc",
   "ef9c5084",
-  "d900bc02",
+  "6c465c57",
+  "477cfe4e",
+  "e8420d68",
   "1425c7ff",
+  "fe13eb41",
+  "5a3d06ae",
+  "8d6fadba",
+  "99daf304",
+  "206b8fc0",
+  "5747bf14",
+  "f10d3058",
   "8904df59",
+  "f7240dfc",
+  "978f6012",
+  "94bfa562",
+  "e0a6c5e9",
+  "d900bc02",
+  "1b06de38",
   "aefb796c",
   "82237cc9",
   "4a3b4281",
@@ -143,7 +161,6 @@
   "fc9b4eda",
   "31b3332d",
   "35a15b7f",
-  "f10d3058",
   "b5d7bd5d",
   "5fdac20e",
   "8314911c",
@@ -155,7 +172,6 @@
   "2129998b",
   "f43f9cb4",
   "32f1cdbe",
-  "28a1ab1f",
   "d06b94d9",
   "f5fd2890",
   "c1a840c4",
@@ -163,11 +179,7 @@
   "e1292da0",
   "0837c78a",
   "60751934",
-  "6572ab58",
-  "94bfa562",
-  "e6285891",
-  "001932d8",
-  "249392df"
+  "6572ab58"
  ],
- "stand": "2026-12-29T08:57:29+00:00"
+ "stand": "2026-12-29T09:54:18+00:00"
 }
