@@ -1,6 +1,20 @@
 {
  "ereignisse": [
   {
+   "id": "e39d2f6c83ca",
+   "zeit": "2026-12-29T21:08:46+00:00",
+   "quellen": [
+    {
+     "name": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    }
+   ],
+   "titel": "Hacker stehlen Quellcode von Googles KI-Modell Gemini",
+   "was": "Bei einem Cyberangriff wurden Quellcodes von zwei führenden Gemini-KI-Modellen von Google entwendet. Der Angreifer nutzte dafür Zugangsdaten eines Mitarbeiters aus einer Testumgebung.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "9cc1a6013c4f",
    "zeit": "2026-12-29T15:53:32+00:00",
    "quellen": [
@@ -219,21 +233,29 @@
  ],
  "fehler": "",
  "gesehen": [
+  "7b9bc3e3",
   "76213799",
+  "869dbddf",
+  "986608bf",
+  "58d000de",
   "fe13eb41",
+  "8314911c",
+  "1425c7ff",
+  "6bcfb33d",
+  "022f188f",
+  "ecbcb05f",
+  "e39d2f6c",
+  "3001ad26",
   "9097b8cb",
   "7928b300",
   "cc1ba02c",
   "d8792230",
-  "869dbddf",
   "4fe45aa3",
   "8d6fadba",
-  "1425c7ff",
   "861c9b90",
   "f76e93c3",
   "ef9c5084",
   "2fab961a",
-  "8314911c",
   "4ad6079c",
   "ff3fec45",
   "6e3cf9ac",
@@ -259,19 +281,13 @@
   "0302ef22",
   "2146d6f7",
   "f81ceaf7",
-  "ecbcb05f",
   "5e1c0e5d",
   "b2f386e0",
   "a66a5a6d",
   "2a081269",
   "7200abb8",
-  "022f188f",
   "2d763a32",
-  "38c57118",
-  "f878df04",
-  "9cc1a601",
-  "e0a6c5e9",
-  "a002408d"
+  "38c57118"
  ],
- "stand": "2026-12-29T21:08:55+00:00"
+ "stand": "2026-12-29T21:58:30+00:00"
 }
