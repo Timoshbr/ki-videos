@@ -19,6 +19,28 @@
    "bitcoin": "gering"
   },
   {
+   "id": "249392dfe4d1",
+   "zeit": "2026-12-29T03:20:50+00:00",
+   "quellen": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss"
+    },
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-vermisste-bergung-100.html"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+    }
+   ],
+   "titel": "Hauseinsturz in Leverkusen",
+   "was": "Nach einem Hauseinsturz und einer Explosion in Leverkusen suchen Einsatzkräfte fieberhaft nach mehreren Vermissten; es gibt Tote und Verletzte.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "a1b2aafd2644",
    "zeit": "2026-12-29T01:54:56+00:00",
    "quellen": [
@@ -55,10 +77,10 @@
      "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html"
     }
    ],
-   "titel": "US-Luftangriffe auf Kuba lösen weltweite Proteste und UN-Sondersitzung aus",
-   "was": "Nach US-Militärschlägen gegen Kuba hat der UN-Sicherheitsrat eine Dringlichkeitssitzung anberaumt. Zahlreiche Staaten verurteilen die Angriffe als Völkerrechtsbruch, während US-Präsident Trump mit weiteren Aktionen droht.",
+   "titel": "US-Luftangriffe auf Kuba und internationale Reaktionen",
+   "was": "Nach US-Luftangriffen auf Kuba droht US-Präsident Trump mit weiteren Schlägen, während weltweit Proteste und Sondersitzungen der UN stattfinden.",
    "stufe": 5,
-   "bitcoin": "mittel"
+   "bitcoin": "hoch"
   },
   {
    "id": "ee6e8e564679",
@@ -87,24 +109,6 @@
    "was": "Bei einem Angriff mutmaßlich islamistischer Terroristen auf eine Kirche im Norden Mosambiks sind mindestens 34 Christen ermordet worden.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "95e76b943686",
-   "zeit": "2026-12-28T08:24:49+00:00",
-   "quellen": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss"
-    }
-   ],
-   "titel": "Tödliche Schießerei in Sikh-Tempel in Kalifornien",
-   "was": "Bei einer Schießerei in einem Sikh-Tempel in French Camp wurde ein Mann getötet und fünf weitere Personen verletzt. Die Polizei nahm einen Verdächtigen fest und spricht von einer isolierten Tat.",
-   "stufe": 3,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -122,12 +126,18 @@
  ],
  "fehler": "",
  "gesehen": [
-  "82237cc9",
   "fe13eb41",
-  "1425c7ff",
+  "e0a6c5e9",
+  "978f6012",
   "8d6fadba",
-  "4a3b4281",
+  "f7240dfc",
   "ef9c5084",
+  "d900bc02",
+  "1425c7ff",
+  "8904df59",
+  "aefb796c",
+  "82237cc9",
+  "4a3b4281",
   "cc1ba02c",
   "7beb6756",
   "fc9b4eda",
@@ -149,7 +159,6 @@
   "d06b94d9",
   "f5fd2890",
   "c1a840c4",
-  "e0a6c5e9",
   "31385e97",
   "e1292da0",
   "0837c78a",
@@ -158,14 +167,7 @@
   "94bfa562",
   "e6285891",
   "001932d8",
-  "249392df",
-  "7817a304",
-  "c48555d9",
-  "978f6012",
-  "30e452d2",
-  "71c09a7b",
-  "404e1b89",
-  "a1b2aafd"
+  "249392df"
  ],
- "stand": "2026-12-29T07:53:50+00:00"
+ "stand": "2026-12-29T08:57:29+00:00"
 }
