@@ -93,10 +93,14 @@
     {
      "name": "UN News",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169085"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "US-Militärangriff auf Kuba löst internationale Krise aus",
-   "was": "Die USA haben einen Militärschlag gegen eine Schiffswerft in Havanna durchgeführt, was weltweit auf heftige Kritik und eine UN-Notfallsitzung stößt. Experten und Politiker bezweifeln die Rechtmäßigkeit sowie die Begründung der USA bezüglich einer angeblichen Drohnenbedrohung.",
+   "titel": "Internationale Krise nach US-Militärschlägen gegen Kuba",
+   "was": "Die USA haben Militäreinrichtungen in Kuba angegriffen, was weltweit auf heftige Kritik und Notfallsitzungen im UN-Sicherheitsrat stößt. Während die USA den Angriff als Reaktion auf eine angebliche Bedrohung durch Drohnen und Raketen verteidigen, verurteilen Verbündete und internationale Gremien den Einsatz als Verstoß gegen das Völkerrecht.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -211,16 +215,26 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
-  "2fab961a",
-  "76213799",
-  "fe13eb41",
+  "1425c7ff",
   "869dbddf",
+  "861c9b90",
+  "f76e93c3",
+  "ef9c5084",
+  "fe13eb41",
+  "7928b300",
+  "2fab961a",
+  "8314911c",
+  "4ad6079c",
+  "ff3fec45",
+  "6e3cf9ac",
+  "8a10b022",
+  "76213799",
   "95e4be42",
+  "10ff6bbb",
   "f7240dfc",
   "2719ee25",
   "8d6fadba",
@@ -229,7 +243,6 @@
   "8bdaec89",
   "210fffd7",
   "4bd7ddb8",
-  "1425c7ff",
   "8e949005",
   "88ae6a77",
   "69edb6f1",
@@ -247,17 +260,13 @@
   "b2f386e0",
   "a66a5a6d",
   "2a081269",
-  "ef9c5084",
   "7200abb8",
-  "8314911c",
-  "84e70423",
   "022f188f",
   "2d763a32",
   "38c57118",
   "f878df04",
   "9cc1a601",
   "e0a6c5e9",
-  "a5f703ec",
   "a002408d",
   "3311ca18",
   "06557014",
@@ -266,13 +275,7 @@
   "0d107a9c",
   "994c8ac9",
   "4cad6c41",
-  "c72e6f27",
-  "9306f4d6",
-  "61b7ae64",
-  "627e22a6",
-  "31385e97",
-  "8904df59",
-  "d46aa09e"
+  "c72e6f27"
  ],
- "stand": "2026-12-29T19:22:53+00:00"
+ "stand": "2026-12-29T20:20:15+00:00"
 }
