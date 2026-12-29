@@ -55,10 +55,10 @@
      "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
     }
    ],
-   "titel": "UN-Notfallsitzung und weltweite Kritik nach US-Militärschlag gegen Kuba",
-   "was": "Nach den US-Luftangriffen auf ein Marineschiffswerft in Havanna plant der UN-Sicherheitsrat eine Dringlichkeitssitzung. Mehrere Staaten kritisieren den Militärschlag scharf, während US-Präsident Trump den Einsatz verteidigt.",
+   "titel": "Internationale Kritik und UN-Notfallsitzung nach US-Angriffen auf Kuba",
+   "was": "Nach den US-Luftangriffen auf Havanna wächst die internationale Kritik. Der UN-Sicherheitsrat kommt zu einer Notfallsitzung zusammen, während sich auch Verbündete wie Großbritannien von dem Militärschlag distanzieren.",
    "stufe": 5,
-   "bitcoin": "hoch"
+   "bitcoin": "mittel"
   },
   {
    "id": "001932d87db1",
@@ -171,25 +171,30 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "ef9c5084",
+  "1425c7ff",
+  "869dbddf",
+  "3311ca18",
+  "e0a6c5e9",
+  "06557014",
+  "f7240dfc",
+  "961eeb7b",
+  "5986b808",
+  "0d107a9c",
+  "994c8ac9",
   "c72e6f27",
   "8d6fadba",
   "384c511a",
-  "869dbddf",
   "9306f4d6",
   "61b7ae64",
   "627e22a6",
   "31385e97",
-  "ef9c5084",
   "84b852a9",
   "8904df59",
-  "fe13eb41",
-  "1425c7ff",
-  "0d107a9c",
   "d46aa09e",
   "978f6012",
   "1e0611ec",
@@ -201,7 +206,6 @@
   "c1a840c4",
   "61fe757c",
   "9e5d006a",
-  "f7240dfc",
   "fe1d756f",
   "f8fcc9b5",
   "7ac43125",
@@ -224,7 +228,6 @@
   "7a0ae93d",
   "59e17193",
   "9cfe0189",
-  "e0a6c5e9",
   "022f188f",
   "ed7980a9",
   "cee4b7b1",
@@ -232,11 +235,7 @@
   "477cfe4e",
   "1bf8de2a",
   "5a3d06ae",
-  "99daf304",
-  "206b8fc0",
-  "5747bf14",
-  "f10d3058",
-  "94bfa562"
+  "99daf304"
  ],
- "stand": "2026-12-29T14:32:53+00:00"
+ "stand": "2026-12-29T15:27:41+00:00"
 }
