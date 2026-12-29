@@ -1,6 +1,20 @@
 {
  "ereignisse": [
   {
+   "id": "ee6e8e564679",
+   "zeit": "2026-12-29T00:38:49+00:00",
+   "quellen": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks"
+    }
+   ],
+   "titel": "Sudan erklärt Äthiopien nach Grenzangriffen zum Aggressorstaat",
+   "was": "Der Sudan wirft dem Nachbarland Äthiopien vor, grenzüberschreitende Angriffe der RSF-Miliz zuzulassen. Die Regierung in Khartum hat Äthiopien zum Aggressorstaat erklärt und ihren Botschafter zurückgerufen.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "c827b4b5fc58",
    "zeit": "2026-12-28T09:14:03+00:00",
    "quellen": [
@@ -77,8 +91,8 @@
      "link": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "US-Militärschläge gegen Kuba: Trump droht mit weiteren Schritten",
-   "was": "Nach den US-Angriffen auf militärische Ziele in Kuba hat Donald Trump weitere Aktionen nicht ausgeschlossen, während der Angriff international Kritik und Proteste auslöst. Kubas Staatsführung schwor die Bevölkerung auf Widerstand ein, betonte jedoch, die USA nicht militärisch anzugreifen.",
+   "titel": "US-Militärschläge gegen Kuba lösen internationale Krise aus",
+   "was": "Nach den US-Angriffen auf militärische Ziele in Kuba droht US-Präsident Trump mit weiteren Schritten. Der UN-Sicherheitsrat beruft eine Sondersitzung ein, während international scharfe Kritik geübt wird und Proteste ausbrechen.",
    "stufe": 5,
    "bitcoin": "mittel"
   },
@@ -111,10 +125,27 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "c48555d9",
+  "8d6fadba",
+  "978f6012",
+  "ef9c5084",
+  "30e452d2",
+  "71c09a7b",
+  "404e1b89",
+  "a1b2aafd",
+  "38ab83c8",
+  "50cbe062",
+  "94bfa562",
+  "a3c8aaea",
+  "cdb3c2f5",
+  "6bb903c4",
+  "351fff84",
+  "ee6e8e56",
   "95e76b94",
   "e6285891",
   "d0bb4917",
@@ -124,7 +155,6 @@
   "d0cc51a5",
   "4dfa1fc0",
   "2194f0e0",
-  "978f6012",
   "d0e78ed7",
   "da8dd8ec",
   "8314911c",
@@ -135,30 +165,12 @@
   "98730c07",
   "f8871035",
   "a53a8f53",
-  "ef9c5084",
   "b1ad0dcd",
   "063b5a31",
   "6bcfb33d",
   "1425c7ff",
   "37896b76",
-  "30e452d2",
-  "351fff84",
-  "c79bb0a9",
-  "5dead9e9",
-  "b7fb50d7",
-  "0918727d",
-  "0c4f98ab",
-  "76127b90",
-  "716fb665",
-  "317fe3b1",
-  "6f4156fd",
-  "c283edf0",
-  "26575ccf",
-  "29aa499d",
-  "5a874ff2",
-  "153e53c0",
-  "c7706217",
-  "ceadba19"
+  "c79bb0a9"
  ],
- "stand": "2026-12-29T00:40:45+00:00"
+ "stand": "2026-12-29T02:59:59+00:00"
 }
