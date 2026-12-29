@@ -113,10 +113,10 @@
      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Internationale Krise nach US-Militärschlägen gegen Kuba",
-   "was": "Die USA haben Militäreinrichtungen in Kuba angegriffen, was weltweit auf heftige Kritik und Notfallsitzungen im UN-Sicherheitsrat stößt. Während die USA den Angriff als Reaktion auf eine angebliche Bedrohung durch Drohnen und Raketen verteidigen, verurteilen Verbündete und internationale Gremien den Einsatz als Verstoß gegen das Völkerrecht.",
+   "titel": "UN-Sicherheitsrat verurteilt US-Angriffe auf Kuba als Völkerrechtsbruch",
+   "was": "In einer Dringlichkeitssitzung des UN-Sicherheitsrats haben UN-Generalsekretär Guterres sowie zahlreiche Staaten die US-Militärschläge gegen Kuba scharf als Bruch des Völkerrechts verurteilt. Die USA wiesen die Vorwürfe zurück und verteidigten ihren Angriff, gerieten diplomatisch jedoch weitgehend in die Isolation.",
    "stufe": 5,
-   "bitcoin": "hoch"
+   "bitcoin": "mittel"
   },
   {
    "id": "001932d87db1",
@@ -229,16 +229,22 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "869dbddf",
+  "2ae44ccb",
+  "fe13eb41",
+  "4bd7ddb8",
+  "ef9c5084",
+  "bf12c15f",
+  "8d6fadba",
   "7b9bc3e3",
   "76213799",
-  "869dbddf",
   "986608bf",
   "58d000de",
-  "fe13eb41",
   "8314911c",
   "1425c7ff",
   "6bcfb33d",
@@ -251,10 +257,8 @@
   "cc1ba02c",
   "d8792230",
   "4fe45aa3",
-  "8d6fadba",
   "861c9b90",
   "f76e93c3",
-  "ef9c5084",
   "2fab961a",
   "4ad6079c",
   "ff3fec45",
@@ -269,7 +273,6 @@
   "5cda09e8",
   "8bdaec89",
   "210fffd7",
-  "4bd7ddb8",
   "8e949005",
   "88ae6a77",
   "69edb6f1",
@@ -284,10 +287,7 @@
   "5e1c0e5d",
   "b2f386e0",
   "a66a5a6d",
-  "2a081269",
-  "7200abb8",
-  "2d763a32",
-  "38c57118"
+  "2a081269"
  ],
- "stand": "2026-12-29T21:58:30+00:00"
+ "stand": "2026-12-29T22:39:02+00:00"
 }
