@@ -13,8 +13,8 @@
      "link": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-putin-stubb-ukraine-krieg-100.html"
     }
    ],
-   "titel": "Putin entschuldigt sich für Raketeneintritt in Finnland",
-   "was": "Der russische Präsident Wladimir Putin hat offiziell bestätigt, dass eine russische Rakete in den finnischen Luftraum eingedrungen ist, und dies als technischen Defekt bezeichnet.",
+   "titel": "Russische Rakete dringt in finnischen Luftraum ein",
+   "was": "Der russische Präsident Putin hat bestätigt, dass in der vergangenen Woche eine russische Rakete in den finnischen Luftraum eingedrungen ist, und sich dafür entschuldigt. Grund sei ein technischer Defekt gewesen.",
    "stufe": 4,
    "bitcoin": "mittel"
   },
@@ -53,8 +53,8 @@
      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
     }
    ],
-   "titel": "Hauseinsturz in Leverkusen",
-   "was": "Nach einem Hauseinsturz und einer Explosion in Leverkusen suchen Einsatzkräfte fieberhaft nach mehreren Vermissten; es gibt Tote und Verletzte.",
+   "titel": "Fortdauernde Rettungsarbeiten nach Hauseinsturz in Leverkusen",
+   "was": "Nach einer Explosion und dem Hauseinsturz in Leverkusen suchen Rettungskräfte weiter nach sechs Vermissten. Zwei Tote wurden inzwischen identifiziert.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -99,8 +99,8 @@
      "link": "https://www.npr.org/2026/12/29/nx-s1-6094479/cuba-vows-defiance-after-u-s-military-strikes-on-havana"
     }
    ],
-   "titel": "Internationale Kritik an US-Luftangriffen auf Kuba",
-   "was": "Nach den US-Luftangriffen auf Havanna wächst der internationale Druck auf die Trump-Regierung. Sowohl die EU als auch China verurteilen die Aktion als völkerrechtswidrig, während Kuba Widerstand schwört und die US-Begründung einer direkten Bedrohung als falsch zurückweist.",
+   "titel": "US-Militärschläge gegen Kuba und internationale Reaktionen",
+   "was": "Die USA haben militärische Angriffe auf Kuba durchgeführt, was international scharfe Kritik, Sondersitzungen der UN und weltweite Proteste ausgelöst hat. US-Präsident Trump rechtfertigt den Schlag als Abwehr einer Bedrohung, während Experten und Verbündete Zweifel äußern.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -134,23 +134,28 @@
  ],
  "fehler": "",
  "gesehen": [
-  "ef9c5084",
-  "6c465c57",
-  "477cfe4e",
-  "e8420d68",
-  "1425c7ff",
-  "fe13eb41",
-  "5a3d06ae",
+  "59e17193",
   "8d6fadba",
+  "fe13eb41",
+  "1425c7ff",
+  "9cfe0189",
+  "e0a6c5e9",
+  "022f188f",
+  "4d7b51bb",
+  "ed7980a9",
+  "cee4b7b1",
+  "978f6012",
+  "477cfe4e",
+  "1bf8de2a",
+  "ef9c5084",
+  "5a3d06ae",
   "99daf304",
   "206b8fc0",
   "5747bf14",
   "f10d3058",
   "8904df59",
   "f7240dfc",
-  "978f6012",
   "94bfa562",
-  "e0a6c5e9",
   "d900bc02",
   "1b06de38",
   "aefb796c",
@@ -176,10 +181,7 @@
   "f5fd2890",
   "c1a840c4",
   "31385e97",
-  "e1292da0",
-  "0837c78a",
-  "60751934",
-  "6572ab58"
+  "e1292da0"
  ],
- "stand": "2026-12-29T09:54:18+00:00"
+ "stand": "2026-12-29T10:54:32+00:00"
 }
