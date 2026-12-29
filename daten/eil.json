@@ -109,10 +109,10 @@
      "link": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "Internationale Reaktionen auf US-Militärschläge gegen Kuba",
-   "was": "Nach den US-Angriffen auf Kuba fordert die EU Deeskalation und der UN-Sicherheitsrat beruft eine Dringlichkeitssitzung ein. Kubas Präsident schließt Gespräche unter Zwang aus.",
+   "titel": "US-Militärschläge gegen Kuba und internationale Reaktionen",
+   "was": "Nach den US-Militärschlägen gegen Kuba droht US-Präsident Trump mit weiteren Schritten, während Kubas Führung und die internationale Gemeinschaft reagieren und der UN-Sicherheitsrat zu einer Dringlichkeitssitzung zusammenkommt.",
    "stufe": 5,
-   "bitcoin": "mittel"
+   "bitcoin": "hoch"
   },
   {
    "id": "ef5d97b5a144",
@@ -143,39 +143,47 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "8d6fadba",
+  "2aae9e3f",
+  "7ac43125",
+  "1425c7ff",
+  "46f4613a",
+  "f43f9cb4",
+  "32f1cdbe",
+  "28a1ab1f",
+  "d06b94d9",
+  "ef9c5084",
+  "f5fd2890",
+  "c1a840c4",
+  "e0a6c5e9",
+  "31385e97",
+  "e1292da0",
   "0837c78a",
   "60751934",
-  "c1a840c4",
   "94bfa562",
   "e6285891",
   "001932d8",
-  "1425c7ff",
   "249392df",
-  "8d6fadba",
+  "7817a304",
   "c48555d9",
   "978f6012",
   "30e452d2",
   "71c09a7b",
-  "ef9c5084",
   "404e1b89",
   "a1b2aafd",
   "38ab83c8",
+  "c4793b05",
   "50cbe062",
+  "82f150fb",
   "cdb3c2f5",
   "6bb903c4",
   "351fff84",
   "ee6e8e56",
-  "95e76b94",
-  "d0bb4917",
-  "f2806cd9",
-  "1517aff2",
-  "8a24f0f7",
-  "d0cc51a5"
+  "95e76b94"
  ],
- "stand": "2026-12-29T05:01:24+00:00"
+ "stand": "2026-12-29T06:28:53+00:00"
 }
