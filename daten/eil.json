@@ -9,8 +9,22 @@
      "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Flugzeugabsturz in Nigeria fordert vier Todesopfer",
-   "was": "Ein Flugzeug ist nahe einem nigerianischen Flughafen abgestürzt, wobei vier Menschen, darunter ein ukrainischer Pilot, ums Leben kamen. Ein Insasse überlebte.",
+   "titel": "Vier Tote bei Flugzeugabsturz nahe nigerianischem Flughafen",
+   "was": "Ein Flugzeug ist nahe einem Flughafen in Nigeria abgestürzt, wobei vier Menschen ums Leben kamen und eine Person überlebte.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
+   "id": "b8e522e5589e",
+   "zeit": "2026-12-29T13:01:13+00:00",
+   "quellen": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss"
+    }
+   ],
+   "titel": "Vier Soldaten sterben durch Lawine in Kaschmir",
+   "was": "Vier indische Soldaten kamen bei einem Lawinenunglück im Distrikt Kupwara ums Leben, während sie im Einsatz waren.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -53,12 +67,16 @@
     {
      "name": "CNBC",
      "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+    },
+    {
+     "name": "UN News",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169085"
     }
    ],
-   "titel": "Internationale Kritik und UN-Notfallsitzung nach US-Angriffen auf Kuba",
-   "was": "Nach den US-Luftangriffen auf Havanna wächst die internationale Kritik. Der UN-Sicherheitsrat kommt zu einer Notfallsitzung zusammen, während sich auch Verbündete wie Großbritannien von dem Militärschlag distanzieren.",
+   "titel": "US-Militärangriff auf Kuba löst internationale Krise aus",
+   "was": "Die USA haben einen Militärschlag gegen eine Schiffswerft in Havanna durchgeführt, was weltweit auf heftige Kritik und eine UN-Notfallsitzung stößt. Experten und Politiker bezweifeln die Rechtmäßigkeit sowie die Begründung der USA bezüglich einer angeblichen Drohnenbedrohung.",
    "stufe": 5,
-   "bitcoin": "mittel"
+   "bitcoin": "hoch"
   },
   {
    "id": "001932d87db1",
@@ -95,8 +113,8 @@
      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
     }
    ],
-   "titel": "Fortdauernde Rettungsarbeiten nach Hauseinsturz in Leverkusen",
-   "was": "Nach einer Explosion und dem Hauseinsturz in Leverkusen suchen Rettungskräfte weiter nach sechs Vermissten. Zwei Tote wurden inzwischen identifiziert.",
+   "titel": "Hauseinsturz und tödliche Explosionen in Deutschland",
+   "was": "Nach einer Hausexplosion in Jülich wurde ein Toter geborgen; parallel dauern die Ermittlungen und Rettungsarbeiten nach einer Explosion in einem Mehrfamilienhaus in Leverkusen an.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -171,29 +189,37 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
-  "ef9c5084",
-  "1425c7ff",
+  "022f188f",
   "869dbddf",
-  "3311ca18",
+  "2d763a32",
+  "38c57118",
+  "f878df04",
+  "ef9c5084",
+  "8d6fadba",
+  "9cc1a601",
   "e0a6c5e9",
+  "a5f703ec",
+  "a002408d",
+  "1425c7ff",
+  "3311ca18",
   "06557014",
   "f7240dfc",
   "961eeb7b",
   "5986b808",
   "0d107a9c",
   "994c8ac9",
+  "4cad6c41",
   "c72e6f27",
-  "8d6fadba",
   "384c511a",
   "9306f4d6",
   "61b7ae64",
   "627e22a6",
   "31385e97",
-  "84b852a9",
   "8904df59",
   "d46aa09e",
   "978f6012",
@@ -209,6 +235,7 @@
   "fe1d756f",
   "f8fcc9b5",
   "7ac43125",
+  "2af467eb",
   "8a61a8ed",
   "6b3dfcc9",
   "9fcac556",
@@ -226,16 +253,7 @@
   "aab53d1e",
   "ae69b629",
   "7a0ae93d",
-  "59e17193",
-  "9cfe0189",
-  "022f188f",
-  "ed7980a9",
-  "cee4b7b1",
-  "6c465c57",
-  "477cfe4e",
-  "1bf8de2a",
-  "5a3d06ae",
-  "99daf304"
+  "59e17193"
  ],
- "stand": "2026-12-29T15:27:41+00:00"
+ "stand": "2026-12-29T16:25:35+00:00"
 }
