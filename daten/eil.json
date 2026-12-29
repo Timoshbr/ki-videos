@@ -11,12 +11,16 @@
     {
      "name": "ZDFheute",
      "link": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-putin-stubb-ukraine-krieg-100.html"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland"
     }
    ],
-   "titel": "Russische Rakete dringt in finnischen Luftraum ein",
-   "was": "Der russische Präsident Putin hat bestätigt, dass in der vergangenen Woche eine russische Rakete in den finnischen Luftraum eingedrungen ist, und sich dafür entschuldigt. Grund sei ein technischer Defekt gewesen.",
+   "titel": "Putin entschuldigt sich für Raketen-Vorfall in Finnland",
+   "was": "Russlands Präsident Wladimir Putin hat die Verantwortung für das Eindringen einer russischen Rakete in den finnischen Luftraum übernommen und sich entschuldigt. Er begründete den Vorfall mit einem technischen Defekt.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "001932d87db1",
@@ -134,10 +138,25 @@
  ],
  "fehler": "",
  "gesehen": [
-  "59e17193",
   "8d6fadba",
-  "fe13eb41",
+  "594453fe",
   "1425c7ff",
+  "28fdc76c",
+  "ae415d24",
+  "e6f4fb83",
+  "fe13eb41",
+  "869dbddf",
+  "210f2c33",
+  "604172a0",
+  "986f27a2",
+  "0d390dbc",
+  "ef9c5084",
+  "ef89f8b6",
+  "aab53d1e",
+  "ae69b629",
+  "fe1d756f",
+  "7a0ae93d",
+  "59e17193",
   "9cfe0189",
   "e0a6c5e9",
   "022f188f",
@@ -145,9 +164,9 @@
   "ed7980a9",
   "cee4b7b1",
   "978f6012",
+  "6c465c57",
   "477cfe4e",
   "1bf8de2a",
-  "ef9c5084",
   "5a3d06ae",
   "99daf304",
   "206b8fc0",
@@ -173,15 +192,8 @@
   "8deae5b7",
   "2aae9e3f",
   "7ac43125",
-  "46f4613a",
   "2129998b",
-  "f43f9cb4",
-  "32f1cdbe",
-  "d06b94d9",
-  "f5fd2890",
-  "c1a840c4",
-  "31385e97",
-  "e1292da0"
+  "f43f9cb4"
  ],
- "stand": "2026-12-29T10:54:32+00:00"
+ "stand": "2026-12-29T11:48:03+00:00"
 }
