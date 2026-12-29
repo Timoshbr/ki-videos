@@ -1,6 +1,28 @@
 {
  "ereignisse": [
   {
+   "id": "9cc1a6013c4f",
+   "zeit": "2026-12-29T15:53:32+00:00",
+   "quellen": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html"
+    }
+   ],
+   "titel": "Russische Rakete über Finnland abgeschossen – Putin entschuldigt sich",
+   "was": "Finnland hat eine russische Rakete über seinem Luftraum abgeschossen. Der russische Präsident Wladimir Putin entschuldigte sich in einer seltenen Geste überraschend für den Vorfall.",
+   "stufe": 4,
+   "bitcoin": "mittel"
+  },
+  {
    "id": "8904df593fad",
    "zeit": "2026-12-29T13:52:30+00:00",
    "quellen": [
@@ -189,32 +211,43 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "2fab961a",
+  "76213799",
   "fe13eb41",
-  "69edb6f1",
   "869dbddf",
+  "95e4be42",
+  "f7240dfc",
+  "2719ee25",
+  "8d6fadba",
+  "31b7bb63",
+  "5cda09e8",
+  "8bdaec89",
+  "210fffd7",
+  "4bd7ddb8",
+  "1425c7ff",
+  "8e949005",
+  "88ae6a77",
+  "69edb6f1",
   "cfcee263",
   "cc1ba02c",
-  "8d6fadba",
   "2f7cddca",
   "f87369e0",
-  "1425c7ff",
-  "ef9c5084",
   "d3415a33",
-  "4bd7ddb8",
   "83bfadf8",
   "0302ef22",
   "2146d6f7",
-  "8e949005",
   "f81ceaf7",
   "ecbcb05f",
   "5e1c0e5d",
   "b2f386e0",
   "a66a5a6d",
   "2a081269",
+  "ef9c5084",
   "7200abb8",
   "8314911c",
   "84e70423",
@@ -228,29 +261,18 @@
   "a002408d",
   "3311ca18",
   "06557014",
-  "f7240dfc",
   "961eeb7b",
   "5986b808",
   "0d107a9c",
   "994c8ac9",
   "4cad6c41",
   "c72e6f27",
-  "384c511a",
   "9306f4d6",
   "61b7ae64",
   "627e22a6",
   "31385e97",
   "8904df59",
-  "d46aa09e",
-  "978f6012",
-  "1e0611ec",
-  "d97a6a4e",
-  "b8e522e5",
-  "afc0f6a1",
-  "87da095b",
-  "c1a840c4",
-  "61fe757c",
-  "9e5d006a"
+  "d46aa09e"
  ],
- "stand": "2026-12-29T18:17:52+00:00"
+ "stand": "2026-12-29T19:22:53+00:00"
 }
