@@ -19,6 +19,48 @@
    "bitcoin": "gering"
   },
   {
+   "id": "a1b2aafd2644",
+   "zeit": "2026-12-29T01:54:56+00:00",
+   "quellen": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba"
+    },
+    {
+     "name": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
+    },
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/briefing/usa-kuba-rubio-trump-zdfheute-update-100.html"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html"
+    }
+   ],
+   "titel": "US-Luftangriffe auf Kuba lösen weltweite Proteste und UN-Sondersitzung aus",
+   "was": "Nach US-Militärschlägen gegen Kuba hat der UN-Sicherheitsrat eine Dringlichkeitssitzung anberaumt. Zahlreiche Staaten verurteilen die Angriffe als Völkerrechtsbruch, während US-Präsident Trump mit weiteren Aktionen droht.",
+   "stufe": 5,
+   "bitcoin": "mittel"
+  },
+  {
    "id": "ee6e8e564679",
    "zeit": "2026-12-29T00:38:49+00:00",
    "quellen": [
@@ -63,74 +105,6 @@
    "was": "Bei einer Schießerei in einem Sikh-Tempel in French Camp wurde ein Mann getötet und fünf weitere Personen verletzt. Die Polizei nahm einen Verdächtigen fest und spricht von einer isolierten Tat.",
    "stufe": 3,
    "bitcoin": "gering"
-  },
-  {
-   "id": "c668deaba0e0",
-   "zeit": "2026-12-28T07:14:26+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
-    },
-    {
-     "name": "ZDFheute",
-     "link": "https://www.zdfheute.de/politik/ausland/trump-us-militaer-kuba-angegriffen-100.html"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration"
-    },
-    {
-     "name": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
-    },
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "NPR",
-     "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
-    },
-    {
-     "name": "Deutsche Welle",
-     "link": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf"
-    }
-   ],
-   "titel": "US-Militärschläge gegen Kuba und internationale Reaktionen",
-   "was": "Nach den US-Militärschlägen gegen Kuba droht US-Präsident Trump mit weiteren Schritten, während Kubas Führung und die internationale Gemeinschaft reagieren und der UN-Sicherheitsrat zu einer Dringlichkeitssitzung zusammenkommt.",
-   "stufe": 5,
-   "bitcoin": "hoch"
-  },
-  {
-   "id": "ef5d97b5a144",
-   "zeit": "2026-12-28T06:48:00+00:00",
-   "quellen": [
-    {
-     "name": "ZDFheute",
-     "link": "https://www.zdfheute.de/video/leverkusen-hauseinsturz-video-102.html"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
-    }
-   ],
-   "titel": "Hauseinsturz in Leverkusen: Ermittler prüfen Vorsatz",
-   "was": "Nach der Explosion und dem Einsturz eines Mehrfamilienhauses mit mindestens zwei Toten in Leverkusen gehen die Ermittler Hinweisen auf Vorsatz oder Fahrlässigkeit nach.",
-   "stufe": 3,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -143,20 +117,36 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "82237cc9",
+  "fe13eb41",
+  "1425c7ff",
   "8d6fadba",
+  "4a3b4281",
+  "ef9c5084",
+  "cc1ba02c",
+  "7beb6756",
+  "fc9b4eda",
+  "31b3332d",
+  "35a15b7f",
+  "f10d3058",
+  "b5d7bd5d",
+  "5fdac20e",
+  "8314911c",
+  "6bcfb33d",
+  "8deae5b7",
   "2aae9e3f",
   "7ac43125",
-  "1425c7ff",
   "46f4613a",
+  "2129998b",
   "f43f9cb4",
   "32f1cdbe",
   "28a1ab1f",
   "d06b94d9",
-  "ef9c5084",
   "f5fd2890",
   "c1a840c4",
   "e0a6c5e9",
@@ -164,6 +154,7 @@
   "e1292da0",
   "0837c78a",
   "60751934",
+  "6572ab58",
   "94bfa562",
   "e6285891",
   "001932d8",
@@ -174,16 +165,7 @@
   "30e452d2",
   "71c09a7b",
   "404e1b89",
-  "a1b2aafd",
-  "38ab83c8",
-  "c4793b05",
-  "50cbe062",
-  "82f150fb",
-  "cdb3c2f5",
-  "6bb903c4",
-  "351fff84",
-  "ee6e8e56",
-  "95e76b94"
+  "a1b2aafd"
  ],
- "stand": "2026-12-29T06:28:53+00:00"
+ "stand": "2026-12-29T07:53:50+00:00"
 }
