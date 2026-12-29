@@ -27,8 +27,8 @@
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss"
     }
    ],
-   "titel": "Schießerei in Sikh-Tempel in Kalifornien",
-   "was": "Bei einer Schießerei in einem Sikh-Tempel im kalifornischen San Joaquin County wurden mindestens sechs Menschen verletzt.",
+   "titel": "Tödliche Schießerei in Sikh-Tempel in Kalifornien",
+   "was": "Bei einer Schießerei in einem Sikh-Tempel in French Camp wurde ein Mann getötet und fünf weitere Personen verletzt. Die Polizei nahm einen Verdächtigen fest und spricht von einer isolierten Tat.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -77,8 +77,8 @@
      "link": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "Kuba bricht nach US-Militärschlag diplomatische Beziehungen ab",
-   "was": "Nach den US-Angriffen auf militärische Anlagen in Havanna hat Kuba die diplomatischen Beziehungen zu den USA abgebrochen. Während US-Präsident Trump weitere Schritte nicht ausschließt, demonstrieren weltweit Menschen gegen den Angriff, während Exil-Kubaner in Miami den Schlag feiern.",
+   "titel": "US-Militärschläge gegen Kuba: Trump droht mit weiteren Schritten",
+   "was": "Nach den US-Angriffen auf militärische Ziele in Kuba hat Donald Trump weitere Aktionen nicht ausgeschlossen, während der Angriff international Kritik und Proteste auslöst. Kubas Staatsführung schwor die Bevölkerung auf Widerstand ein, betonte jedoch, die USA nicht militärisch anzugreifen.",
    "stufe": 5,
    "bitcoin": "mittel"
   },
@@ -95,8 +95,8 @@
      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
     }
    ],
-   "titel": "Tödliche Explosion und Hauseinsturz in Leverkusen",
-   "was": "Nach einer Explosion in einem Mehrfamilienhaus in Leverkusen ist das Gebäude eingestürzt; es wurden Tote und Verletzte geborgen, die Ursache ist Gegenstand polizeilicher Ermittlungen.",
+   "titel": "Hauseinsturz in Leverkusen: Ermittler prüfen Vorsatz",
+   "was": "Nach der Explosion und dem Einsturz eines Mehrfamilienhauses mit mindestens zwei Toten in Leverkusen gehen die Ermittler Hinweisen auf Vorsatz oder Fahrlässigkeit nach.",
    "stufe": 3,
    "bitcoin": "gering"
   }
@@ -111,11 +111,16 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "95e76b94",
+  "e6285891",
+  "d0bb4917",
+  "f2806cd9",
+  "1517aff2",
+  "8a24f0f7",
   "d0cc51a5",
   "4dfa1fc0",
   "2194f0e0",
@@ -123,7 +128,6 @@
   "d0e78ed7",
   "da8dd8ec",
   "8314911c",
-  "95e76b94",
   "8a2522d3",
   "4a3b4281",
   "221a1d99",
@@ -152,15 +156,9 @@
   "26575ccf",
   "29aa499d",
   "5a874ff2",
-  "8a24f0f7",
   "153e53c0",
   "c7706217",
-  "ceadba19",
-  "d88a3b77",
-  "a5f0f54d",
-  "6b367bf1",
-  "9fa89a5e",
-  "aeb0f71b"
+  "ceadba19"
  ],
- "stand": "2026-12-28T23:43:06+00:00"
+ "stand": "2026-12-29T00:40:45+00:00"
 }
