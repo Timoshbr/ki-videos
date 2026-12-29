@@ -15,10 +15,14 @@
     {
      "name": "France 24",
      "link": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks"
     }
    ],
-   "titel": "Putin entschuldigt sich für Raketen-Vorfall in Finnland",
-   "was": "Russlands Präsident Wladimir Putin hat die Verantwortung für das Eindringen einer russischen Rakete in den finnischen Luftraum übernommen und sich entschuldigt. Er begründete den Vorfall mit einem technischen Defekt.",
+   "titel": "Putin räumt Verletzung des finnischen Luftraums ein",
+   "was": "Russlands Präsident Wladimir Putin hat das Eindringen einer russischen Rakete in den Luftraum des NATO-Mitglieds Finnland eingeräumt und sich entschuldigt. Er begründete den Vorfall mit einer technischen Fehlfunktion.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -103,10 +107,10 @@
      "link": "https://www.npr.org/2026/12/29/nx-s1-6094479/cuba-vows-defiance-after-u-s-military-strikes-on-havana"
     }
    ],
-   "titel": "US-Militärschläge gegen Kuba und internationale Reaktionen",
-   "was": "Die USA haben militärische Angriffe auf Kuba durchgeführt, was international scharfe Kritik, Sondersitzungen der UN und weltweite Proteste ausgelöst hat. US-Präsident Trump rechtfertigt den Schlag als Abwehr einer Bedrohung, während Experten und Verbündete Zweifel äußern.",
+   "titel": "Internationale Kritik und UN-Notfallsitzung nach US-Angriffen auf Kuba",
+   "was": "Nach den US-Militärschlägen auf Havanna formiert sich internationaler Widerstand und Kritik, unter anderem aus Großbritannien, China und zahlreichen Staaten Lateinamerikas. Der UN-Sicherheitsrat beruft eine Dringlichkeitssitzung ein, während US-Präsident Trump weitere Angriffe nicht ausschließt.",
    "stufe": 5,
-   "bitcoin": "hoch"
+   "bitcoin": "mittel"
   },
   {
    "id": "ee6e8e564679",
@@ -133,16 +137,30 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
-  "1425c7ff",
-  "869dbddf",
+  "fe13eb41",
   "ef9c5084",
+  "8d6fadba",
+  "0d107a9c",
+  "d46aa09e",
+  "84b852a9",
+  "869dbddf",
+  "1425c7ff",
+  "978f6012",
+  "1e0611ec",
+  "8314911c",
+  "d97a6a4e",
+  "b8e522e5",
+  "afc0f6a1",
+  "87da095b",
+  "c1a840c4",
+  "61fe757c",
   "9e5d006a",
   "f7240dfc",
-  "fe13eb41",
   "fe1d756f",
   "f8fcc9b5",
   "7ac43125",
@@ -150,7 +168,6 @@
   "6b3dfcc9",
   "9fcac556",
   "bc5b633f",
-  "8d6fadba",
   "594453fe",
   "28fdc76c",
   "ae415d24",
@@ -168,10 +185,8 @@
   "9cfe0189",
   "e0a6c5e9",
   "022f188f",
-  "4d7b51bb",
   "ed7980a9",
   "cee4b7b1",
-  "978f6012",
   "6c465c57",
   "477cfe4e",
   "1bf8de2a",
@@ -185,12 +200,7 @@
   "d900bc02",
   "1b06de38",
   "aefb796c",
-  "82237cc9",
-  "4a3b4281",
-  "a8511005",
-  "7beb6756",
-  "fc9b4eda",
-  "35a15b7f"
+  "82237cc9"
  ],
- "stand": "2026-12-29T12:34:16+00:00"
+ "stand": "2026-12-29T13:42:33+00:00"
 }
