@@ -9,8 +9,8 @@
      "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
     }
    ],
-   "titel": "Cyberangriffe auf asiatische Banken",
-   "was": "Mehrere asiatische Banken wurden Ziel von Hackerangriffen, bei denen 20 Millionen Dollar unbefugt transferiert wurden.",
+   "titel": "Cyberangriffe auf asiatische Banken führen zu Millionenschaden",
+   "was": "Vier Hackerangriffe auf asiatische Finanzinstitute führten zu unberechtigten Überweisungen von rund 20 Millionen US-Dollar.",
    "stufe": 3,
    "bitcoin": "mittel"
   },
@@ -39,8 +39,8 @@
      "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
     }
    ],
-   "titel": "US-Militärangriff auf Kuba löst internationale Krise aus",
-   "was": "Die USA haben Luftangriffe gegen Ziele in Kuba durchgeführt, was international auf scharfe Kritik stößt und die USA diplomatisch isoliert. Nordkorea reagiert mit Drohungen zur weiteren nuklearen Aufrüstung.",
+   "titel": "US-Angriff auf Kuba löst internationale Reaktionen aus",
+   "was": "Nach den US-Luftangriffen auf Havanna wird das Vorgehen im UN-Sicherheitsrat weitgehend verurteilt. Nordkorea kündigte als Reaktion den Ausbau seines Atomwaffenarsenals an.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -59,12 +59,16 @@
     {
      "name": "Al Jazeera",
      "link": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says"
     }
    ],
-   "titel": "Google bestätigt Diebstahl von KI-Quellcode",
-   "was": "Der Technologiekonzern Google hat bestätigt, dass Hacker vertraulichen Quellcode seiner Gemini-KI-Modelle entwendet haben.",
+   "titel": "Google bestätigt Diebstahl von Quellcode zweier KI-Modelle",
+   "was": "Unbekannte Hacker haben sich Zugriff auf eine Testumgebung von Google verschafft und den Quellcode zweier Gemini-KI-Modelle entwendet.",
    "stufe": 4,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "9cc1a6013c4f",
@@ -127,14 +131,22 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
-  "b8c9694a",
+  "77a3344d",
   "23507351",
-  "46270a47",
   "ef9c5084",
+  "be3edb51",
+  "b8c9694a",
+  "61955536",
+  "5423ff9e",
+  "869dbddf",
+  "3dadd08e",
+  "c0286752",
+  "46270a47",
   "811d79ce",
   "76213799",
   "03f196bc",
@@ -142,7 +154,6 @@
   "8314911c",
   "a90c8a3f",
   "8ee6c0fe",
-  "869dbddf",
   "e26d74fc",
   "f9dcf878",
   "9f37b423",
@@ -153,10 +164,7 @@
   "3f51d565",
   "bf12c15f",
   "478d159f",
-  "4bd7ddb8",
-  "2ae44ccb",
-  "f96bf6af",
-  "8d6fadba"
+  "4bd7ddb8"
  ],
- "stand": "2026-12-30T07:06:38+00:00"
+ "stand": "2026-12-30T08:23:52+00:00"
 }
