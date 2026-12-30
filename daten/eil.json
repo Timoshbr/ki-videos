@@ -13,10 +13,10 @@
      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Google bestätigt Diebstahl von modernem KI-Quellcode",
-   "was": "Google hat bestätigt, dass Angreifer bei einem Cyberangriff über die Weihnachtsfeiertage hochentwickelten KI-Quellcode entwendet haben.",
+   "titel": "Google bestätigt Diebstahl von KI-Quellcode",
+   "was": "Google hat den Diebstahl von hochentwickeltem KI-Quellcode nach einem Cyberangriff eingeräumt.",
    "stufe": 4,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "9cc1a6013c4f",
@@ -137,15 +137,17 @@
  ],
  "fehler": "",
  "gesehen": [
-  "b8c9694a",
-  "ee97f612",
-  "ef9c5084",
-  "9f37b423",
   "8e949005",
+  "ef9c5084",
+  "b8c9694a",
+  "8ee6c0fe",
+  "869dbddf",
+  "e26d74fc",
+  "f9dcf878",
+  "9f37b423",
   "23507351",
   "18205897",
   "d66526ec",
-  "869dbddf",
   "9285ac9e",
   "7b91e580",
   "bf12c15f",
@@ -154,16 +156,10 @@
   "2ae44ccb",
   "f96bf6af",
   "8d6fadba",
-  "7928b300",
   "de10be4d",
-  "e26d74fc",
   "fe13eb41",
   "d6d073d1",
-  "0bc867c4",
-  "b0b69dd3",
-  "2719ee25",
-  "bf9daa73",
-  "d0dcd060"
+  "0bc867c4"
  ],
- "stand": "2026-12-30T04:58:12+00:00"
+ "stand": "2026-12-30T05:55:06+00:00"
 }
