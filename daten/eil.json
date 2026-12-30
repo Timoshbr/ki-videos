@@ -157,52 +157,6 @@
    "was": "Nach einer Hausexplosion in Jülich wurde ein Toter geborgen; parallel dauern die Ermittlungen und Rettungsarbeiten nach einer Explosion in einem Mehrfamilienhaus in Leverkusen an.",
    "stufe": 3,
    "bitcoin": "gering"
-  },
-  {
-   "id": "a1b2aafd2644",
-   "zeit": "2026-12-29T01:54:56+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba"
-    },
-    {
-     "name": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
-    },
-    {
-     "name": "ZDFheute",
-     "link": "https://www.zdfheute.de/briefing/usa-kuba-rubio-trump-zdfheute-update-100.html"
-    },
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html"
-    },
-    {
-     "name": "NPR",
-     "link": "https://www.npr.org/2026/12/29/nx-s1-6094479/cuba-vows-defiance-after-u-s-military-strikes-on-havana"
-    }
-   ],
-   "titel": "Internationale Kritik und UN-Notfallsitzung nach US-Angriffen auf Kuba",
-   "was": "Nach den US-Militärschlägen auf Havanna formiert sich internationaler Widerstand und Kritik, unter anderem aus Großbritannien, China und zahlreichen Staaten Lateinamerikas. Der UN-Sicherheitsrat beruft eine Dringlichkeitssitzung ein, während US-Präsident Trump weitere Angriffe nicht ausschließt.",
-   "stufe": 5,
-   "bitcoin": "mittel"
   }
  ],
  "quellen": [
@@ -220,7 +174,16 @@
  ],
  "fehler": "",
  "gesehen": [
-  "869dbddf",
+  "b8c9694a",
+  "2ae44ccb",
+  "f96bf6af",
+  "8d6fadba",
+  "7928b300",
+  "7b91e580",
+  "8e949005",
+  "de10be4d",
+  "ee97f612",
+  "e26d74fc",
   "fe13eb41",
   "ef9c5084",
   "d6d073d1",
@@ -232,9 +195,7 @@
   "d0dcd060",
   "a3672eaa",
   "994a9d4d",
-  "2ae44ccb",
   "bf12c15f",
-  "8d6fadba",
   "7b9bc3e3",
   "76213799",
   "986608bf",
@@ -247,19 +208,11 @@
   "e39d2f6c",
   "3001ad26",
   "9097b8cb",
-  "7928b300",
   "cc1ba02c",
   "d8792230",
   "4fe45aa3",
   "861c9b90",
-  "f76e93c3",
-  "2fab961a",
-  "4ad6079c",
-  "ff3fec45",
-  "6e3cf9ac",
-  "8a10b022",
-  "95e4be42",
-  "10ff6bbb"
+  "f76e93c3"
  ],
- "stand": "2026-12-30T00:59:14+00:00"
+ "stand": "2026-12-30T02:00:25+00:00"
 }
