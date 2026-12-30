@@ -1,6 +1,20 @@
 {
  "ereignisse": [
   {
+   "id": "027ed96aa7b3",
+   "zeit": "2026-12-30T09:34:05+00:00",
+   "quellen": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port"
+    }
+   ],
+   "titel": "Huthi-Rebellen greifen Tanker und Energieanlagen in Saudi-Arabien an",
+   "was": "Die jemenitischen Huthi-Rebellen haben nach eigenen Angaben Energieanlagen in Saudi-Arabien attackiert. In einem saudi-arabischen Hafen wurde dabei ein Tanker getroffen.",
+   "stufe": 3,
+   "bitcoin": "mittel"
+  },
+  {
    "id": "b8c9694ad563",
    "zeit": "2026-12-30T06:44:16+00:00",
    "quellen": [
@@ -136,14 +150,19 @@
  ],
  "fehler": "",
  "gesehen": [
+  "31960a33",
+  "d6d073d1",
+  "23507351",
+  "278f90c7",
+  "7b91e580",
+  "b619b5f3",
+  "b6f30385",
+  "ef9c5084",
   "203ce997",
   "517e100e",
   "e318ea30",
   "3d270a87",
-  "b619b5f3",
   "4e5e1cc9",
-  "ef9c5084",
-  "23507351",
   "e26d74fc",
   "296892d0",
   "027ed96a",
@@ -153,10 +172,10 @@
   "6e690363",
   "f223ace9",
   "6da24a6d",
-  "58f4be26",
   "77a3344d",
   "be3edb51",
   "b8c9694a",
+  "7928b300",
   "5423ff9e",
   "3dadd08e",
   "c0286752",
@@ -165,8 +184,7 @@
   "03f196bc",
   "6bcfb33d",
   "8314911c",
-  "a90c8a3f",
-  "f9dcf878"
+  "a90c8a3f"
  ],
- "stand": "2026-12-30T10:22:35+00:00"
+ "stand": "2026-12-30T11:19:26+00:00"
 }
