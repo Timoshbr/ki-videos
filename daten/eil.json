@@ -1,6 +1,20 @@
 {
  "ereignisse": [
   {
+   "id": "18877b4eeb80",
+   "zeit": "2026-12-30T15:35:16+00:00",
+   "quellen": [
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "titel": "Tödlicher Angriff auf Christen in Mosambik",
+   "was": "Bei einer neuen Welle von Angriffen im Norden Mosambiks wurden nach Angaben eines örtlichen Bischofs mehr als 30 Christen enthauptet.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "d269b609a337",
    "zeit": "2026-12-30T11:30:30+00:00",
    "quellen": [
@@ -11,10 +25,14 @@
     {
      "name": "Tagesschau",
      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss"
     }
    ],
-   "titel": "Tote nach Haus-Explosion in Leverkusen",
-   "was": "Nach der Explosion eines Mehrfamilienhauses in Leverkusen wurde die letzte vermisste Person tot geborgen, womit die Zahl der Toten auf acht stieg. Die Staatsanwaltschaft ermittelt.",
+   "titel": "Mordermittlungen nach Hauseinsturz in Leverkusen",
+   "was": "Nach dem Einsturz eines Wohnhauses in Leverkusen mit acht Toten ermittelt die Staatsanwaltschaft nun wegen des dringenden Tatverdachts auf achtfachen Mord gegen einen 56-jährigen Bewohner.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -28,7 +46,7 @@
     }
    ],
    "titel": "Bundesanwaltschaft ermittelt wegen mutmaßlichem Anschlagsplan in Südbaden",
-   "was": "Die Bundesanwaltschaft ermittelt zu einem vermuteten Anschlagsplan gegen einen Hersteller von Drohnenbauteilen, hinter dem Behörden Moskau vermuten.",
+   "was": "Die Bundesanwaltschaft hat die Ermittlungen zu einem vereitelten Anschlagsplan gegen einen Hersteller von Drohnenbauteilen übernommen. Hinter dem Plan vermuten die Behörden russische Akteure.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -76,7 +94,7 @@
     }
    ],
    "titel": "Schwere russische Angriffe auf die Ukraine vor Waffenruhe",
-   "was": "Wenige Stunden vor einer geplanten Waffenruhe hat Russland die Ukraine massiv mit über 50 Raketen und 350 Drohnen attackiert. In mindestens neun Regionen sowie der Hauptstadt Kiew fielen Strom und Heizung aus.",
+   "was": "Kurz vor Beginn einer vereinbarten Feuerpause hat Russland die Ukraine erneut massiv mit Raketen und Drohnen attackiert. Dies führte zu schweren Stromausfällen in mehreren Regionen.",
    "stufe": 5,
    "bitcoin": "gering"
   },
@@ -87,10 +105,14 @@
     {
      "name": "France 24",
      "link": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html"
     }
    ],
-   "titel": "Website der französischen Nationalversammlung nach Cyberangriff offline",
-   "was": "Die Online-Präsenz des französischen Parlaments ist infolge eines Cyberangriffs lahmgelegt worden und befindet sich im Wartungsmodus.",
+   "titel": "Welle intensiver Cyberangriffe trifft französische Regierungsdienste",
+   "was": "Eine Serie großangelegter Cyberangriffe hat staatliche Dienste in Frankreich sowie die Website der Nationalversammlung lahmgelegt. Premierminister Lecornu warnte vor dem Einsatz von KI bei den Attacken.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -107,8 +129,8 @@
      "link": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute"
     }
    ],
-   "titel": "Türkei entfernt russisches S-400-Abwehrsystem",
-   "was": "Die Türkei hat die Entfernung des russischen S-400-Raketenabwehrsystems bestätigt, um den langjährigen diplomatischen Konflikt mit den USA beizulegen.",
+   "titel": "Türkei bestätigt Entfernung des russischen S-400-Abwehrsystems",
+   "was": "Die Türkei hat bestätigt, das russische Raketenabwehrsystem S-400 entfernt zu haben, um den langjährigen diplomatischen Streit mit den USA beizulegen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -163,10 +185,10 @@
      "link": "https://www.zdfheute.de/politik/ausland/usa-kuba-angriff-bundesregierung-deutschland-kritik-voelkerrecht-100.html"
     }
    ],
-   "titel": "Internationale Kritik nach US-Angriffen auf Kuba",
-   "was": "Nach den US-Luftangriffen auf militärische Ziele in Kuba wächst die internationale Kritik deutlich. Bundesregierung, UN-Sicherheitsratsmitglieder und der Papst stellen die völkerrechtliche Legitimität des Angriffs infrage.",
+   "titel": "Internationale Kritik und Spannungen nach US-Angriffen auf Kuba",
+   "was": "Nach den US-Militärschlägen auf ein Areal in Havanna wächst die internationale Kritik, während die deutsche Bundesregierung den Angriff als nicht völkerrechtskonform einstuft und Kuba Widerstand ankündigt.",
    "stufe": 5,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "e39d2f6c83ca",
@@ -193,28 +215,6 @@
    "was": "Google hat nach einem Cyberangriff eingeräumt, dass der Quellcode von zwei hochmodernen KI-Modellen gestohlen wurde.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "9cc1a6013c4f",
-   "zeit": "2026-12-29T15:53:32+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html"
-    }
-   ],
-   "titel": "Seltene Entschuldigung Putins nach Raketenüberflug über Finnland",
-   "was": "Nach dem Vorfall mit einer über finnischem Gebiet abgeschossenen russischen Rakete hat sich Russlands Präsident Putin ungewöhnlich förmlich bei Finnland entschuldigt.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -231,21 +231,33 @@
  ],
  "fehler": "",
  "gesehen": [
-  "6d30feb3",
+  "620ed920",
+  "914d7e4e",
+  "6b563946",
+  "7e54d1f9",
+  "afc08a7e",
+  "198499dd",
+  "937c8408",
+  "b619b5f3",
+  "29f7d0f6",
+  "ba1cdd5f",
+  "a1addab6",
+  "b21982bd",
+  "56fee2a7",
+  "1381455c",
+  "91f68c90",
   "88c2726d",
   "23507351",
   "a018bc81",
   "e70b6af2",
   "18205897",
   "18877b4e",
+  "4bf6fb45",
+  "9f3e87d9",
   "6bcfb33d",
-  "b619b5f3",
   "8b4729ca",
-  "7e54d1f9",
   "d05f130a",
-  "47cc0d5c",
   "220a06dd",
-  "a1addab6",
   "d21e994f",
   "d6d073d1",
   "66a425ba",
@@ -255,9 +267,9 @@
   "786eb596",
   "14ce1c4e",
   "0c1fe03d",
+  "e2b38de7",
   "af7437a9",
   "4fb58f23",
-  "afc08a7e",
   "93d1b29f",
   "6221efac",
   "8314911c",
@@ -267,7 +279,6 @@
   "ce9200d9",
   "d85ea1cc",
   "44143347",
-  "56fee2a7",
   "213e1039",
   "29ab55ff",
   "4bd7ddb8",
@@ -283,11 +294,7 @@
   "d269b609",
   "296892d0",
   "31960a33",
-  "278f90c7",
-  "7b91e580",
-  "b6f30385",
-  "517e100e",
-  "4e5e1cc9"
+  "278f90c7"
  ],
- "stand": "2026-12-30T15:52:06+00:00"
+ "stand": "2026-12-30T16:49:46+00:00"
 }
