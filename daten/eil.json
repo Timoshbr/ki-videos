@@ -42,8 +42,8 @@
     }
    ],
    "titel": "Huthi-Rebellen greifen Tanker und Energieanlagen in Saudi-Arabien an",
-   "was": "Die jemenitischen Huthi-Rebellen haben nach eigenen Angaben Energieanlagen in Saudi-Arabien attackiert. In einem saudi-arabischen Hafen wurde dabei ein Tanker getroffen.",
-   "stufe": 3,
+   "was": "Die jemenitischen Huthi-Rebellen haben Energieanlagen im Süden Saudi-Arabiens sowie einen Öltanker im Roten Meer angegriffen.",
+   "stufe": 4,
    "bitcoin": "mittel"
   },
   {
@@ -69,12 +69,16 @@
     {
      "name": "Tagesschau",
      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
     }
    ],
    "titel": "Schwere russische Angriffe auf die Ukraine vor Waffenruhe",
-   "was": "Wenige Stunden vor einer geplanten Waffenruhe hat Russland die Ukraine mit massiven Raketen und Drohnen angegriffen. Dies führte zu landesweiten Strom- und Wasserausfällen sowie zu Toten und Verletzten.",
+   "was": "Wenige Stunden vor einer geplanten Waffenruhe hat Russland die Ukraine massiv mit über 50 Raketen und 350 Drohnen attackiert. In mindestens neun Regionen sowie der Hauptstadt Kiew fielen Strom und Heizung aus.",
    "stufe": 5,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "6da24a6d43e0",
@@ -85,8 +89,8 @@
      "link": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack"
     }
    ],
-   "titel": "Website der französischen Nationalversammlung nach Hackerangriff offline",
-   "was": "Die Internetseite der französischen Nationalversammlung wurde infolge eines nächtlichen Cyberangriffs vorübergehend lahmgelegt.",
+   "titel": "Website der französischen Nationalversammlung nach Cyberangriff offline",
+   "was": "Die Online-Präsenz des französischen Parlaments ist infolge eines Cyberangriffs lahmgelegt worden und befindet sich im Wartungsmodus.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -104,7 +108,7 @@
     }
    ],
    "titel": "Türkei entfernt russisches S-400-Abwehrsystem",
-   "was": "Die Türkei hat den Abtransport des russischen Raketenabwehrsytems S-400 bestätigt, um die Beziehungen zu den USA zu verbessern.",
+   "was": "Die Türkei hat die Entfernung des russischen S-400-Raketenabwehrsystems bestätigt, um den langjährigen diplomatischen Konflikt mit den USA beizulegen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -153,10 +157,14 @@
     {
      "name": "NPR",
      "link": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike"
+    },
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/politik/ausland/usa-kuba-angriff-bundesregierung-deutschland-kritik-voelkerrecht-100.html"
     }
    ],
    "titel": "Internationale Kritik nach US-Angriffen auf Kuba",
-   "was": "US-Präsident Trump hat die Luftangriffe auf Kuba verteidigt und von guten Gesprächen gesprochen, während Verbündete und der UN-Sicherheitsrat die Angriffe als Bruch des Völkerrechts verurteilten.",
+   "was": "Nach den US-Luftangriffen auf militärische Ziele in Kuba wächst die internationale Kritik deutlich. Bundesregierung, UN-Sicherheitsratsmitglieder und der Papst stellen die völkerrechtliche Legitimität des Angriffs infrage.",
    "stufe": 5,
    "bitcoin": "gering"
   },
@@ -182,9 +190,9 @@
     }
    ],
    "titel": "Google bestätigt Diebstahl von Quellcode zweier KI-Modelle",
-   "was": "Unbekannte Hacker haben sich Zugriff auf eine Testumgebung von Google verschafft und den Quellcode zweier Gemini-KI-Modelle entwendet.",
+   "was": "Google hat nach einem Cyberangriff eingeräumt, dass der Quellcode von zwei hochmodernen KI-Modellen gestohlen wurde.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "9cc1a6013c4f",
@@ -217,15 +225,27 @@
   "The Guardian",
   "New York Times",
   "NPR",
+  "France 24",
   "Al Jazeera",
   "CNBC",
   "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "88c2726d",
+  "b619b5f3",
+  "d21e994f",
+  "6bcfb33d",
+  "d6d073d1",
+  "66a425ba",
+  "7e54d1f9",
+  "18205897",
+  "682a3d25",
+  "7e3eb3d0",
+  "491d8a82",
   "23507351",
   "786eb596",
-  "b619b5f3",
+  "14ce1c4e",
   "0c1fe03d",
   "af7437a9",
   "4fb58f23",
@@ -236,32 +256,40 @@
   "bf12c15f",
   "c8ecf6b7",
   "c1b82246",
-  "7e54d1f9",
   "ce9200d9",
   "d85ea1cc",
   "0ffa6786",
   "44143347",
-  "18205897",
   "56fee2a7",
+  "213e1039",
   "29ab55ff",
   "4bd7ddb8",
   "e318ea30",
-  "88c2726d",
   "3ca2d481",
   "4ac50051",
+  "731b5246",
+  "9843867b",
+  "cf8586da",
+  "ec9b5c1b",
+  "f48850d9",
+  "ec9b88a3",
   "da9fc1a4",
   "d269b609",
   "296892d0",
   "31960a33",
-  "d6d073d1",
+  "278f90c7",
   "7b91e580",
   "b6f30385",
   "517e100e",
   "4e5e1cc9",
+  "027ed96a",
+  "7d72c6d9",
+  "82035488",
+  "08e96dee",
   "6e690363",
   "f223ace9",
-  "4adf75fb",
-  "be3edb51"
+  "6da24a6d",
+  "4adf75fb"
  ],
- "stand": "2026-12-30T14:00:15+00:00"
+ "stand": "2026-12-30T14:54:55+00:00"
 }
