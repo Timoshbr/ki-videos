@@ -18,7 +18,7 @@
     }
    ],
    "titel": "Schwere Sturmschäden und Überschwemmungen in Kalifornien",
-   "was": "Ein schwerer Wintersturm sorgt in Kalifornien für massive Überschwemmungen, Straßensperren und Sturmschäden. Auch der Flughafen in San Francisco und der Yosemite-Nationalpark sind betroffen.",
+   "was": "Ein heftiger Wintersturm führt in Kalifornien zu Sturinfluten und schweren Überschwemmungen, weshalb unter anderem der Yosemite-Nationalpark geschlossen werden musste.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -138,7 +138,7 @@
     }
    ],
    "titel": "Massive russische Luftangriffe auf die Ukraine vor Waffenruhe",
-   "was": "Wenige Stunden vor Inkrafttreten einer vereinbarten Silvester-Waffenruhe hat Russland die Ukraine mit massiven Raketen- und Drohnenangriffen überzogen. Gleichzeitig findet ein großer Gefangenenaustausch statt.",
+   "was": "Kurz vor Beginn einer zweitägigen Feuerpause hat Russland massive Raketen- und Drohnenangriffe auf Kiew sowie zahlreiche Regionen der Ukraine verübt, was zu weitflächigen Stromausfällen führte.",
    "stufe": 5,
    "bitcoin": "gering"
   },
@@ -159,8 +159,8 @@
      "link": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html"
     }
    ],
-   "titel": "Welle intensiver Cyberangriffe trifft Frankreich",
-   "was": "Eine Welle von Cyberangriffen von beispielloser Intensität hat staatliche französische Dienste und die Website der Nationalversammlung lahmgelegt. Premierminister Lecornu macht künstliche Intelligenz dafür verantwortlich.",
+   "titel": "Neue Welle intensiver Cyberangriffe trifft Frankreich",
+   "was": "Frankreich meldet eine Welle von Cyberangriffen beispielloser Intensität auf staatliche Einrichtungen, wodurch unter anderem die Website der Nationalversammlung offline ging.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -175,10 +175,14 @@
     {
      "name": "France 24",
      "link": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html"
     }
    ],
-   "titel": "Türkei bestätigt Entfernung des russischen S-400-Abwehrsystems",
-   "was": "Die Türkei hat bestätigt, das russische Raketenabwehrsystem S-400 entfernt zu haben, um den langjährigen diplomatischen Streit mit den USA beizulegen.",
+   "titel": "Türkei entfernt russisches S-400-Abwehrsystem",
+   "was": "Die türkische Regierung hat bestätigt, das russische S-400-Flugabwehrsystem von ihrem Territorium entfernt zu haben, um wieder Zugang zu US-amerikanischen F-35-Kampfjets zu erhalten.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -241,32 +245,6 @@
    "was": "Nach US-Militärschlägen und Luftangriffen auf Kuba weist die Regierung in Havanna US-Vorwürfe zurück und bekräftigt ihren Widerstand. Internationale Politiker und die Bundesregierung kritisieren den Angriff scharf.",
    "stufe": 5,
    "bitcoin": "mittel"
-  },
-  {
-   "id": "e39d2f6c83ca",
-   "zeit": "2026-12-29T21:08:46+00:00",
-   "quellen": [
-    {
-     "name": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says"
-    }
-   ],
-   "titel": "Google bestätigt Diebstahl von Quellcode zweier KI-Modelle",
-   "was": "Google hat nach einem Cyberangriff eingeräumt, dass der Quellcode von zwei hochmodernen KI-Modellen gestohlen wurde.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -283,20 +261,23 @@
  ],
  "fehler": "",
  "gesehen": [
-  "b619b5f3",
   "620ed920",
+  "d66526ec",
+  "7d33856e",
+  "6bcfb33d",
+  "7e54d1f9",
+  "201de138",
+  "b619b5f3",
   "0a6749b8",
   "482d4e76",
   "8314911c",
   "a16e28f8",
-  "7d33856e",
   "32ab5fef",
   "11eaa064",
   "8e0d6225",
   "1381455c",
   "d75f8752",
   "c48be65b",
-  "6bcfb33d",
   "4ef7716b",
   "29659ade",
   "cb3ce78a",
@@ -314,7 +295,6 @@
   "7c584def",
   "bb1a79fa",
   "821e8a52",
-  "afc08a7e",
   "a1addab6",
   "2277425b",
   "02b45b66",
@@ -323,23 +303,13 @@
   "663ca916",
   "beb192c2",
   "914d7e4e",
-  "7e54d1f9",
   "198499dd",
   "937c8408",
   "29f7d0f6",
   "ba1cdd5f",
   "b21982bd",
   "56fee2a7",
-  "91f68c90",
-  "23507351",
-  "a018bc81",
-  "e70b6af2",
-  "18205897",
-  "18877b4e",
-  "4bf6fb45",
-  "9f3e87d9",
-  "8b4729ca",
-  "d05f130a"
+  "91f68c90"
  ],
- "stand": "2026-12-30T21:02:22+00:00"
+ "stand": "2026-12-30T21:43:42+00:00"
 }
