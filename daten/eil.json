@@ -207,34 +207,6 @@
    "was": "Nach dem Vorfall mit einer über finnischem Gebiet abgeschossenen russischen Rakete hat sich Russlands Präsident Putin ungewöhnlich förmlich bei Finnland entschuldigt.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "8904df593fad",
-   "zeit": "2026-12-29T13:52:30+00:00",
-   "quellen": [
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "titel": "Vier Tote bei Flugzeugabsturz nahe nigerianischem Flughafen",
-   "was": "Ein Flugzeug ist nahe einem Flughafen in Nigeria abgestürzt, wobei vier Menschen ums Leben kamen und eine Person überlebte.",
-   "stufe": 3,
-   "bitcoin": "gering"
-  },
-  {
-   "id": "b8e522e5589e",
-   "zeit": "2026-12-29T13:01:13+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss"
-    }
-   ],
-   "titel": "Vier Soldaten sterben durch Lawine in Kaschmir",
-   "was": "Vier indische Soldaten kamen bei einem Lawinenunglück im Distrikt Kupwara ums Leben, während sie im Einsatz waren.",
-   "stufe": 3,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -245,64 +217,51 @@
   "The Guardian",
   "New York Times",
   "NPR",
-  "France 24",
   "Al Jazeera",
   "CNBC",
   "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "23507351",
+  "786eb596",
+  "b619b5f3",
+  "0c1fe03d",
+  "af7437a9",
+  "4fb58f23",
+  "afc08a7e",
+  "93d1b29f",
+  "6221efac",
+  "8314911c",
+  "bf12c15f",
+  "c8ecf6b7",
+  "c1b82246",
+  "7e54d1f9",
+  "ce9200d9",
   "d85ea1cc",
   "0ffa6786",
-  "b619b5f3",
-  "23507351",
-  "af7437a9",
-  "3d270a87",
   "44143347",
   "18205897",
-  "ef9c5084",
-  "213e1039",
+  "56fee2a7",
   "29ab55ff",
   "4bd7ddb8",
-  "786eb596",
   "e318ea30",
-  "d32fa7d8",
+  "88c2726d",
   "3ca2d481",
   "4ac50051",
-  "731b5246",
-  "9843867b",
-  "cf8586da",
-  "ec9b5c1b",
-  "f48850d9",
-  "ec9b88a3",
   "da9fc1a4",
   "d269b609",
-  "afc08a7e",
   "296892d0",
   "31960a33",
   "d6d073d1",
-  "278f90c7",
   "7b91e580",
   "b6f30385",
-  "203ce997",
   "517e100e",
   "4e5e1cc9",
-  "e26d74fc",
-  "027ed96a",
-  "7d72c6d9",
-  "82035488",
-  "08e96dee",
   "6e690363",
   "f223ace9",
-  "6da24a6d",
   "4adf75fb",
-  "77a3344d",
-  "be3edb51",
-  "b8c9694a",
-  "7928b300",
-  "5423ff9e",
-  "3dadd08e",
-  "c0286752"
+  "be3edb51"
  ],
- "stand": "2026-12-30T12:56:56+00:00"
+ "stand": "2026-12-30T14:00:15+00:00"
 }
