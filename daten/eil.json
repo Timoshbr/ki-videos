@@ -10,7 +10,7 @@
     }
    ],
    "titel": "Hacker stehlen Quellcode von Googles KI-Modell Gemini",
-   "was": "Bei einem Cyberangriff wurden Quellcodes von zwei führenden Gemini-KI-Modellen von Google entwendet. Der Angreifer nutzte dafür Zugangsdaten eines Mitarbeiters aus einer Testumgebung.",
+   "was": "Google bestätigte in einer behördlichen Meldung, dass Hacker mithilfe entwendeter Mitarbeiter-Zugangsdaten den Quellcode zweier KI-Modelle aus einer Testumgebung entwendet haben.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -31,10 +31,10 @@
      "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html"
     }
    ],
-   "titel": "Russische Rakete über Finnland abgeschossen – Putin entschuldigt sich",
-   "was": "Finnland hat eine russische Rakete über seinem Luftraum abgeschossen. Der russische Präsident Wladimir Putin entschuldigte sich in einer seltenen Geste überraschend für den Vorfall.",
+   "titel": "Seltene Entschuldigung Putins nach Raketenüberflug über Finnland",
+   "was": "Nach dem Vorfall mit einer über finnischem Gebiet abgeschossenen russischen Rakete hat sich Russlands Präsident Putin ungewöhnlich förmlich bei Finnland entschuldigt.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "8904df593fad",
@@ -113,8 +113,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Scharfe internationale Kritik an US-Angriffen auf Kuba im UN-Sicherheitsrat",
-   "was": "Bei einer Dringlichkeitssitzung des UN-Sicherheitsrats haben zahlreiche Staaten und UN-Generalsekretär Guterres die US-Militärschläge gegen Havanna als Völkerrechtsbruch verurteilt. Die USA verteidigten ihr militärisches Vorgehen unter Berufung auf angebliche Waffenbedrohungen.",
+   "titel": "Scharfe Kritik im UN-Sicherheitsrat nach US-Angriffen auf Kuba",
+   "was": "Nach den US-Militärschlägen gegen Kuba geraten die USA im UN-Sicherheitsrat international unter starken diplomatischen Druck. UN-Generalsekretär Guterres sowie zahlreiche Staaten werfen den USA einen klaren Verstoß gegen das Völkerrecht vor.",
    "stufe": 5,
    "bitcoin": "mittel"
   },
@@ -203,20 +203,6 @@
    "was": "Nach den US-Militärschlägen auf Havanna formiert sich internationaler Widerstand und Kritik, unter anderem aus Großbritannien, China und zahlreichen Staaten Lateinamerikas. Der UN-Sicherheitsrat beruft eine Dringlichkeitssitzung ein, während US-Präsident Trump weitere Angriffe nicht ausschließt.",
    "stufe": 5,
    "bitcoin": "mittel"
-  },
-  {
-   "id": "ee6e8e564679",
-   "zeit": "2026-12-29T00:38:49+00:00",
-   "quellen": [
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks"
-    }
-   ],
-   "titel": "Sudan erklärt Äthiopien nach Grenzangriffen zum Aggressorstaat",
-   "was": "Der Sudan wirft dem Nachbarland Äthiopien vor, grenzüberschreitende Angriffe der RSF-Miliz zuzulassen. Die Regierung in Khartum hat Äthiopien zum Aggressorstaat erklärt und ihren Botschafter zurückgerufen.",
-   "stufe": 3,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -234,16 +220,19 @@
  ],
  "fehler": "",
  "gesehen": [
+  "869dbddf",
   "fe13eb41",
+  "ef9c5084",
+  "d6d073d1",
+  "0bc867c4",
   "4bd7ddb8",
+  "b0b69dd3",
   "2719ee25",
   "bf9daa73",
   "d0dcd060",
-  "869dbddf",
   "a3672eaa",
   "994a9d4d",
   "2ae44ccb",
-  "ef9c5084",
   "bf12c15f",
   "8d6fadba",
   "7b9bc3e3",
@@ -270,16 +259,7 @@
   "6e3cf9ac",
   "8a10b022",
   "95e4be42",
-  "10ff6bbb",
-  "f7240dfc",
-  "6fb007e6",
-  "31b7bb63",
-  "5cda09e8",
-  "8bdaec89",
-  "210fffd7",
-  "8e949005",
-  "88ae6a77",
-  "69edb6f1"
+  "10ff6bbb"
  ],
- "stand": "2026-12-29T23:57:39+00:00"
+ "stand": "2026-12-30T00:59:14+00:00"
 }
