@@ -13,8 +13,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Google bestätigt Diebstahl von KI-Quellcode",
-   "was": "Google hat bestätigt, dass bei einem Cyberangriff über Weihnachten Quellcode fortschrittlicher KI-Systeme entwendet wurde.",
+   "titel": "Google bestätigt Diebstahl von modernem KI-Quellcode",
+   "was": "Google hat bestätigt, dass Angreifer bei einem Cyberangriff über die Weihnachtsfeiertage hochentwickelten KI-Quellcode entwendet haben.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -118,7 +118,7 @@
     }
    ],
    "titel": "Kritik im UN-Sicherheitsrat nach US-Angriff auf Kuba",
-   "was": "Der US-Militärschlag gegen Kuba wurde in einer Dringlichkeitssitzung des UN-Sicherheitsrats von zahlreichen Staaten sowie UN-Generalsekretär Guterres scharf verurteilt. Unterdessen wurden in Kuba offenbar mehrere Regimegegner festgenommen.",
+   "was": "Nach den US-Angriffen auf Havanna ist es im UN-Sicherheitsrat zu scharfen Auseinandersetzungen gekommen, wobei UN-Generalsekretär Guterres und mehrere Staaten den USA Völkerrechtsbrüche vorwarfen. US-Präsident Trump verteidigte das Vorgehen und führte Gespräche mit lateinamerikanischen Staats- und Regierungschefs.",
    "stufe": 5,
    "bitcoin": "gering"
   }
@@ -137,20 +137,25 @@
  ],
  "fehler": "",
  "gesehen": [
-  "18205897",
+  "b8c9694a",
+  "ee97f612",
   "ef9c5084",
+  "9f37b423",
+  "8e949005",
+  "23507351",
+  "18205897",
+  "d66526ec",
+  "869dbddf",
+  "9285ac9e",
   "7b91e580",
   "bf12c15f",
   "478d159f",
   "4bd7ddb8",
-  "b8c9694a",
   "2ae44ccb",
   "f96bf6af",
   "8d6fadba",
   "7928b300",
-  "8e949005",
   "de10be4d",
-  "ee97f612",
   "e26d74fc",
   "fe13eb41",
   "d6d073d1",
@@ -158,9 +163,7 @@
   "b0b69dd3",
   "2719ee25",
   "bf9daa73",
-  "d0dcd060",
-  "a3672eaa",
-  "994a9d4d"
+  "d0dcd060"
  ],
- "stand": "2026-12-30T03:55:17+00:00"
+ "stand": "2026-12-30T04:58:12+00:00"
 }
