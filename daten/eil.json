@@ -7,11 +7,15 @@
     {
      "name": "CNBC",
      "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Hacker stehlen Quellcode von Googles KI-Modell Gemini",
-   "was": "Google bestätigte in einer behördlichen Meldung, dass Hacker mithilfe entwendeter Mitarbeiter-Zugangsdaten den Quellcode zweier KI-Modelle aus einer Testumgebung entwendet haben.",
-   "stufe": 3,
+   "titel": "Google bestätigt Diebstahl von KI-Quellcode",
+   "was": "Google hat bestätigt, dass bei einem Cyberangriff über Weihnachten Quellcode fortschrittlicher KI-Systeme entwendet wurde.",
+   "stufe": 4,
    "bitcoin": "gering"
   },
   {
@@ -113,49 +117,9 @@
      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Scharfe Kritik im UN-Sicherheitsrat nach US-Angriffen auf Kuba",
-   "was": "Nach den US-Militärschlägen gegen Kuba geraten die USA im UN-Sicherheitsrat international unter starken diplomatischen Druck. UN-Generalsekretär Guterres sowie zahlreiche Staaten werfen den USA einen klaren Verstoß gegen das Völkerrecht vor.",
+   "titel": "Kritik im UN-Sicherheitsrat nach US-Angriff auf Kuba",
+   "was": "Der US-Militärschlag gegen Kuba wurde in einer Dringlichkeitssitzung des UN-Sicherheitsrats von zahlreichen Staaten sowie UN-Generalsekretär Guterres scharf verurteilt. Unterdessen wurden in Kuba offenbar mehrere Regimegegner festgenommen.",
    "stufe": 5,
-   "bitcoin": "mittel"
-  },
-  {
-   "id": "001932d87db1",
-   "zeit": "2026-12-29T03:38:53+00:00",
-   "quellen": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss"
-    }
-   ],
-   "titel": "Schwerer Sturm an US-Ostküste fordert Todesopfer",
-   "was": "Ein starker Sturm an der US-Ostküste hat umgestürzte Bäume und Stromausfälle verursacht. Mindestens drei Menschen kamen dabei ums Leben.",
-   "stufe": 3,
-   "bitcoin": "gering"
-  },
-  {
-   "id": "249392dfe4d1",
-   "zeit": "2026-12-29T03:20:50+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss"
-    },
-    {
-     "name": "ZDFheute",
-     "link": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-vermisste-bergung-100.html"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
-    }
-   ],
-   "titel": "Hauseinsturz und tödliche Explosionen in Deutschland",
-   "was": "Nach einer Hausexplosion in Jülich wurde ein Toter geborgen; parallel dauern die Ermittlungen und Rettungsarbeiten nach einer Explosion in einem Mehrfamilienhaus in Leverkusen an.",
-   "stufe": 3,
    "bitcoin": "gering"
   }
  ],
@@ -169,50 +133,34 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "18205897",
+  "ef9c5084",
+  "7b91e580",
+  "bf12c15f",
+  "478d159f",
+  "4bd7ddb8",
   "b8c9694a",
   "2ae44ccb",
   "f96bf6af",
   "8d6fadba",
   "7928b300",
-  "7b91e580",
   "8e949005",
   "de10be4d",
   "ee97f612",
   "e26d74fc",
   "fe13eb41",
-  "ef9c5084",
   "d6d073d1",
   "0bc867c4",
-  "4bd7ddb8",
   "b0b69dd3",
   "2719ee25",
   "bf9daa73",
   "d0dcd060",
   "a3672eaa",
-  "994a9d4d",
-  "bf12c15f",
-  "7b9bc3e3",
-  "76213799",
-  "986608bf",
-  "58d000de",
-  "8314911c",
-  "1425c7ff",
-  "6bcfb33d",
-  "022f188f",
-  "ecbcb05f",
-  "e39d2f6c",
-  "3001ad26",
-  "9097b8cb",
-  "cc1ba02c",
-  "d8792230",
-  "4fe45aa3",
-  "861c9b90",
-  "f76e93c3"
+  "994a9d4d"
  ],
- "stand": "2026-12-30T02:00:25+00:00"
+ "stand": "2026-12-30T03:55:17+00:00"
 }
