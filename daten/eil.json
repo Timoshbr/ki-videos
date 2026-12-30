@@ -11,10 +11,14 @@
     {
      "name": "The Guardian",
      "link": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Schwere Sturmschäden in Kalifornien",
-   "was": "Ein massiver Wintersturm hat in Kalifornien zu schweren Überschwemmungen geführt und unter anderem den Flughafen in San Francisco sowie den Yosemite-Nationalpark beeinträchtigt.",
+   "titel": "Schwere Sturmschäden und Überschwemmungen in Kalifornien",
+   "was": "Ein heftiger Wintersturm hat in Kalifornien zu schweren Überschwemmungen geführt, Gemeinden überflutet und zur Schließung des Yosemite-Nationalparks sowie von Bereichen des Flughafens San Francisco geführt.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -127,12 +131,16 @@
     {
      "name": "The Guardian",
      "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+    },
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/politik/ausland/trump-putin-telefonat-ukraine-gefangenenaustausch-100.html"
     }
    ],
    "titel": "Massive russische Luftangriffe auf die Ukraine vor Waffenruhe",
-   "was": "Wenige Stunden vor einer geplanten Silvester-Feuerpause hat Russland die Ukraine erneut massiv mit Raketen und Drohnen beschossen. Die Angriffe führten in mehreren Regionen zu schweren Stromausfällen und Schäden an der Infrastruktur.",
+   "was": "Wenige Stunden vor einer geplanten Silvester-Waffenruhe hat Russland die Ukraine mit massiven Raketen- und Drohnenangriffen überzogen. Dabei wurden unter anderem Infrastruktur, Wohngebäude und ein Kindergarten beschädigt.",
    "stufe": 5,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "6da24a6d43e0",
@@ -147,9 +155,9 @@
      "link": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html"
     }
    ],
-   "titel": "Frankreich von Welle intensiver Cyberangriffe getroffen",
-   "was": "Frankreichs Premierminister Lecornu warnt vor Cyberangriffen beispielloser Intensität, die unter anderem die Website der Nationalversammlung lahmgelegt haben.",
-   "stufe": 3,
+   "titel": "Welle intensiver Cyberangriffe trifft Frankreich",
+   "was": "Frankreichs Premierminister Sébastien Lecornu hat vor massiven Cyberangriffen gewarnt, die unter anderem die Website der Nationalversammlung lahmgelegt haben. Er macht Künstliche Intelligenz für Angriffe im industriellen Maßstab verantwortlich.",
+   "stufe": 4,
    "bitcoin": "gering"
   },
   {
@@ -219,12 +227,16 @@
     {
      "name": "ZDFheute",
      "link": "https://www.zdfheute.de/politik/ausland/usa-kuba-angriff-bundesregierung-deutschland-kritik-voelkerrecht-100.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss"
     }
    ],
-   "titel": "Internationale Kritik und Spannungen nach US-Angriffen auf Kuba",
-   "was": "Nach den US-Militärschlägen auf ein Areal in Havanna wächst die internationale Kritik, während die deutsche Bundesregierung den Angriff als nicht völkerrechtskonform einstuft und Kuba Widerstand ankündigt.",
+   "titel": "Kuba weist US-Vorwürfe zurück und bekräftigt Widerstand nach US-Angriff",
+   "was": "Der kubanische Präsident Miguel Díaz-Canel hat die US-Begründung für den Militärschlag als lächerlich bezeichnet und betont, dass sich das Land nicht beugen werde. Internationale Kritik an dem US-Vorgehen hält an.",
    "stufe": 5,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "e39d2f6c83ca",
@@ -268,15 +280,24 @@
  ],
  "fehler": "",
  "gesehen": [
-  "e2b38de7",
-  "7c584def",
+  "29659ade",
   "b619b5f3",
-  "bb1a79fa",
-  "6bcfb33d",
-  "afc08a7e",
-  "a1addab6",
   "48e27389",
   "fc088c59",
+  "88cea6a8",
+  "1f515d8f",
+  "33470623",
+  "78aa4b69",
+  "6b563946",
+  "d3f18851",
+  "64abe42c",
+  "e2b38de7",
+  "7c584def",
+  "bb1a79fa",
+  "6bcfb33d",
+  "821e8a52",
+  "afc08a7e",
+  "a1addab6",
   "2277425b",
   "02b45b66",
   "0e044ab2",
@@ -285,7 +306,6 @@
   "beb192c2",
   "620ed920",
   "914d7e4e",
-  "6b563946",
   "7e54d1f9",
   "198499dd",
   "937c8408",
@@ -311,20 +331,8 @@
   "682a3d25",
   "7e3eb3d0",
   "491d8a82",
-  "786eb596",
   "14ce1c4e",
-  "0c1fe03d",
-  "af7437a9",
-  "4fb58f23",
-  "93d1b29f",
-  "6221efac",
-  "8314911c",
-  "bf12c15f",
-  "c8ecf6b7",
-  "c1b82246",
-  "ce9200d9",
-  "d85ea1cc",
-  "44143347"
+  "0c1fe03d"
  ],
- "stand": "2026-12-30T18:15:33+00:00"
+ "stand": "2026-12-30T19:17:45+00:00"
 }
