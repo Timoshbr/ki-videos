@@ -1,6 +1,20 @@
 {
  "ereignisse": [
   {
+   "id": "bcc455dd00fd",
+   "zeit": "2026-12-30T22:46:00+00:00",
+   "quellen": [
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/panorama/cyberattacke-hacker-angriffe-europa-100.html"
+    }
+   ],
+   "titel": "Welle von Cyberattacken auf europäische Banken und Behörden",
+   "was": "Mehrere Behörden und Finanzinstitute in Europa, darunter auch eine Online-Bank in Deutschland, wurden Ziel von Hackerangriffen.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "a018bc8157ac",
    "zeit": "2026-12-30T15:40:00+00:00",
    "quellen": [
@@ -17,8 +31,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Schwere Sturmschäden in Kalifornien",
-   "was": "Ein schwerer Wintersturm hat in Kalifornien zu massiven Überschwemmungen und Straßensperren geführt.",
+   "titel": "Schwere Unwetter und Überschwemmungen in Kalifornien",
+   "was": "Ein heftiger Wintersturm sorgt in Kalifornien weiterhin für Sturzfluten, Überschwemmungen und schwere Schäden.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -71,8 +85,8 @@
      "link": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse"
     }
    ],
-   "titel": "Haftbefehl nach Hauseinsturz mit Toten in Leverkusen",
-   "was": "Nach dem Hauseinsturz und einer Explosion in Leverkusen mit acht Toten hat die Staatsanwaltschaft Haftbefehl wegen Mordverdachts gegen einen 56-jährigen Hausbewohner erlassen.",
+   "titel": "Haftbefehl wegen Mordverdachts nach Hauseinsturz in Leverkusen",
+   "was": "Nach dem Einsturz eines Wohnhauses in Leverkusen mit acht Toten wurde Haftbefehl wegen Mordverdachts gegen einen 56-jährigen Bewohner erlassen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -103,10 +117,10 @@
      "link": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
     }
    ],
-   "titel": "Huthi-Rebellen greifen Ziele in Saudi-Arabien an",
-   "was": "Die Huthi-Rebellen haben mehrere Standorte in Saudi-Arabien, darunter Häfen, einen Flughafen und ein Kraftwerk, mit Projektilen attackiert.",
+   "titel": "Huthi-Rebellen greifen Infrastruktur in Saudi-Arabien an",
+   "was": "Die Huthi-Rebellen im Jemen haben Angriffe auf vier Ziele in Saudi-Arabien reklamiert, darunter zwei Häfen, ein Flughafen und ein Kraftwerk.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "f223ace9aaaa",
@@ -141,10 +155,10 @@
      "link": "https://www.zdfheute.de/politik/ausland/trump-putin-telefonat-ukraine-gefangenenaustausch-100.html"
     }
    ],
-   "titel": "Massive russische Luftangriffe auf die Ukraine",
-   "was": "Kurz vor Inkrafttreten einer erneuten 48-stündigen Waffenruhe haben russische Raketen ukrainische Städte schwer getroffen und massive Stromausfälle verursacht.",
+   "titel": "Massive russische Luftangriffe auf die Ukraine vor Waffenruhe",
+   "was": "Kurz vor Inkrafttreten einer 48-stündigen Feuerpause hat Russland die Ukraine erneut mit einer Welle von Raketen und Drohnen angegriffen, was zu großflächigen Strom- und Heizungsausfällen führte.",
    "stufe": 5,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "6da24a6d43e0",
@@ -185,8 +199,8 @@
      "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html"
     }
    ],
-   "titel": "Türkei entfernt russisches S-400-Abwehrsystem",
-   "was": "Die Türkei hat das russische S-400-Abwehrsystem entfernt, um den Weg für den Erwerb US-amerikanischer Tarnkappenjets freizumachen.",
+   "titel": "Türkei gibt russische S-400-Abwehrsysteme ab",
+   "was": "Die Türkei hat nach eigenen Angaben das russische Raketenabwehrsystem S-400 außer Dienst gestellt, um den Kauf von F-35-Kampfjets aus den USA zu ermöglichen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -245,8 +259,8 @@
      "link": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss"
     }
    ],
-   "titel": "US-Luftangriffe auf Kuba und internationale Reaktionen",
-   "was": "Nach den US-Angriffen auf Kuba schrumpfen die diplomatischen Fronten, während der kubanische Präsident Widerstand schwört und internationale Kritik laut wird.",
+   "titel": "Reaktionen auf US-Luftangriffe auf Kuba und nordkoreanische Drohungen",
+   "was": "Nach den US-Angriffen auf Kuba kündigte Nordkoreas Machthaber Kim Jong-un die Stationierung weiterer Langstreckenraketen an. Kubas Führung wies die Angriffe scharf zurück.",
    "stufe": 5,
    "bitcoin": "gering"
   }
@@ -266,6 +280,8 @@
  ],
  "fehler": "",
  "gesehen": [
+  "0848bfa2",
+  "56fee2a7",
   "bcc455dd",
   "3d4b95c8",
   "a16e28f8",
@@ -300,12 +316,7 @@
   "579d154e",
   "64abe42c",
   "e2b38de7",
-  "7c584def",
-  "bb1a79fa",
-  "821e8a52",
-  "a1addab6",
-  "2277425b",
-  "02b45b66"
+  "bb1a79fa"
  ],
- "stand": "2026-12-30T23:13:13+00:00"
+ "stand": "2026-12-30T23:53:52+00:00"
 }
