@@ -17,8 +17,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Schwere Sturmschäden und Überschwemmungen in Kalifornien",
-   "was": "Ein heftiger Wintersturm führt in Kalifornien zu Sturinfluten und schweren Überschwemmungen, weshalb unter anderem der Yosemite-Nationalpark geschlossen werden musste.",
+   "titel": "Schwere Sturmschäden in Kalifornien",
+   "was": "Ein schwerer Wintersturm hat in Kalifornien zu massiven Überschwemmungen und Straßensperren geführt.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -97,10 +97,14 @@
     {
      "name": "France 24",
      "link": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
     }
    ],
-   "titel": "Huthi-Rebellen greifen Tanker und Energieanlagen in Saudi-Arabien an",
-   "was": "Die jemenitischen Huthi-Rebellen haben Energieanlagen im Süden Saudi-Arabiens sowie einen Öltanker im Roten Meer angegriffen.",
+   "titel": "Huthi-Rebellen greifen Ziele in Saudi-Arabien an",
+   "was": "Die Huthi-Rebellen haben mehrere Standorte in Saudi-Arabien, darunter Häfen, einen Flughafen und ein Kraftwerk, mit Projektilen attackiert.",
    "stufe": 4,
    "bitcoin": "mittel"
   },
@@ -137,10 +141,10 @@
      "link": "https://www.zdfheute.de/politik/ausland/trump-putin-telefonat-ukraine-gefangenenaustausch-100.html"
     }
    ],
-   "titel": "Massive russische Luftangriffe auf die Ukraine vor Waffenruhe",
-   "was": "Kurz vor Beginn einer zweitägigen Feuerpause hat Russland massive Raketen- und Drohnenangriffe auf Kiew sowie zahlreiche Regionen der Ukraine verübt, was zu weitflächigen Stromausfällen führte.",
+   "titel": "Massive russische Luftangriffe auf die Ukraine",
+   "was": "Kurz vor Inkrafttreten einer erneuten 48-stündigen Waffenruhe haben russische Raketen ukrainische Städte schwer getroffen und massive Stromausfälle verursacht.",
    "stufe": 5,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "6da24a6d43e0",
@@ -182,7 +186,7 @@
     }
    ],
    "titel": "Türkei entfernt russisches S-400-Abwehrsystem",
-   "was": "Die türkische Regierung hat bestätigt, das russische S-400-Flugabwehrsystem von ihrem Territorium entfernt zu haben, um wieder Zugang zu US-amerikanischen F-35-Kampfjets zu erhalten.",
+   "was": "Die Türkei hat das russische S-400-Abwehrsystem entfernt, um den Weg für den Erwerb US-amerikanischer Tarnkappenjets freizumachen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -242,9 +246,9 @@
     }
    ],
    "titel": "US-Luftangriffe auf Kuba und internationale Reaktionen",
-   "was": "Nach US-Militärschlägen und Luftangriffen auf Kuba weist die Regierung in Havanna US-Vorwürfe zurück und bekräftigt ihren Widerstand. Internationale Politiker und die Bundesregierung kritisieren den Angriff scharf.",
+   "was": "Nach den US-Angriffen auf Kuba schrumpfen die diplomatischen Fronten, während der kubanische Präsident Widerstand schwört und internationale Kritik laut wird.",
    "stufe": 5,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -257,11 +261,15 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
-  "b619b5f3",
+  "bcc455dd",
+  "3d4b95c8",
+  "a16e28f8",
+  "c7773449",
   "1a45aaad",
   "620ed920",
   "d66526ec",
@@ -272,7 +280,6 @@
   "0a6749b8",
   "482d4e76",
   "8314911c",
-  "a16e28f8",
   "32ab5fef",
   "11eaa064",
   "1c25f683",
@@ -298,11 +305,7 @@
   "821e8a52",
   "a1addab6",
   "2277425b",
-  "02b45b66",
-  "88c2726d",
-  "663ca916",
-  "beb192c2",
-  "914d7e4e"
+  "02b45b66"
  ],
- "stand": "2026-12-30T22:27:08+00:00"
+ "stand": "2026-12-30T23:13:13+00:00"
 }
