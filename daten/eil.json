@@ -1,6 +1,50 @@
 {
  "ereignisse": [
   {
+   "id": "b8c9694ad563",
+   "zeit": "2026-12-30T06:44:16+00:00",
+   "quellen": [
+    {
+     "name": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
+    }
+   ],
+   "titel": "Cyberangriffe auf asiatische Banken",
+   "was": "Mehrere asiatische Banken wurden Ziel von Hackerangriffen, bei denen 20 Millionen Dollar unbefugt transferiert wurden.",
+   "stufe": 3,
+   "bitcoin": "mittel"
+  },
+  {
+   "id": "8d6fadbae26e",
+   "zeit": "2026-12-30T01:23:57+00:00",
+   "quellen": [
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+    }
+   ],
+   "titel": "US-Militärangriff auf Kuba löst internationale Krise aus",
+   "was": "Die USA haben Luftangriffe gegen Ziele in Kuba durchgeführt, was international auf scharfe Kritik stößt und die USA diplomatisch isoliert. Nordkorea reagiert mit Drohungen zur weiteren nuklearen Aufrüstung.",
+   "stufe": 5,
+   "bitcoin": "hoch"
+  },
+  {
    "id": "e39d2f6c83ca",
    "zeit": "2026-12-29T21:08:46+00:00",
    "quellen": [
@@ -11,12 +55,16 @@
     {
      "name": "BBC",
      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
     }
    ],
    "titel": "Google bestätigt Diebstahl von KI-Quellcode",
-   "was": "Google hat den Diebstahl von hochentwickeltem KI-Quellcode nach einem Cyberangriff eingeräumt.",
+   "was": "Der Technologiekonzern Google hat bestätigt, dass Hacker vertraulichen Quellcode seiner Gemini-KI-Modelle entwendet haben.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "9cc1a6013c4f",
@@ -67,60 +115,6 @@
    "was": "Vier indische Soldaten kamen bei einem Lawinenunglück im Distrikt Kupwara ums Leben, während sie im Einsatz waren.",
    "stufe": 3,
    "bitcoin": "gering"
-  },
-  {
-   "id": "5fdac20e6ec1",
-   "zeit": "2026-12-29T06:29:50+00:00",
-   "quellen": [
-    {
-     "name": "NPR",
-     "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
-    },
-    {
-     "name": "ZDFheute",
-     "link": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-putin-stubb-ukraine-krieg-100.html"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss"
-    },
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html"
-    },
-    {
-     "name": "Deutsche Welle",
-     "link": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-     "name": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
-    },
-    {
-     "name": "UN News",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169085"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "titel": "Kritik im UN-Sicherheitsrat nach US-Angriff auf Kuba",
-   "was": "Nach den US-Angriffen auf Havanna ist es im UN-Sicherheitsrat zu scharfen Auseinandersetzungen gekommen, wobei UN-Generalsekretär Guterres und mehrere Staaten den USA Völkerrechtsbrüche vorwarfen. US-Präsident Trump verteidigte das Vorgehen und führte Gespräche mit lateinamerikanischen Staats- und Regierungschefs.",
-   "stufe": 5,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -137,29 +131,32 @@
  ],
  "fehler": "",
  "gesehen": [
-  "8e949005",
-  "ef9c5084",
   "b8c9694a",
+  "23507351",
+  "46270a47",
+  "ef9c5084",
+  "811d79ce",
+  "76213799",
+  "03f196bc",
+  "6bcfb33d",
+  "8314911c",
+  "a90c8a3f",
   "8ee6c0fe",
   "869dbddf",
   "e26d74fc",
   "f9dcf878",
   "9f37b423",
-  "23507351",
   "18205897",
   "d66526ec",
   "9285ac9e",
   "7b91e580",
+  "3f51d565",
   "bf12c15f",
   "478d159f",
   "4bd7ddb8",
   "2ae44ccb",
   "f96bf6af",
-  "8d6fadba",
-  "de10be4d",
-  "fe13eb41",
-  "d6d073d1",
-  "0bc867c4"
+  "8d6fadba"
  ],
- "stand": "2026-12-30T05:55:06+00:00"
+ "stand": "2026-12-30T07:06:38+00:00"
 }
