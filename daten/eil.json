@@ -1,6 +1,24 @@
 {
  "ereignisse": [
   {
+   "id": "d269b609a337",
+   "zeit": "2026-12-30T11:30:30+00:00",
+   "quellen": [
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+    }
+   ],
+   "titel": "Tote nach Haus-Explosion in Leverkusen",
+   "was": "Nach der Explosion eines Mehrfamilienhauses in Leverkusen wurde die letzte vermisste Person tot geborgen, womit die Zahl der Toten auf acht stieg. Die Staatsanwaltschaft ermittelt.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "296892d0a336",
    "zeit": "2026-12-30T11:25:00+00:00",
    "quellen": [
@@ -47,10 +65,14 @@
     {
      "name": "BBC",
      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
     }
    ],
-   "titel": "Schwere russische Angriffe auf die Ukraine vor angekündigter Waffenruhe",
-   "was": "Kurz vor einer geplanten Waffenruhe haben russische Angriffe in mehreren Regionen der Ukraine zu großflächigen Stromausfällen, Todesfällen und eingeschlossenen Bergleuten geführt.",
+   "titel": "Schwere russische Angriffe auf die Ukraine vor Waffenruhe",
+   "was": "Wenige Stunden vor einer geplanten Waffenruhe hat Russland die Ukraine mit massiven Raketen und Drohnen angegriffen. Dies führte zu landesweiten Strom- und Wasserausfällen sowie zu Toten und Verletzten.",
    "stufe": 5,
    "bitcoin": "mittel"
   },
@@ -123,12 +145,20 @@
     {
      "name": "The Guardian",
      "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+    },
+    {
+     "name": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike"
     }
    ],
-   "titel": "US-Angriffe auf Kuba lösen internationale Kritik aus",
-   "was": "US-Präsident Trump verteidigte die Luftangriffe auf Kuba auf einem Treffen mit lateinamerikanischen Verbündeten, während der UN-Sicherheitsrat und internationale Staaten den Angriff scharf verurteilten.",
+   "titel": "Internationale Kritik nach US-Angriffen auf Kuba",
+   "was": "US-Präsident Trump hat die Luftangriffe auf Kuba verteidigt und von guten Gesprächen gesprochen, während Verbündete und der UN-Sicherheitsrat die Angriffe als Bruch des Völkerrechts verurteilten.",
    "stufe": 5,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "e39d2f6c83ca",
@@ -222,11 +252,24 @@
  ],
  "fehler": "",
  "gesehen": [
+  "d85ea1cc",
+  "0ffa6786",
+  "b619b5f3",
+  "23507351",
+  "af7437a9",
+  "3d270a87",
+  "44143347",
+  "18205897",
+  "ef9c5084",
+  "213e1039",
+  "29ab55ff",
+  "4bd7ddb8",
+  "786eb596",
+  "e318ea30",
   "d32fa7d8",
   "3ca2d481",
-  "b619b5f3",
+  "4ac50051",
   "731b5246",
-  "23507351",
   "9843867b",
   "cf8586da",
   "ec9b5c1b",
@@ -235,7 +278,6 @@
   "da9fc1a4",
   "d269b609",
   "afc08a7e",
-  "ef9c5084",
   "296892d0",
   "31960a33",
   "d6d073d1",
@@ -244,8 +286,6 @@
   "b6f30385",
   "203ce997",
   "517e100e",
-  "e318ea30",
-  "3d270a87",
   "4e5e1cc9",
   "e26d74fc",
   "027ed96a",
@@ -262,9 +302,7 @@
   "7928b300",
   "5423ff9e",
   "3dadd08e",
-  "c0286752",
-  "811d79ce",
-  "76213799"
+  "c0286752"
  ],
- "stand": "2026-12-30T12:00:46+00:00"
+ "stand": "2026-12-30T12:56:56+00:00"
 }
