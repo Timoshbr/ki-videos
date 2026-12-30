@@ -10,7 +10,7 @@
     }
    ],
    "titel": "Tödlicher Angriff auf Christen in Mosambik",
-   "was": "Bei einer neuen Welle von Angriffen im Norden Mosambiks wurden nach Angaben eines örtlichen Bischofs mehr als 30 Christen enthauptet.",
+   "was": "Bei neuen Angriffen in Mosambik wurden nach Angaben eines Bischofs mehr als 30 Christen enthauptet.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -93,8 +93,8 @@
      "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
     }
    ],
-   "titel": "Schwere russische Angriffe auf die Ukraine vor Waffenruhe",
-   "was": "Kurz vor Beginn einer vereinbarten Feuerpause hat Russland die Ukraine erneut massiv mit Raketen und Drohnen attackiert. Dies führte zu schweren Stromausfällen in mehreren Regionen.",
+   "titel": "Massive russische Luftangriffe auf die Ukraine vor Waffenruhe",
+   "was": "Wenige Stunden vor einer geplanten Silvester-Feuerpause hat Russland die Ukraine erneut massiv mit Raketen und Drohnen beschossen. Die Angriffe führten in mehreren Regionen zu schweren Stromausfällen und Schäden an der Infrastruktur.",
    "stufe": 5,
    "bitcoin": "gering"
   },
@@ -111,8 +111,8 @@
      "link": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html"
     }
    ],
-   "titel": "Welle intensiver Cyberangriffe trifft französische Regierungsdienste",
-   "was": "Eine Serie großangelegter Cyberangriffe hat staatliche Dienste in Frankreich sowie die Website der Nationalversammlung lahmgelegt. Premierminister Lecornu warnte vor dem Einsatz von KI bei den Attacken.",
+   "titel": "Frankreich von Welle intensiver Cyberangriffe getroffen",
+   "was": "Frankreichs Premierminister Lecornu warnt vor Cyberangriffen beispielloser Intensität, die unter anderem die Website der Nationalversammlung lahmgelegt haben.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -227,10 +227,19 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "2277425b",
+  "7c584def",
+  "b619b5f3",
+  "0e044ab2",
+  "88c2726d",
+  "663ca916",
+  "beb192c2",
+  "e2b38de7",
   "620ed920",
   "914d7e4e",
   "6b563946",
@@ -238,7 +247,6 @@
   "afc08a7e",
   "198499dd",
   "937c8408",
-  "b619b5f3",
   "29f7d0f6",
   "ba1cdd5f",
   "a1addab6",
@@ -246,7 +254,6 @@
   "56fee2a7",
   "1381455c",
   "91f68c90",
-  "88c2726d",
   "23507351",
   "a018bc81",
   "e70b6af2",
@@ -267,7 +274,6 @@
   "786eb596",
   "14ce1c4e",
   "0c1fe03d",
-  "e2b38de7",
   "af7437a9",
   "4fb58f23",
   "93d1b29f",
@@ -282,6 +288,7 @@
   "213e1039",
   "29ab55ff",
   "4bd7ddb8",
+  "1627b754",
   "3ca2d481",
   "4ac50051",
   "731b5246",
@@ -291,10 +298,7 @@
   "f48850d9",
   "ec9b88a3",
   "da9fc1a4",
-  "d269b609",
-  "296892d0",
-  "31960a33",
-  "278f90c7"
+  "d269b609"
  ],
- "stand": "2026-12-30T16:49:46+00:00"
+ "stand": "2026-12-30T17:30:27+00:00"
 }
