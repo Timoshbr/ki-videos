@@ -1,6 +1,24 @@
 {
  "ereignisse": [
   {
+   "id": "a018bc8157ac",
+   "zeit": "2026-12-30T15:40:00+00:00",
+   "quellen": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite"
+    }
+   ],
+   "titel": "Schwere Sturmschäden in Kalifornien",
+   "was": "Ein massiver Wintersturm hat in Kalifornien zu schweren Überschwemmungen geführt und unter anderem den Flughafen in San Francisco sowie den Yosemite-Nationalpark beeinträchtigt.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "18877b4eeb80",
    "zeit": "2026-12-30T15:35:16+00:00",
    "quellen": [
@@ -13,6 +31,20 @@
    "was": "Bei neuen Angriffen in Mosambik wurden nach Angaben eines Bischofs mehr als 30 Christen enthauptet.",
    "stufe": 3,
    "bitcoin": "gering"
+  },
+  {
+   "id": "0c1fe03dee3d",
+   "zeit": "2026-12-30T13:25:09+00:00",
+   "quellen": [
+    {
+     "name": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html"
+    }
+   ],
+   "titel": "Krypto-Handel eingeschränkt",
+   "was": "Ein US-Gericht hat die Zulassung von bestimmten Krypto-Termingeschäften vorerst gestoppt.",
+   "stufe": 3,
+   "bitcoin": "hoch"
   },
   {
    "id": "d269b609a337",
@@ -29,10 +61,14 @@
     {
      "name": "Al Jazeera",
      "link": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse"
     }
    ],
-   "titel": "Mordermittlungen nach Hauseinsturz in Leverkusen",
-   "was": "Nach dem Einsturz eines Wohnhauses in Leverkusen mit acht Toten ermittelt die Staatsanwaltschaft nun wegen des dringenden Tatverdachts auf achtfachen Mord gegen einen 56-jährigen Bewohner.",
+   "titel": "Hauseinsturz in Leverkusen",
+   "was": "Nach einer Explosion und dem Einsturz eines Wohnhauses in Leverkusen mit acht Toten wurde Haftbefehl wegen Mordverdachts gegen einen 56-jährigen Bewohner erlassen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -232,24 +268,29 @@
  ],
  "fehler": "",
  "gesehen": [
-  "2277425b",
+  "e2b38de7",
   "7c584def",
   "b619b5f3",
+  "bb1a79fa",
+  "6bcfb33d",
+  "afc08a7e",
+  "a1addab6",
+  "48e27389",
+  "fc088c59",
+  "2277425b",
+  "02b45b66",
   "0e044ab2",
   "88c2726d",
   "663ca916",
   "beb192c2",
-  "e2b38de7",
   "620ed920",
   "914d7e4e",
   "6b563946",
   "7e54d1f9",
-  "afc08a7e",
   "198499dd",
   "937c8408",
   "29f7d0f6",
   "ba1cdd5f",
-  "a1addab6",
   "b21982bd",
   "56fee2a7",
   "1381455c",
@@ -261,7 +302,6 @@
   "18877b4e",
   "4bf6fb45",
   "9f3e87d9",
-  "6bcfb33d",
   "8b4729ca",
   "d05f130a",
   "220a06dd",
@@ -284,21 +324,7 @@
   "c1b82246",
   "ce9200d9",
   "d85ea1cc",
-  "44143347",
-  "213e1039",
-  "29ab55ff",
-  "4bd7ddb8",
-  "1627b754",
-  "3ca2d481",
-  "4ac50051",
-  "731b5246",
-  "9843867b",
-  "cf8586da",
-  "ec9b5c1b",
-  "f48850d9",
-  "ec9b88a3",
-  "da9fc1a4",
-  "d269b609"
+  "44143347"
  ],
- "stand": "2026-12-30T17:30:27+00:00"
+ "stand": "2026-12-30T18:15:33+00:00"
 }
