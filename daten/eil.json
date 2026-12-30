@@ -18,8 +18,8 @@
     }
    ],
    "titel": "Schwere Sturmschäden und Überschwemmungen in Kalifornien",
-   "was": "Ein heftiger Wintersturm hat in Kalifornien zu schweren Überschwemmungen geführt, Gemeinden überflutet und zur Schließung des Yosemite-Nationalparks sowie von Bereichen des Flughafens San Francisco geführt.",
-   "stufe": 3,
+   "was": "Ein schwerer Wintersturm sorgt in Kalifornien für massive Überschwemmungen, Straßensperren und Sturmschäden. Auch der Flughafen in San Francisco und der Yosemite-Nationalpark sind betroffen.",
+   "stufe": 4,
    "bitcoin": "gering"
   },
   {
@@ -71,9 +71,9 @@
      "link": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse"
     }
    ],
-   "titel": "Hauseinsturz in Leverkusen",
-   "was": "Nach einer Explosion und dem Einsturz eines Wohnhauses in Leverkusen mit acht Toten wurde Haftbefehl wegen Mordverdachts gegen einen 56-jährigen Bewohner erlassen.",
-   "stufe": 3,
+   "titel": "Haftbefehl nach Hauseinsturz mit Toten in Leverkusen",
+   "was": "Nach dem Hauseinsturz und einer Explosion in Leverkusen mit acht Toten hat die Staatsanwaltschaft Haftbefehl wegen Mordverdachts gegen einen 56-jährigen Hausbewohner erlassen.",
+   "stufe": 4,
    "bitcoin": "gering"
   },
   {
@@ -138,9 +138,9 @@
     }
    ],
    "titel": "Massive russische Luftangriffe auf die Ukraine vor Waffenruhe",
-   "was": "Wenige Stunden vor einer geplanten Silvester-Waffenruhe hat Russland die Ukraine mit massiven Raketen- und Drohnenangriffen überzogen. Dabei wurden unter anderem Infrastruktur, Wohngebäude und ein Kindergarten beschädigt.",
+   "was": "Wenige Stunden vor Inkrafttreten einer vereinbarten Silvester-Waffenruhe hat Russland die Ukraine mit massiven Raketen- und Drohnenangriffen überzogen. Gleichzeitig findet ein großer Gefangenenaustausch statt.",
    "stufe": 5,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "6da24a6d43e0",
@@ -153,10 +153,14 @@
     {
      "name": "Tagesschau",
      "link": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html"
     }
    ],
    "titel": "Welle intensiver Cyberangriffe trifft Frankreich",
-   "was": "Frankreichs Premierminister Sébastien Lecornu hat vor massiven Cyberangriffen gewarnt, die unter anderem die Website der Nationalversammlung lahmgelegt haben. Er macht Künstliche Intelligenz für Angriffe im industriellen Maßstab verantwortlich.",
+   "was": "Eine Welle von Cyberangriffen von beispielloser Intensität hat staatliche französische Dienste und die Website der Nationalversammlung lahmgelegt. Premierminister Lecornu macht künstliche Intelligenz dafür verantwortlich.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -233,10 +237,10 @@
      "link": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss"
     }
    ],
-   "titel": "Kuba weist US-Vorwürfe zurück und bekräftigt Widerstand nach US-Angriff",
-   "was": "Der kubanische Präsident Miguel Díaz-Canel hat die US-Begründung für den Militärschlag als lächerlich bezeichnet und betont, dass sich das Land nicht beugen werde. Internationale Kritik an dem US-Vorgehen hält an.",
+   "titel": "US-Luftangriffe auf Kuba und internationale Reaktionen",
+   "was": "Nach US-Militärschlägen und Luftangriffen auf Kuba weist die Regierung in Havanna US-Vorwürfe zurück und bekräftigt ihren Widerstand. Internationale Politiker und die Bundesregierung kritisieren den Angriff scharf.",
    "stufe": 5,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "e39d2f6c83ca",
@@ -275,15 +279,22 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "b619b5f3",
+  "620ed920",
+  "0a6749b8",
+  "482d4e76",
+  "8314911c",
+  "a16e28f8",
+  "7d33856e",
+  "32ab5fef",
   "11eaa064",
+  "8e0d6225",
   "1381455c",
   "d75f8752",
-  "b619b5f3",
   "c48be65b",
   "6bcfb33d",
   "4ef7716b",
@@ -311,7 +322,6 @@
   "88c2726d",
   "663ca916",
   "beb192c2",
-  "620ed920",
   "914d7e4e",
   "7e54d1f9",
   "198499dd",
@@ -329,11 +339,7 @@
   "4bf6fb45",
   "9f3e87d9",
   "8b4729ca",
-  "d05f130a",
-  "220a06dd",
-  "d21e994f",
-  "d6d073d1",
-  "66a425ba"
+  "d05f130a"
  ],
- "stand": "2026-12-30T20:07:38+00:00"
+ "stand": "2026-12-30T21:02:22+00:00"
 }
