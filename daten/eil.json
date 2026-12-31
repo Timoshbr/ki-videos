@@ -51,8 +51,8 @@
      "link": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
     }
    ],
-   "titel": "Dutzende Tote bei schwerem Lawinenunglück in Kaschmir",
-   "was": "Ein verheerendes Lawinenunglück hat im indischen Teil Kaschmirs ein Dorf verschüttet. Mindestens 65 Menschen sind ums Leben gekommen.",
+   "titel": "Schwere Lawinenkatastrophe in Kaschmir fordert Dutzende Todesopfer",
+   "was": "Nach heftigen Schneefällen hat eine gewaltige Lawine ein abgelegenes Dorf im Gurez-Tal im indisch kontrollierten Teil Kaschmirs verschüttet. Behörden befürchten mindestens 65 Tote.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -107,8 +107,8 @@
      "link": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes"
     }
    ],
-   "titel": "Iran droht den USA erneut mit Krieg",
-   "was": "Der iranische Außenminister warnte, das Land sei gefechtsbereit und auf einen Krieg vorbereitet, nachdem Berichte über mögliche neue US-Luftangriffe bekannt wurden.",
+   "titel": "Iran droht den USA angesichts möglicher neuer Angriffe mit Krieg",
+   "was": "Der iranische Außenminister hat erklärt, sein Land sei nach Berichten über erneute US-Militärpläne kriegsbereit und voll einsatzfähig.",
    "stufe": 5,
    "bitcoin": "mittel"
   },
@@ -212,7 +212,7 @@
     }
    ],
    "titel": "Russland und Ukraine tauschen hunderte Gefangene während Waffenruhe aus",
-   "was": "Im Rahmen einer 48-stündigen Silvester-Waffenruhe haben Russland und die Ukraine rund 700 Kriegsgefangene ausgetauscht.",
+   "was": "Zum Jahreswechsel haben beide Kriegsparteien im Rahmen einer vereinbarten Feuerpause 700 Kriegsgefangene ausgetauscht, werfen sich jedoch gegenseitig Verstöße vor.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -291,18 +291,23 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
-  "2be14665",
-  "1dd87d29",
+  "6c7b69c7",
   "8314911c",
   "6bcfb33d",
+  "7d9ea583",
+  "3107503c",
+  "718fce58",
+  "7a930ec9",
+  "2be14665",
+  "1dd87d29",
   "4ca95e7a",
   "084a9f34",
   "5955bfb8",
-  "718fce58",
   "4007efcd",
   "4220444a",
   "7b9ad0ea",
@@ -326,7 +331,6 @@
   "770f3a03",
   "350a532b",
   "58cb47aa",
-  "7a930ec9",
   "ec9745af",
   "9355f5b9",
   "ef454db2",
@@ -334,8 +338,6 @@
   "0fe143c7",
   "a794d30b",
   "6ad1c265",
-  "7d9ea583",
-  "3107503c",
   "c2774e20",
   "28858f80",
   "6bf75247",
@@ -345,12 +347,7 @@
   "147efabe",
   "1448d8ae",
   "0c1fe03d",
-  "eb4b58e4",
-  "026ab7dd",
-  "5a1c95b3",
-  "42101da6",
-  "422bd13d",
-  "cd6612c0"
+  "eb4b58e4"
  ],
- "stand": "2026-12-31T17:23:14+00:00"
+ "stand": "2026-12-31T18:17:07+00:00"
 }
