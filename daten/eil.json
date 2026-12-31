@@ -1,6 +1,24 @@
 {
  "ereignisse": [
   {
+   "id": "b8248b618db0",
+   "zeit": "2026-12-31T01:52:39+00:00",
+   "quellen": [
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks"
+    }
+   ],
+   "titel": "Massiver Cyberangriff verursacht Milliardenausfall bei australischem Handelsriesen",
+   "was": "Der australische Supermarkt- und Einzelhandelskonzern Woolworths verzeichnet nach einem schwerwiegenden Hackerangriff Umsatzeinbußen von bis zu einer Milliarde US-Dollar.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "bdfc6f5e807e",
    "zeit": "2026-12-31T00:00:00+00:00",
    "quellen": [
@@ -9,8 +27,8 @@
      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
     }
    ],
-   "titel": "Brennende Öltanker in der Straße von Hormus nach Minentreffern",
-   "was": "In der Straße von Hormus stehen nach Treffern durch Seeminen weitere Öltanker in Brand.",
+   "titel": "Weitere Öltanker in der Straße von Hormus geraten nach Minentreffern in Brand",
+   "was": "In der Straße von Hormus sind erneut Öltanker nach Minenexplosionen in Brand geraten. Die Spannungen in der Region steigen weiter an.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -23,8 +41,8 @@
      "link": "https://www.zdfheute.de/panorama/cyberattacke-hacker-angriffe-europa-100.html"
     }
    ],
-   "titel": "Zahlreiche Cyberattacken auf europäische Banken",
-   "was": "In Europa sind erneut Behörden und Finanzinstitute, darunter eine deutsche Online-Bank, von Hackerangriffen betroffen.",
+   "titel": "Welle von Cyberangriffen trifft europäische Finanzinstitute",
+   "was": "Mehrere Behörden sowie Online-Banken in Europa sind Ziel koordinierter Hackerangriffe geworden.",
    "stufe": 4,
    "bitcoin": "mittel"
   },
@@ -61,10 +79,14 @@
     {
      "name": "Al Jazeera",
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html"
     }
    ],
-   "titel": "Historische Parade in Kalifornien wegen Unwetters verschoben",
-   "was": "Aufgrund historischer Unwetter in Kalifornien wurde die Rose Parade erstmals in ihrer 137-jährigen Geschichte verschoben.",
+   "titel": "Schweres Unwetter in Kalifornien sorgt für Evakuierungen und Ausfälle",
+   "was": "Ein heftiger Wintersturm mit Sturzfluten und schweren Böen zieht über Kalifornien. Zahlreiche Haushalte sind ohne Strom, Evakuierungen wurden veranlasst.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -77,8 +99,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Schwere Angriffe auf Christen in Mosambik",
-   "was": "Bei Terrorangriffen in Mosambik wurden nach Angaben eines Bischofs mehr als 30 Christen enthauptet.",
+   "titel": "Tödliche Angriffe auf Christen in Mosambik",
+   "was": "Bei erneuten Angriffen in Mosambik wurden nach Angaben eines örtlichen Bischofs mehr als 30 Christen enthauptet.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -150,7 +172,7 @@
     }
    ],
    "titel": "Huthi-Rebellen greifen saudi-arabische Infrastruktur an",
-   "was": "Die Huthi-Rebellen haben mehrere Ziele in Saudi-Arabien attackiert, darunter zwei Häfen, einen Flughafen und ein Kraftwerk.",
+   "was": "Die jemenitischen Huthi-Rebellen haben Angriffe auf saudi-arabische Häfen, einen Flughafen und ein Kraftwerk für sich reklamiert.",
    "stufe": 4,
    "bitcoin": "mittel"
   },
@@ -187,8 +209,8 @@
      "link": "https://www.zdfheute.de/politik/ausland/trump-putin-telefonat-ukraine-gefangenenaustausch-100.html"
     }
    ],
-   "titel": "Massive russische Luftangriffe auf die Ukraine vor Feuerpause",
-   "was": "Kurz vor dem geplanten Beginn einer 48-stündigen Neujahrs-Waffenruhe hat Russland ukrainische Städte mit schweren Raketen- und Drohnenangriffen überzogen.",
+   "titel": "Massive Luftangriffe auf die Ukraine vor Ausrufung der Waffenruhe",
+   "was": "Kurz vor dem Inkrafttreten einer zweitägigen Waffenruhe über Silvester wurde die Ukraine erneut von schweren russischen Raketen- und Drohnenangriffen getroffen.",
    "stufe": 5,
    "bitcoin": "gering"
   },
@@ -213,28 +235,6 @@
    "was": "Frankreich meldet eine Welle von Cyberangriffen beispielloser Intensität auf staatliche Einrichtungen, wodurch unter anderem die Website der Nationalversammlung offline ging.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "be3edb511dbb",
-   "zeit": "2026-12-30T08:06:36+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute"
-    },
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html"
-    }
-   ],
-   "titel": "Türkei gibt russisches S-400-System ab",
-   "was": "Um von den USA F-35-Kampfjets erwerben zu können, hat sich die Türkei nach eigenen Angaben vom russischen S-400-Raketensystem getrennt.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -252,10 +252,11 @@
  ],
  "fehler": "",
  "gesehen": [
+  "83f21760",
+  "f67b1456",
   "c5e85a43",
   "686b23e7",
   "422bd13d",
-  "bcb2dd2a",
   "84dd989f",
   "64abe42c",
   "a517b619",
@@ -279,13 +280,7 @@
   "3d4b95c8",
   "a16e28f8",
   "c7773449",
-  "f362d56a",
-  "1a45aaad",
-  "620ed920",
-  "d66526ec",
-  "7d33856e",
-  "7e54d1f9",
-  "201de138"
+  "f362d56a"
  ],
- "stand": "2026-12-31T02:53:42+00:00"
+ "stand": "2026-12-31T03:54:31+00:00"
 }
