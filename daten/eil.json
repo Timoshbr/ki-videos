@@ -1,6 +1,24 @@
 {
  "ereignisse": [
   {
+   "id": "bb80ecd46366",
+   "zeit": "2026-12-31T04:10:29+00:00",
+   "quellen": [
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+    }
+   ],
+   "titel": "Kubanische Führung reagiert nach US-Angriff auf Havanna",
+   "was": "Nach einem US-Angriff auf Havanna hat Kubas Präsident Miguel Díaz-Canel erklärt, sein Land werde sich niemals unterwerfen. Die US-Regierung rief US-Bürger zum Verlassen der Insel auf.",
+   "stufe": 4,
+   "bitcoin": "mittel"
+  },
+  {
    "id": "b8248b618db0",
    "zeit": "2026-12-31T01:52:39+00:00",
    "quellen": [
@@ -13,8 +31,8 @@
      "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks"
     }
    ],
-   "titel": "Massiver Cyberangriff verursacht Milliardenausfall bei australischem Handelsriesen",
-   "was": "Der australische Supermarkt- und Einzelhandelskonzern Woolworths verzeichnet nach einem schwerwiegenden Hackerangriff Umsatzeinbußen von bis zu einer Milliarde US-Dollar.",
+   "titel": "Handelsriese Woolworths beziffert Schäden durch Cyberangriff",
+   "was": "Der australische Supermarktkonzern Woolworths schätzt den Umsatzausfall und die Verluste durch den jüngsten Cyberangriff auf bis zu eine Milliarde Dollar.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -27,8 +45,8 @@
      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
     }
    ],
-   "titel": "Weitere Öltanker in der Straße von Hormus geraten nach Minentreffern in Brand",
-   "was": "In der Straße von Hormus sind erneut Öltanker nach Minenexplosionen in Brand geraten. Die Spannungen in der Region steigen weiter an.",
+   "titel": "Weitere Öltanker in Straße von Hormus in Brand geraten",
+   "was": "In der Straße von Hormus brennen nach Treffern durch Seeminen weitere Öltanker.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -85,8 +103,8 @@
      "link": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html"
     }
    ],
-   "titel": "Schweres Unwetter in Kalifornien sorgt für Evakuierungen und Ausfälle",
-   "was": "Ein heftiger Wintersturm mit Sturzfluten und schweren Böen zieht über Kalifornien. Zahlreiche Haushalte sind ohne Strom, Evakuierungen wurden veranlasst.",
+   "titel": "Rekordsturm in Kalifornien sorgt für Evakuierungen",
+   "was": "Ein historisch schwerer Wintersturm bringt Sturzfluten und Schneefall nach Kalifornien, führt zu Stromausfällen und erfordert Evakuierungen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -99,8 +117,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Tödliche Angriffe auf Christen in Mosambik",
-   "was": "Bei erneuten Angriffen in Mosambik wurden nach Angaben eines örtlichen Bischofs mehr als 30 Christen enthauptet.",
+   "titel": "Grausame Angriffe auf Christen in Mosambik",
+   "was": "Bei neuen gewaltsamen Übergriffen in Mosambik sind nach Angaben eines Bischofs mehr als 30 Christen enthauptet worden.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -209,31 +227,9 @@
      "link": "https://www.zdfheute.de/politik/ausland/trump-putin-telefonat-ukraine-gefangenenaustausch-100.html"
     }
    ],
-   "titel": "Massive Luftangriffe auf die Ukraine vor Ausrufung der Waffenruhe",
-   "was": "Kurz vor dem Inkrafttreten einer zweitägigen Waffenruhe über Silvester wurde die Ukraine erneut von schweren russischen Raketen- und Drohnenangriffen getroffen.",
+   "titel": "Waffenruhe in der Ukraine nach schweren Luftangriffen in Kraft",
+   "was": "Kurz nach massiven russischen Raketen- und Drohnenangriffen ist eine 48-stündige Waffenruhe zwischen Russland und der Ukraine zum Jahreswechsel angelaufen.",
    "stufe": 5,
-   "bitcoin": "gering"
-  },
-  {
-   "id": "6da24a6d43e0",
-   "zeit": "2026-12-30T09:08:05+00:00",
-   "quellen": [
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html"
-    },
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html"
-    }
-   ],
-   "titel": "Neue Welle intensiver Cyberangriffe trifft Frankreich",
-   "was": "Frankreich meldet eine Welle von Cyberangriffen beispielloser Intensität auf staatliche Einrichtungen, wodurch unter anderem die Website der Nationalversammlung offline ging.",
-   "stufe": 4,
    "bitcoin": "gering"
   }
  ],
@@ -252,6 +248,11 @@
  ],
  "fehler": "",
  "gesehen": [
+  "c48be65b",
+  "f9ed10d2",
+  "bb80ecd4",
+  "1e6b3f29",
+  "4f75d718",
   "83f21760",
   "f67b1456",
   "c5e85a43",
@@ -261,7 +262,6 @@
   "64abe42c",
   "a517b619",
   "b8248b61",
-  "4f75d718",
   "48cb750d",
   "18877b4e",
   "481f9ccc",
@@ -275,12 +275,7 @@
   "b4e14c22",
   "bdfc6f5e",
   "0848bfa2",
-  "56fee2a7",
-  "bcc455dd",
-  "3d4b95c8",
-  "a16e28f8",
-  "c7773449",
-  "f362d56a"
+  "56fee2a7"
  ],
- "stand": "2026-12-31T03:54:31+00:00"
+ "stand": "2026-12-31T04:57:51+00:00"
 }
