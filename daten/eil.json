@@ -29,10 +29,14 @@
     {
      "name": "BBC",
      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
     }
    ],
-   "titel": "Rund 60 Tote nach schwerer Lawine in Kaschmir befürchtet",
-   "was": "Nach den heftigsten Schneefällen seit Jahrzehnten hat eine Lawine im indisch verwalteten Teil Kaschmirs ein Dorf verschüttet. Behörden befürchten mindestens 60 Todesopfer.",
+   "titel": "Zahlreiche Tote nach schwerer Lawine im indischen Teil Kaschmirs",
+   "was": "Ein massiver Lawinenabgang hat ein abgelegenes Dorf im indisch kontrollierten Kaschmir verschüttet. Behörden berichten von mindestens 28 bis zu 65 Toten und zahlreichen Vermissten.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -130,7 +134,7 @@
     }
    ],
    "titel": "Woolworths beziffert Umsatzverluste durch Cyberangriffe auf eine Milliarde Dollar",
-   "was": "Der australische Einzelhändler Woolworths meldet nach zwei schweren Cyberangriffen Umsatzausfälle von rund einer Milliarde Dollar.",
+   "was": "Der australische Einzelhandelsriese Woolworths hat infolge von zwei Cyberangriffen Umsatzeinbußen in Höhe von rund einer Milliarde Dollar bekanntgegeben.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -235,11 +239,22 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "3107503c",
+  "dd53a94c",
+  "6cbe4322",
+  "5a73780b",
+  "9a6fa192",
+  "570a053c",
   "1e6b3f29",
+  "a01619ab",
+  "1398c067",
+  "075afbf4",
+  "d5cfdb63",
   "3ce00327",
   "90d879b2",
   "9ef3835b",
@@ -248,7 +263,6 @@
   "d6ecaac5",
   "e2b38de7",
   "805157f5",
-  "3107503c",
   "8314911c",
   "5285df45",
   "58cb47aa",
@@ -269,16 +283,9 @@
   "9e719320",
   "01c23240",
   "2af29ef7",
-  "c74071ac",
   "bb9e6736",
-  "570a053c",
   "1dd87d29",
-  "a517b619",
-  "70a379d5",
-  "388747f2",
-  "3261b271",
-  "c48be65b",
-  "f9ed10d2"
+  "a517b619"
  ],
- "stand": "2026-12-31T10:25:34+00:00"
+ "stand": "2026-12-31T11:22:40+00:00"
 }
