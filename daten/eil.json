@@ -10,7 +10,7 @@
     }
    ],
    "titel": "Brennende Öltanker nach Minentreffern in der Straße von Hormus",
-   "was": "In der strategisch bedeutsamen Straße von Hormus sind weitere Öltanker nach Minenexplosionen in Brand geraten. Der Vorfall heizt die Spannungen im militärischen Konflikt mit dem Iran massiv an.",
+   "was": "In der Straße von Hormus sind nach Minentreffern weitere Öltanker in Brand geraten.",
    "stufe": 4,
    "bitcoin": "hoch"
   },
@@ -23,9 +23,23 @@
      "link": "https://www.zdfheute.de/panorama/cyberattacke-hacker-angriffe-europa-100.html"
     }
    ],
-   "titel": "Welle von Cyberangriffen auf europäische Banken hält an",
-   "was": "In mehreren europäischen Ländern dauern Cyberangriffe auf Behörden und Finanzinstitute an. Unter den betroffenen Institutionen ist auch eine deutsche Online-Bank.",
+   "titel": "Welle von Cyberangriffen trifft europäische Banken",
+   "was": "Hackerangriffe auf europäische Behörden und Finanzinstitute dauern an, betroffen ist unter anderem auch eine Online-Bank in Deutschland.",
    "stufe": 3,
+   "bitcoin": "mittel"
+  },
+  {
+   "id": "d66526ec2713",
+   "zeit": "2026-12-30T21:25:28+00:00",
+   "quellen": [
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html"
+    }
+   ],
+   "titel": "Nordkorea kündigt Ausbau von Langstreckenraketen nach US-Angriffen auf Kuba an",
+   "was": "Als Reaktion auf US-Luftangriffe auf Kuba hat Machthaber Kim Jong-un angekündigt, das nordkoreanische Nukleararsenal aufzustocken und weitere Langstreckenraketen zu stationieren.",
+   "stufe": 4,
    "bitcoin": "mittel"
   },
   {
@@ -49,8 +63,8 @@
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss"
     }
    ],
-   "titel": "Rekordunwetter in Kalifornien führt zu Absage historischer Parade",
-   "was": "Ein verheerender Wintersturm mit schweren Überflutungen sucht Kalifornien heim und beeinträchtigt Millionen Menschen. Erstmals in ihrer 137-jährigen Geschichte musste die traditionsreiche Rose Parade wetterbedingt abgesagt werden.",
+   "titel": "Historische Parade in Kalifornien wegen Unwetters verschoben",
+   "was": "Aufgrund historischer Unwetter in Kalifornien wurde die Rose Parade erstmals in ihrer 137-jährigen Geschichte verschoben.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -63,8 +77,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Tödlicher Angriff auf Christen in Mosambik",
-   "was": "Bei neuen Angriffen in Mosambik wurden nach Angaben eines Bischofs mehr als 30 Christen enthauptet.",
+   "titel": "Dutzende Tote bei Angriffen auf Christen in Mosambik",
+   "was": "Bei den jüngsten Terrorangriffen auf Christen in Mosambik wurden nach Angaben eines Bischofs mehr als 30 Menschen enthauptet.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -135,10 +149,10 @@
      "link": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
     }
    ],
-   "titel": "Huthi-Rebellen greifen saudi-arabische Häfen und Infrastruktur an",
-   "was": "Die jemenitischen Huthi-Rebellen haben mehrere Standorte in Saudi-Arabien attackiert. Getroffen wurden nach Angaben der Rebellen zwei Häfen, ein Flughafen sowie ein Kraftwerk.",
+   "titel": "Huthi-Rebellen greifen saudi-arabische Infrastruktur an",
+   "was": "Die jemenitischen Huthi-Rebellen haben Angriffe auf saudi-arabische Häfen, einen Flughafen und ein Kraftwerk für sich reklamiert.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "f223ace9aaaa",
@@ -173,8 +187,8 @@
      "link": "https://www.zdfheute.de/politik/ausland/trump-putin-telefonat-ukraine-gefangenenaustausch-100.html"
     }
    ],
-   "titel": "Massive russische Luftangriffe auf ukrainische Städte vor Neujahrs-Waffenruhe",
-   "was": "Kurz vor Beginn einer temporären 48-stündigen Feuerpause hat Russland Kiew und andere Städte mit Raketen und Drohnen bombardiert. Die Angriffe führten in mindestens neun Regionen zu schweren Stromausfällen.",
+   "titel": "Massive russische Luftangriffe auf Ukraine vor Neujahrs-Waffenruhe",
+   "was": "Kurz vor Inkrafttreten der 48-stündigen Silvester-Feuerpause hat Russland die Ukraine erneut mit schweren Raketen- und Drohnenangriffen überzogen.",
    "stufe": 5,
    "bitcoin": "gering"
   },
@@ -217,24 +231,10 @@
      "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html"
     }
    ],
-   "titel": "Türkei trennt sich von russischem S-400-System für US-Kampfjets",
-   "was": "Die Türkei hat bestätigt, sich von den russischen S-400-Flugabwehrraketen getrennt zu haben. Ankara strebt damit die Aufhebung von US-Sanktionen und den Erwerb von F-35-Tarnkappenjets an.",
+   "titel": "Türkei gibt russisches S-400-System ab",
+   "was": "Um von den USA F-35-Kampfjets erwerben zu können, hat sich die Türkei nach eigenen Angaben vom russischen S-400-Raketensystem getrennt.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "b8c9694ad563",
-   "zeit": "2026-12-30T06:44:16+00:00",
-   "quellen": [
-    {
-     "name": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
-    }
-   ],
-   "titel": "Cyberangriffe auf asiatische Banken führen zu Millionenschaden",
-   "was": "Vier Hackerangriffe auf asiatische Finanzinstitute führten zu unberechtigten Überweisungen von rund 20 Millionen US-Dollar.",
-   "stufe": 3,
-   "bitcoin": "mittel"
   }
  ],
  "quellen": [
@@ -247,12 +247,19 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
   "64abe42c",
-  "8794a449",
+  "4f75d718",
+  "48cb750d",
+  "18877b4e",
+  "481f9ccc",
+  "00af7407",
+  "dffe6115",
+  "d82ed013",
   "6bcfb33d",
   "9ee2fe3d",
   "bf638d1f",
@@ -275,15 +282,7 @@
   "482d4e76",
   "8314911c",
   "32ab5fef",
-  "11eaa064",
-  "1c25f683",
-  "8e0d6225",
-  "1381455c",
-  "d75f8752",
-  "c48be65b",
-  "4ef7716b",
-  "29659ade",
-  "cb3ce78a"
+  "11eaa064"
  ],
- "stand": "2026-12-31T00:57:45+00:00"
+ "stand": "2026-12-31T01:59:34+00:00"
 }
