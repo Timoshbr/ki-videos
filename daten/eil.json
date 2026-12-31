@@ -1,6 +1,20 @@
 {
  "ereignisse": [
   {
+   "id": "570a053cf0cf",
+   "zeit": "2026-12-31T05:01:21+00:00",
+   "quellen": [
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
+    }
+   ],
+   "titel": "Tod des iranischen Ayatollah Khamenei bei US-israelischem Angriff",
+   "was": "Ein früher Angriff der US-amerikanisch-israelischen Offensive hat den iranischen Ayatollah Ali Khamenei und Spitzenmilitärs getötet, woraufhin das Regime auf Plan 110 umschaltete.",
+   "stufe": 5,
+   "bitcoin": "hoch"
+  },
+  {
    "id": "bb80ecd46366",
    "zeit": "2026-12-31T04:10:29+00:00",
    "quellen": [
@@ -19,6 +33,20 @@
    "bitcoin": "mittel"
   },
   {
+   "id": "83f217604e80",
+   "zeit": "2026-12-31T03:26:20+00:00",
+   "quellen": [
+    {
+     "name": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+    }
+   ],
+   "titel": "Rekordschäden durch Kryptohacks im Jahr 2026",
+   "was": "Die Verluste durch Krypto-Hacks haben sich 2026 auf einen Rekordwert von 9,1 Milliarden Dollar beziehungsweise insgesamt 10 Milliarden verdreifacht, wobei Binance den Großteil ausmachte.",
+   "stufe": 4,
+   "bitcoin": "hoch"
+  },
+  {
    "id": "b8248b618db0",
    "zeit": "2026-12-31T01:52:39+00:00",
    "quellen": [
@@ -31,9 +59,27 @@
      "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks"
     }
    ],
-   "titel": "Handelsriese Woolworths beziffert Schäden durch Cyberangriff",
-   "was": "Der australische Supermarktkonzern Woolworths schätzt den Umsatzausfall und die Verluste durch den jüngsten Cyberangriff auf bis zu eine Milliarde Dollar.",
-   "stufe": 3,
+   "titel": "Cyberangriffe auf Woolworths verursachen enorme Schäden",
+   "was": "Der Handelsriese Woolworths hat infolge von Cyberangriffen Schäden durch Umsatzeinbußen in Höhe von einer Milliarde beziehungsweise 647 Millionen Dollar beziffert.",
+   "stufe": 4,
+   "bitcoin": "gering"
+  },
+  {
+   "id": "d82ed0133523",
+   "zeit": "2026-12-31T00:40:46+00:00",
+   "quellen": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "titel": "Al-Jazeera-Kameramann bei Drohnenangriff in Sudan getötet",
+   "was": "Der Al-Jazeera-Kameramann Al-Tayeb Hassan (Eltayib Hassan) wurde bei einem Drohnenangriff auf ein Hotel in der sudanesischen Stadt Gedaref getötet.",
+   "stufe": 4,
    "bitcoin": "gering"
   },
   {
@@ -161,76 +207,6 @@
    "was": "Nach dem Einsturz eines Wohnhauses in Leverkusen mit acht Toten wurde Haftbefehl wegen Mordverdachts gegen einen 56-jährigen Bewohner erlassen.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "296892d0a336",
-   "zeit": "2026-12-30T11:25:00+00:00",
-   "quellen": [
-    {
-     "name": "ZDFheute",
-     "link": "https://www.zdfheute.de/politik/deutschland/anschlagsplan-suedbaden-ermittlungen-bundesanwaltschaft-russland-100.html"
-    }
-   ],
-   "titel": "Bundesanwaltschaft ermittelt wegen mutmaßlichem Anschlagsplan in Südbaden",
-   "was": "Die Bundesanwaltschaft hat die Ermittlungen zu einem vereitelten Anschlagsplan gegen einen Hersteller von Drohnenbauteilen übernommen. Hinter dem Plan vermuten die Behörden russische Akteure.",
-   "stufe": 4,
-   "bitcoin": "gering"
-  },
-  {
-   "id": "027ed96aa7b3",
-   "zeit": "2026-12-30T09:34:05+00:00",
-   "quellen": [
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
-    }
-   ],
-   "titel": "Huthi-Rebellen greifen saudi-arabische Infrastruktur an",
-   "was": "Die jemenitischen Huthi-Rebellen haben Angriffe auf saudi-arabische Häfen, einen Flughafen und ein Kraftwerk für sich reklamiert.",
-   "stufe": 4,
-   "bitcoin": "mittel"
-  },
-  {
-   "id": "f223ace9aaaa",
-   "zeit": "2026-12-30T09:10:03+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/ukraine-blasts-ring-out-across-kyiv"
-    },
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
-    },
-    {
-     "name": "ZDFheute",
-     "link": "https://www.zdfheute.de/politik/ausland/trump-putin-telefonat-ukraine-gefangenenaustausch-100.html"
-    }
-   ],
-   "titel": "Waffenruhe in der Ukraine nach schweren Luftangriffen in Kraft",
-   "was": "Kurz nach massiven russischen Raketen- und Drohnenangriffen ist eine 48-stündige Waffenruhe zwischen Russland und der Ukraine zum Jahreswechsel angelaufen.",
-   "stufe": 5,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -248,6 +224,13 @@
  ],
  "fehler": "",
  "gesehen": [
+  "1dd87d29",
+  "a517b619",
+  "e3a40508",
+  "570a053c",
+  "70a379d5",
+  "388747f2",
+  "3261b271",
   "c48be65b",
   "f9ed10d2",
   "bb80ecd4",
@@ -260,7 +243,6 @@
   "422bd13d",
   "84dd989f",
   "64abe42c",
-  "a517b619",
   "b8248b61",
   "48cb750d",
   "18877b4e",
@@ -273,9 +255,7 @@
   "9ee2fe3d",
   "bf638d1f",
   "b4e14c22",
-  "bdfc6f5e",
-  "0848bfa2",
-  "56fee2a7"
+  "bdfc6f5e"
  ],
- "stand": "2026-12-31T04:57:51+00:00"
+ "stand": "2026-12-31T05:55:07+00:00"
 }
