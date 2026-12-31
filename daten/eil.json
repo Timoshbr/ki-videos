@@ -10,7 +10,7 @@
     }
    ],
    "titel": "IS-Terroristen enthaupten Dutzende Katholiken in Mosambik",
-   "was": "Im Norden Mosambiks haben Extremisten des Islamischen Staats bei Angriffen auf Kirchen 34 Katholiken enthauptet.",
+   "was": "Im Norden Mosambiks haben Kämpfer des Islamischen Staats 34 Katholiken bei Angriffen auf Kirchen enthauptet.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -65,8 +65,8 @@
      "link": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
     }
    ],
-   "titel": "Schwere Lawinenkatastrophe in Kaschmir fordert zahlreiche Todesopfer",
-   "was": "Bei einem gewaltigen Lawinenabgang im indisch kontrollierten Teil Kaschmirs wurde ein ganzes Dorf verschüttet. Es werden mindestens 65 Todesopfer befürchtet.",
+   "titel": "Katastrophaler Lawinenabgang in Kaschmir fordert Dutzende Todesopfer",
+   "was": "Eine schwere Lawine hat ein abgelegenes Dorf im indisch kontrollierten Teil Kaschmirs verschüttet. Es wurden bereits mindestens 31 bis 65 Tote geborgen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -97,10 +97,14 @@
     {
      "name": "France 24",
      "link": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people"
+    },
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/video/panorama-tuerkei-busunglueck-tote-video-100.html"
     }
    ],
-   "titel": "Tödliches Busunglück in der Türkei",
-   "was": "Bei einem Busunglück im Nordosten der Türkei sind mindestens 23 Menschen ums Leben gekommen, als der Bus auf vereister Fahrbahn abkam.",
+   "titel": "Zahlreiche Tote bei schwerem Busunglück in der Türkei",
+   "was": "Im Osten der Türkei sind bei einem Busunglück mindestens 23 Menschen ums Leben gekommen und 25 weitere verletzt worden.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -225,8 +229,8 @@
      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
     }
    ],
-   "titel": "Russland und Ukraine vollziehen großen Gefangenenaustausch",
-   "was": "Trotz gegenseitiger Vorwürfe über Verletzungen einer temporären Waffenruhe haben Russland und die Ukraine rund 700 Kriegsgefangene ausgetauscht.",
+   "titel": "Großer Gefangenenaustausch zwischen Russland und der Ukraine",
+   "was": "Russland und die Ukraine haben ungeachtet gegenseitiger Vorwürfe von Verstößen gegen die Neujahrswaffenruhe jeweils 350 Kriegsgefangene ausgetauscht.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -247,8 +251,8 @@
      "link": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
     }
    ],
-   "titel": "Al-Jazeera-Kameramann im Sudan getötet",
-   "was": "Ein Kameramann des Senders Al Jazeera ist bei einem Drohnenangriff auf ein Hotel im Sudan getötet worden.",
+   "titel": "Al-Jazeera-Kameramann bei Drohnenangriff im Sudan getötet",
+   "was": "Ein Kameramann des Nachrichtensenders Al Jazeera ist bei einem Drohnenangriff auf ein Hotel im Sudan getötet worden. Die UNO verurteilte den Angriff.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -265,20 +269,6 @@
    "was": "In der Straße von Hormus brennen nach Treffern durch Seeminen weitere Öltanker.",
    "stufe": 5,
    "bitcoin": "hoch"
-  },
-  {
-   "id": "bcc455dd00fd",
-   "zeit": "2026-12-30T22:46:00+00:00",
-   "quellen": [
-    {
-     "name": "ZDFheute",
-     "link": "https://www.zdfheute.de/panorama/cyberattacke-hacker-angriffe-europa-100.html"
-    }
-   ],
-   "titel": "Welle von Cyberangriffen trifft europäische Finanzinstitute",
-   "was": "Mehrere Behörden sowie Online-Banken in Europa sind Ziel koordinierter Hackerangriffe geworden.",
-   "stufe": 4,
-   "bitcoin": "mittel"
   }
  ],
  "quellen": [
@@ -296,11 +286,12 @@
  ],
  "fehler": "",
  "gesehen": [
+  "8253e7c0",
+  "0481d45d",
   "3a5b7fcc",
   "8314911c",
   "6bcfb33d",
   "3b4e4555",
-  "0481d45d",
   "09a05b91",
   "214d16d0",
   "9f6f8dcc",
@@ -326,11 +317,7 @@
   "718fce58",
   "2be14665",
   "1dd87d29",
-  "4ca95e7a",
-  "084a9f34",
-  "5955bfb8",
-  "4007efcd",
-  "4220444a"
+  "4ca95e7a"
  ],
- "stand": "2026-12-31T22:14:08+00:00"
+ "stand": "2026-12-31T22:56:22+00:00"
 }
