@@ -10,7 +10,7 @@
     }
    ],
    "titel": "Mordermittlungen nach Hauseinsturz in Leverkusen",
-   "was": "Nach dem Hauseinsturz mit acht Toten in Leverkusen hat die Staatsanwaltschaft Haftbefehl wegen des dringenden Tatverdachts auf achtfachen Mord gegen einen Hausbewohner erwirkt.",
+   "was": "Nach dem Einsturz eines Wohnhauses in Leverkusen mit acht Toten ermittelt die Staatsanwaltschaft wegen achtfachen Mordverdachts gegen einen Bewohner. Die Rettungsarbeiten vor Ort wurden beendet.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -43,8 +43,8 @@
      "link": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
     }
    ],
-   "titel": "Schwere Lawinenkatastrophe in Kaschmir mit über 60 Toten",
-   "was": "Nach den schwersten Schneefällen seit Jahrzehnten hat eine gewaltige Lawine im indisch kontrollierten Teil Kaschmirs ein Dorf verschüttet. Mindestens 65 Menschen kamen ums Leben.",
+   "titel": "Schwere Lawinenkatastrophe in Kaschmir",
+   "was": "Eine gewaltige Lawine hat ein abgelegenes Dorf im indisch kontrollierten Teil von Kaschmir verschüttet. Mindestens 65 Menschen kamen ums Leben, Rettungskräfte suchen nach weiteren Vermissten.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -71,10 +71,14 @@
     {
      "name": "BBC",
      "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people"
     }
    ],
-   "titel": "Schweres Busunglück in der Türkei",
-   "was": "Ein Reisebus ist auf dem Weg nach Georgien auf glatter Fahrbahn von einer Bergstraße abgekommen und einen Hang hinabgestürzt. Mindestens 23 Menschen starben, 25 weitere wurden verletzt.",
+   "titel": "Schweres Busunglück im Nordosten der Türkei",
+   "was": "Ein mit Touristen besetzter Reisebus ist auf einer vereisten Gebirgsstraße verunglückt und einen Abhang hinabgestürzt. Mindestens 23 Menschen starben, 25 weitere wurden verletzt.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -91,8 +95,8 @@
      "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
     }
    ],
-   "titel": "Iran erklärt Gefechtsbereitschaft nach Berichten über drohende US-Angriffe",
-   "was": "Der iranische Außenminister erklärte, sein Land sei für einen Krieg voll einsatzbereit, nachdem Medienberichte über US-Pläne für einen großangelegten Militärschlag bekannt wurden.",
+   "titel": "Iran erklärt Gefechtsbereitschaft nach Berichten über US-Angriffspläne",
+   "was": "Irans Außenminister hat die Streitkräfte des Landes für kriegsbereit erklärt. Die Äußerungen folgten auf Berichte über erneute militärische Angriffsüberlegungen von US-Präsident Trump.",
    "stufe": 5,
    "bitcoin": "mittel"
   },
@@ -119,10 +123,14 @@
     {
      "name": "France 24",
      "link": "https://www.france24.com/en/video/20261231-cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss"
     }
    ],
-   "titel": "Kubanische Führung kündigt nach US-Luftangriffen Widerstand an",
-   "was": "Nach US-Luftangriffen auf Havanna erklärte Kubas Präsident Miguel Díaz-Canel, dass sein Land vor den USA niemals in die Knie gehen werde.",
+   "titel": "Kubanische Führung kündigt Widerstand gegen USA an",
+   "was": "Nach US-Luftangriffen auf Havanna hat Kubas Präsident Miguel Díaz-Canel Widerstand angekündigt und betont, sich den USA nicht zu beugen. Gleichzeitig widerspricht ein CIA-Bericht den offiziellen Begründungen Washingtons für den Angriff.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -181,10 +189,14 @@
     {
      "name": "NPR",
      "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
     }
    ],
-   "titel": "48-stündige Silvester-Waffenruhe zwischen Russland und der Ukraine",
-   "was": "Zwischen Russland und der Ukraine hat über den Jahreswechsel eine zweitägige Feuerpause begonnen, begleitet von weiteren Gefangenenaustauschen.",
+   "titel": "Silvester-Waffenruhe und Gefangenenaustausch zwischen Russland und Ukraine",
+   "was": "Begleitet von einer 48-stündigen US-vermittelten Waffenruhe haben Russland und die Ukraine einen großangelegten Gefangenenaustausch von über 3.400 Soldaten vollzogen. Die Waffenruhe hielt zunächst weitgehend an.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -199,10 +211,14 @@
     {
      "name": "BBC",
      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
     }
    ],
-   "titel": "Tötung eines Al-Jazeera-Kameramanns im Sudan",
-   "was": "Bei einem Drohnenangriff auf ein Hotel in der sudanesischen Stadt Gedaref wurde der Al-Jazeera-Kameramann Al-Tayeb Hassan getötet.",
+   "titel": "Al-Jazeera-Kameramann bei Drohnenangriff im Sudan getötet",
+   "was": "Bei einem Drohnenangriff auf ein Hotel in der sudanesischen Stadt Gedaref wurde ein Al-Jazeera-Kameramann zusammen mit weiteren Zivilisten getötet. Der Vorfall ereignete sich inmitten wachsender militärischer Spannungen zwischen dem Sudan und Äthiopien.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -259,36 +275,48 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "e2b38de7",
+  "82a79990",
+  "9355f5b9",
+  "ef454db2",
+  "6c56d0cc",
+  "0fe143c7",
+  "a794d30b",
+  "6ad1c265",
+  "7d9ea583",
+  "3107503c",
+  "c2774e20",
+  "8314911c",
+  "28858f80",
   "7a930ec9",
   "8253e7c0",
   "6bf75247",
   "f7ccd8e1",
   "5285df45",
   "8a2a7ea2",
-  "7d9ea583",
   "147efabe",
   "1448d8ae",
-  "8314911c",
   "0c1fe03d",
   "eb4b58e4",
   "dd53a94c",
   "f8195a17",
   "026ab7dd",
   "5a1c95b3",
+  "ed45accc",
+  "1e55cb7f",
   "42101da6",
   "422bd13d",
   "cd6612c0",
   "201de138",
-  "3107503c",
   "6cbe4322",
   "58cb47aa",
   "5a73780b",
   "9a6fa192",
-  "6ad1c265",
   "fbdac60c",
   "798d89d9",
   "1e6b3f29",
@@ -306,11 +334,7 @@
   "d760c371",
   "114ffa52",
   "214d16d0",
-  "1a6f6e0b",
-  "7d526d18",
-  "e2b38de7",
-  "1d54f63a",
-  "3c5e334f"
+  "1a6f6e0b"
  ],
- "stand": "2026-12-31T13:27:39+00:00"
+ "stand": "2026-12-31T14:27:46+00:00"
 }
