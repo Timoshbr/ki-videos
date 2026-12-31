@@ -33,11 +33,19 @@
     {
      "name": "NPR",
      "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
     }
    ],
-   "titel": "Zahlreiche Tote nach schwerer Lawine im indischen Teil Kaschmirs",
-   "was": "Ein massiver Lawinenabgang hat ein abgelegenes Dorf im indisch kontrollierten Kaschmir verschüttet. Behörden berichten von mindestens 28 bis zu 65 Toten und zahlreichen Vermissten.",
-   "stufe": 3,
+   "titel": "Schwere Lawinenkatastrophe in Kaschmir",
+   "was": "Ein schwerer Lawinenabgang hat ein abgelegenes Dorf im indisch kontrollierten Kaschmir verschüttet. Mindestens 65 Menschen kamen ums Leben.",
+   "stufe": 4,
    "bitcoin": "gering"
   },
   {
@@ -59,11 +67,15 @@
     {
      "name": "New York Times",
      "link": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Mindestens 23 Tote bei schwerem Busunglück in der Türkei",
-   "was": "Ein mit Silvester-Urlaubern besetzter Reisebus ist im Osten der Türkei bei Glätte von der Straße abgekommen und einen Abhang hinabgestürzt. Mindestens 23 Menschen kamen ums Leben, 25 weitere wurden verletzt.",
-   "stufe": 3,
+   "titel": "Schweres Busunglück in der Türkei",
+   "was": "Ein Reisebus ist auf dem Weg nach Georgien auf glatter Fahrbahn von einer Bergstraße abgekommen und einen Hang hinabgestürzt. Mindestens 23 Menschen starben, 25 weitere wurden verletzt.",
+   "stufe": 4,
    "bitcoin": "gering"
   },
   {
@@ -73,12 +85,16 @@
     {
      "name": "New York Times",
      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
     }
    ],
-   "titel": "Tod des iranischen Ayatollah Khamenei bei US-israelischem Angriff",
-   "was": "Ein früher Angriff der US-amerikanisch-israelischen Offensive hat den iranischen Ayatollah Ali Khamenei und Spitzenmilitärs getötet, woraufhin das Regime auf Plan 110 umschaltete.",
+   "titel": "Eskalation zwischen Iran und den USA",
+   "was": "Nach US-Angriffen und dem Tod von Ayatollah Khamenei zeigt sich der Iran nach eigenen Angaben bereit für einen umfassenden Krieg. Der iranische Außenminister erklärte, man sei kriegsbereit.",
    "stufe": 5,
-   "bitcoin": "hoch"
+   "bitcoin": "mittel"
   },
   {
    "id": "bb80ecd46366",
@@ -181,8 +197,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Al-Jazeera-Kameramann bei Drohnenangriff im Sudan getötet",
-   "was": "Bei einem Drohnenangriff auf ein Hotel in der sudanesischen Stadt Gedaref ist ein Kameramann des Senders Al Jazeera ums Leben gekommen.",
+   "titel": "Tötung eines Al-Jazeera-Kameramanns im Sudan",
+   "was": "Bei einem Drohnenangriff auf ein Hotel in der sudanesischen Stadt Gedaref wurde der Al-Jazeera-Kameramann Al-Tayeb Hassan getötet.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -244,12 +260,24 @@
  ],
  "fehler": "",
  "gesehen": [
+  "7d9ea583",
+  "f8195a17",
+  "5a1c95b3",
+  "1e55cb7f",
+  "42101da6",
+  "422bd13d",
+  "cd6612c0",
+  "201de138",
+  "8314911c",
   "3107503c",
   "dd53a94c",
   "6cbe4322",
+  "58cb47aa",
   "5a73780b",
   "9a6fa192",
+  "6ad1c265",
   "570a053c",
+  "798d89d9",
   "1e6b3f29",
   "a01619ab",
   "1398c067",
@@ -263,9 +291,7 @@
   "d6ecaac5",
   "e2b38de7",
   "805157f5",
-  "8314911c",
   "5285df45",
-  "58cb47aa",
   "d760c371",
   "114ffa52",
   "214d16d0",
@@ -278,14 +304,8 @@
   "82a69608",
   "9a70c5bf",
   "d299b023",
-  "201de138",
   "c5f17a58",
-  "9e719320",
-  "01c23240",
-  "2af29ef7",
-  "bb9e6736",
-  "1dd87d29",
-  "a517b619"
+  "2af29ef7"
  ],
- "stand": "2026-12-31T11:22:40+00:00"
+ "stand": "2026-12-31T12:19:43+00:00"
 }
