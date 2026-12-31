@@ -1,6 +1,20 @@
 {
  "ereignisse": [
   {
+   "id": "9f6f8dccdddc",
+   "zeit": "2026-12-31T21:10:22+00:00",
+   "quellen": [
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html"
+    }
+   ],
+   "titel": "IS-Kämpfer enthaupten Dutzende Katholiken in Mosambik",
+   "was": "Milizen des Islamischen Staats haben bei einem verheerenden Überfall im Norden Mosambiks mindestens 34 Katholiken ermordet. Die Region leidet unter einer Serie gezielter Angriffe auf Kirchengemeinden.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "e2b38de76473",
    "zeit": "2026-12-31T07:57:00+00:00",
    "quellen": [
@@ -51,8 +65,8 @@
      "link": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
     }
    ],
-   "titel": "Schwere Lawinenkatastrophe in Kaschmir fordert Dutzende Menschenleben",
-   "was": "Im indisch kontrollierten Teil von Kaschmir hat eine gewaltige Lawine ein ganzes Dorf verschüttet. Behörden befürchten mindestens 65 Todesopfer, während Rettungs- und Bergungsarbeiten andauern.",
+   "titel": "Schwere Lawinenkatastrophe in Kaschmir fordert zahlreiche Todesopfer",
+   "was": "Nach heftigen Schneefällen hat eine gewaltige Lawine im indisch kontrollierten Teil Kaschmirs ein Bergdorf verschüttet. Behörden befürchten mindestens 65 Todesopfer, während Rettungskräfte nach Vermissten suchen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -145,10 +159,10 @@
      "link": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "Kuba kündigt nach US-Luftangriffen erneuten Widerstand an",
-   "was": "Kubas Präsident Díaz-Canel bekräftigte nach US-Angriffen auf Havanna, dass Kuba niemals vor den USA kapitulieren werde. Ein CIA-Bericht stellt Trumps Begründung für die Angriffe infrage.",
+   "titel": "Spannungen zwischen Kuba und den USA halten nach Luftangriffen an",
+   "was": "Nach US-Militärschlägen gegen Havanna hat Kuba Flugabwehrgeschütze in der Hauptstadt postiert und ruft gleichzeitig zum Dialog auf. Die USA bemühen sich unterdessen um die Ausreise gestrandeter US-Bürger.",
    "stufe": 4,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "83f217604e80",
@@ -211,8 +225,8 @@
      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
     }
    ],
-   "titel": "Russland und Ukraine tauschen hunderte Kriegsgefangene aus",
-   "was": "Beide Kriegsparteien haben zum Jahreswechsel einen großen Gefangenenaustausch von rund 700 Soldaten abgeschlossen. Zugleich werfen sich beide Seiten Brüche der vereinbarten Waffenruhe vor.",
+   "titel": "Russland und Ukraine vollziehen großen Gefangenenaustausch",
+   "was": "Trotz gegenseitiger Vorwürfe über Verletzungen einer temporären Waffenruhe haben Russland und die Ukraine rund 700 Kriegsgefangene ausgetauscht.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -265,20 +279,6 @@
    "was": "Mehrere Behörden sowie Online-Banken in Europa sind Ziel koordinierter Hackerangriffe geworden.",
    "stufe": 4,
    "bitcoin": "mittel"
-  },
-  {
-   "id": "d66526ec2713",
-   "zeit": "2026-12-30T21:25:28+00:00",
-   "quellen": [
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html"
-    }
-   ],
-   "titel": "Nordkorea kündigt Ausbau von Langstreckenraketen an",
-   "was": "Als Reaktion auf US-Angriffe auf Kuba kündigte Machthaber Kim Jong-un den beschleunigten Ausbau des nordkoreanischen Raketen- und Nukleararsenals an.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -296,14 +296,21 @@
  ],
  "fehler": "",
  "gesehen": [
+  "09a05b91",
+  "214d16d0",
+  "9f6f8dcc",
+  "8314911c",
+  "6bcfb33d",
+  "16f7530a",
+  "fbdac60c",
+  "10912b61",
+  "b87586ce",
   "8dd57117",
   "201de138",
   "7d9ea583",
   "0182f539",
   "80a57830",
   "baef86e3",
-  "8314911c",
-  "6bcfb33d",
   "91393f87",
   "49be52e8",
   "f8195a17",
@@ -330,14 +337,7 @@
   "5b3d46b3",
   "44d5f9b3",
   "47c4284c",
-  "f47d0c48",
-  "e6628fd0",
-  "e2b38de7",
-  "937c3333",
-  "c04a25fd",
-  "770f3a03",
-  "350a532b",
-  "58cb47aa"
+  "f47d0c48"
  ],
- "stand": "2026-12-31T20:42:22+00:00"
+ "stand": "2026-12-31T21:24:26+00:00"
 }
