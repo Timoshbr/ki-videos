@@ -1,6 +1,20 @@
 {
  "ereignisse": [
   {
+   "id": "bdfc6f5e807e",
+   "zeit": "2026-12-31T00:00:00+00:00",
+   "quellen": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
+    }
+   ],
+   "titel": "Brennende Öltanker nach Minentreffern in der Straße von Hormus",
+   "was": "In der strategisch bedeutsamen Straße von Hormus sind weitere Öltanker nach Minenexplosionen in Brand geraten. Der Vorfall heizt die Spannungen im militärischen Konflikt mit dem Iran massiv an.",
+   "stufe": 4,
+   "bitcoin": "hoch"
+  },
+  {
    "id": "bcc455dd00fd",
    "zeit": "2026-12-30T22:46:00+00:00",
    "quellen": [
@@ -9,10 +23,10 @@
      "link": "https://www.zdfheute.de/panorama/cyberattacke-hacker-angriffe-europa-100.html"
     }
    ],
-   "titel": "Welle von Cyberattacken auf europäische Banken und Behörden",
-   "was": "Mehrere Behörden und Finanzinstitute in Europa, darunter auch eine Online-Bank in Deutschland, wurden Ziel von Hackerangriffen.",
+   "titel": "Welle von Cyberangriffen auf europäische Banken hält an",
+   "was": "In mehreren europäischen Ländern dauern Cyberangriffe auf Behörden und Finanzinstitute an. Unter den betroffenen Institutionen ist auch eine deutsche Online-Bank.",
    "stufe": 3,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "a018bc8157ac",
@@ -29,10 +43,14 @@
     {
      "name": "BBC",
      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss"
     }
    ],
-   "titel": "Schwere Unwetter und Überschwemmungen in Kalifornien",
-   "was": "Ein heftiger Wintersturm sorgt in Kalifornien weiterhin für Sturzfluten, Überschwemmungen und schwere Schäden.",
+   "titel": "Rekordunwetter in Kalifornien führt zu Absage historischer Parade",
+   "was": "Ein verheerender Wintersturm mit schweren Überflutungen sucht Kalifornien heim und beeinträchtigt Millionen Menschen. Erstmals in ihrer 137-jährigen Geschichte musste die traditionsreiche Rose Parade wetterbedingt abgesagt werden.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -117,10 +135,10 @@
      "link": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
     }
    ],
-   "titel": "Huthi-Rebellen greifen Infrastruktur in Saudi-Arabien an",
-   "was": "Die Huthi-Rebellen im Jemen haben Angriffe auf vier Ziele in Saudi-Arabien reklamiert, darunter zwei Häfen, ein Flughafen und ein Kraftwerk.",
+   "titel": "Huthi-Rebellen greifen saudi-arabische Häfen und Infrastruktur an",
+   "was": "Die jemenitischen Huthi-Rebellen haben mehrere Standorte in Saudi-Arabien attackiert. Getroffen wurden nach Angaben der Rebellen zwei Häfen, ein Flughafen sowie ein Kraftwerk.",
    "stufe": 4,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "f223ace9aaaa",
@@ -155,8 +173,8 @@
      "link": "https://www.zdfheute.de/politik/ausland/trump-putin-telefonat-ukraine-gefangenenaustausch-100.html"
     }
    ],
-   "titel": "Massive russische Luftangriffe auf die Ukraine vor Waffenruhe",
-   "was": "Kurz vor Inkrafttreten einer 48-stündigen Feuerpause hat Russland die Ukraine erneut mit einer Welle von Raketen und Drohnen angegriffen, was zu großflächigen Strom- und Heizungsausfällen führte.",
+   "titel": "Massive russische Luftangriffe auf ukrainische Städte vor Neujahrs-Waffenruhe",
+   "was": "Kurz vor Beginn einer temporären 48-stündigen Feuerpause hat Russland Kiew und andere Städte mit Raketen und Drohnen bombardiert. Die Angriffe führten in mindestens neun Regionen zu schweren Stromausfällen.",
    "stufe": 5,
    "bitcoin": "gering"
   },
@@ -199,8 +217,8 @@
      "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html"
     }
    ],
-   "titel": "Türkei gibt russische S-400-Abwehrsysteme ab",
-   "was": "Die Türkei hat nach eigenen Angaben das russische Raketenabwehrsystem S-400 außer Dienst gestellt, um den Kauf von F-35-Kampfjets aus den USA zu ermöglichen.",
+   "titel": "Türkei trennt sich von russischem S-400-System für US-Kampfjets",
+   "was": "Die Türkei hat bestätigt, sich von den russischen S-400-Flugabwehrraketen getrennt zu haben. Ankara strebt damit die Aufhebung von US-Sanktionen und den Erwerb von F-35-Tarnkappenjets an.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -217,52 +235,6 @@
    "was": "Vier Hackerangriffe auf asiatische Finanzinstitute führten zu unberechtigten Überweisungen von rund 20 Millionen US-Dollar.",
    "stufe": 3,
    "bitcoin": "mittel"
-  },
-  {
-   "id": "8d6fadbae26e",
-   "zeit": "2026-12-30T01:23:57+00:00",
-   "quellen": [
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
-    },
-    {
-     "name": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html"
-    },
-    {
-     "name": "NPR",
-     "link": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike"
-    },
-    {
-     "name": "ZDFheute",
-     "link": "https://www.zdfheute.de/politik/ausland/usa-kuba-angriff-bundesregierung-deutschland-kritik-voelkerrecht-100.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss"
-    }
-   ],
-   "titel": "Reaktionen auf US-Luftangriffe auf Kuba und nordkoreanische Drohungen",
-   "was": "Nach den US-Angriffen auf Kuba kündigte Nordkoreas Machthaber Kim Jong-un die Stationierung weiterer Langstreckenraketen an. Kubas Führung wies die Angriffe scharf zurück.",
-   "stufe": 5,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -275,22 +247,28 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "64abe42c",
+  "8794a449",
+  "6bcfb33d",
+  "9ee2fe3d",
+  "bf638d1f",
+  "b4e14c22",
+  "bdfc6f5e",
   "0848bfa2",
   "56fee2a7",
   "bcc455dd",
   "3d4b95c8",
   "a16e28f8",
   "c7773449",
+  "f362d56a",
   "1a45aaad",
   "620ed920",
   "d66526ec",
   "7d33856e",
-  "6bcfb33d",
   "7e54d1f9",
   "201de138",
   "0a6749b8",
@@ -305,18 +283,7 @@
   "c48be65b",
   "4ef7716b",
   "29659ade",
-  "cb3ce78a",
-  "48e27389",
-  "fc088c59",
-  "88cea6a8",
-  "1f515d8f",
-  "78aa4b69",
-  "6b563946",
-  "d3f18851",
-  "579d154e",
-  "64abe42c",
-  "e2b38de7",
-  "bb1a79fa"
+  "cb3ce78a"
  ],
- "stand": "2026-12-30T23:53:52+00:00"
+ "stand": "2026-12-31T00:57:45+00:00"
 }
