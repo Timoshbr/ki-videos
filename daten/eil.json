@@ -9,8 +9,8 @@
      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html"
     }
    ],
-   "titel": "Mordermittlungen nach Hauseinsturz in Leverkusen",
-   "was": "Nach dem Einsturz eines Wohnhauses in Leverkusen mit acht Toten ermittelt die Staatsanwaltschaft wegen achtfachen Mordverdachts gegen einen Bewohner. Die Rettungsarbeiten vor Ort wurden beendet.",
+   "titel": "Haftbefehl wegen Mordverdachts nach Hauseinsturz in Leverkusen",
+   "was": "Nach dem Einsturz eines Wohnhauses in Leverkusen mit acht Toten wurde Haftbefehl wegen achtfachen Mordes gegen einen 56-jährigen Bewohner erlassen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -45,10 +45,14 @@
     {
      "name": "ZDFheute",
      "link": "https://www.zdfheute.de/video/panorama-indien-lawine-kaschmir-video-100.html"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
     }
    ],
-   "titel": "Schwere Lawinenkatastrophe in Kaschmir fordert Dutzende Todesopfer",
-   "was": "Eine gewaltige Lawine hat im indisch kontrollierten Teil Kaschmirs ein Dorf verschüttet. Behörden befürchten mindestens 65 Tote.",
+   "titel": "Dutzende Tote bei schwerem Lawinenunglück in Kaschmir",
+   "was": "Ein verheerendes Lawinenunglück hat im indischen Teil Kaschmirs ein Dorf verschüttet. Mindestens 65 Menschen sind ums Leben gekommen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -81,8 +85,8 @@
      "link": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people"
     }
    ],
-   "titel": "Tödlicher Busunfall in der Türkei",
-   "was": "Bei einem Busunglück auf eisiger Straße im Nordosten der Türkei sind mindestens 23 Menschen auf dem Weg zu Silvesterfeierlichkeiten gestorben.",
+   "titel": "Tödliches Busunglück in der Türkei",
+   "was": "Bei einem Busunglück im Nordosten der Türkei sind mindestens 23 Menschen ums Leben gekommen, als der Bus auf vereister Fahrbahn abkam.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -103,10 +107,10 @@
      "link": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes"
     }
    ],
-   "titel": "Iran droht den USA mit Krieg nach Berichten über neue Angriffe",
-   "was": "Irans Außenminister Abbas Araghchi erklärte, sein Land sei gefechtsbereit („loaded and locked“), nachdem berichtet wurde, dass US-Präsident Trump neue Militärschläge erwäge.",
+   "titel": "Iran droht den USA erneut mit Krieg",
+   "was": "Der iranische Außenminister warnte, das Land sei gefechtsbereit und auf einen Krieg vorbereitet, nachdem Berichte über mögliche neue US-Luftangriffe bekannt wurden.",
    "stufe": 5,
-   "bitcoin": "hoch"
+   "bitcoin": "mittel"
   },
   {
    "id": "bb80ecd46366",
@@ -207,8 +211,8 @@
      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
     }
    ],
-   "titel": "Größter Gefangenenaustausch und Silvester-Waffenruhe zwischen Russland und Ukraine",
-   "was": "Russland und die Ukraine haben den Austausch von über 3.400 Gefangenen abgeschlossen. Parallel trat eine 48-stündige Silvester-Waffenruhe in Kraft.",
+   "titel": "Russland und Ukraine tauschen hunderte Gefangene während Waffenruhe aus",
+   "was": "Im Rahmen einer 48-stündigen Silvester-Waffenruhe haben Russland und die Ukraine rund 700 Kriegsgefangene ausgetauscht.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -229,8 +233,8 @@
      "link": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
     }
    ],
-   "titel": "Al-Jazeera-Kameramann bei Angriff im Sudan getötet",
-   "was": "Ein Kameramann des Nachrichtensenders Al Jazeera kam bei einem Drohnenangriff auf ein Hotel in Gedaref ums Leben.",
+   "titel": "Al-Jazeera-Kameramann im Sudan getötet",
+   "was": "Ein Kameramann des Senders Al Jazeera ist bei einem Drohnenangriff auf ein Hotel im Sudan getötet worden.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -291,19 +295,30 @@
  ],
  "fehler": "",
  "gesehen": [
+  "2be14665",
+  "1dd87d29",
+  "8314911c",
+  "6bcfb33d",
+  "4ca95e7a",
+  "084a9f34",
+  "5955bfb8",
+  "718fce58",
+  "4007efcd",
+  "4220444a",
+  "7b9ad0ea",
+  "4ecc7c51",
+  "fd6efd79",
+  "2c1593c8",
   "8253e7c0",
   "0d864e6d",
   "5b3d46b3",
   "44d5f9b3",
   "dd041fd1",
   "47c4284c",
-  "8314911c",
-  "6bcfb33d",
   "f47d0c48",
   "0182f539",
   "e6628fd0",
   "f8195a17",
-  "d3f19b87",
   "e2b38de7",
   "937c3333",
   "201de138",
@@ -311,8 +326,6 @@
   "770f3a03",
   "350a532b",
   "58cb47aa",
-  "1dd87d29",
-  "173bb274",
   "7a930ec9",
   "ec9745af",
   "9355f5b9",
@@ -337,17 +350,7 @@
   "5a1c95b3",
   "42101da6",
   "422bd13d",
-  "cd6612c0",
-  "6cbe4322",
-  "5a73780b",
-  "9a6fa192",
-  "fbdac60c",
-  "798d89d9",
-  "1e6b3f29",
-  "a01619ab",
-  "1398c067",
-  "075afbf4",
-  "d5cfdb63"
+  "cd6612c0"
  ],
- "stand": "2026-12-31T16:24:40+00:00"
+ "stand": "2026-12-31T17:23:14+00:00"
 }
