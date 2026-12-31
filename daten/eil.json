@@ -43,8 +43,8 @@
      "link": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
     }
    ],
-   "titel": "Schwere Lawinenkatastrophe in Kaschmir",
-   "was": "Eine gewaltige Lawine hat ein abgelegenes Dorf im indisch kontrollierten Teil von Kaschmir verschüttet. Mindestens 65 Menschen kamen ums Leben, Rettungskräfte suchen nach weiteren Vermissten.",
+   "titel": "Massive Lawinenkatastrophe in Kaschmir",
+   "was": "Eine schwere Lawine hat ein Dorf im Gurez-Tal verschüttet; mindestens 65 Menschen sind ums Leben gekommen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -77,8 +77,8 @@
      "link": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people"
     }
    ],
-   "titel": "Schweres Busunglück im Nordosten der Türkei",
-   "was": "Ein mit Touristen besetzter Reisebus ist auf einer vereisten Gebirgsstraße verunglückt und einen Abhang hinabgestürzt. Mindestens 23 Menschen starben, 25 weitere wurden verletzt.",
+   "titel": "Tödlicher Busunfall in der Türkei",
+   "was": "Ein Reisebus auf dem Weg nach Georgien verunglückte auf einer vereisten Straße in der Nordosttürkei; 23 Personen starben.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -93,12 +93,16 @@
     {
      "name": "The Guardian",
      "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes"
     }
    ],
-   "titel": "Iran erklärt Gefechtsbereitschaft nach Berichten über US-Angriffspläne",
-   "was": "Irans Außenminister hat die Streitkräfte des Landes für kriegsbereit erklärt. Die Äußerungen folgten auf Berichte über erneute militärische Angriffsüberlegungen von US-Präsident Trump.",
+   "titel": "Verschärfte Kriegsgefahr zwischen Iran und USA",
+   "was": "Nach Berichten über geplante neue US-Luftschläge erklärt der Iran seine volle Gefechtsbereitschaft und warnt vor einer weiteren Eskalation.",
    "stufe": 5,
-   "bitcoin": "mittel"
+   "bitcoin": "hoch"
   },
   {
    "id": "bb80ecd46366",
@@ -195,10 +199,10 @@
      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
     }
    ],
-   "titel": "Silvester-Waffenruhe und Gefangenenaustausch zwischen Russland und Ukraine",
-   "was": "Begleitet von einer 48-stündigen US-vermittelten Waffenruhe haben Russland und die Ukraine einen großangelegten Gefangenenaustausch von über 3.400 Soldaten vollzogen. Die Waffenruhe hielt zunächst weitgehend an.",
-   "stufe": 3,
-   "bitcoin": "gering"
+   "titel": "Waffenruhe und großer Gefangenenaustausch Russland-Ukraine",
+   "was": "Eine 48-stündige Silvester-Waffenruhe trat in Kraft; zudem fand einer der größten Gefangenenaustausche mit über 3.400 Personen statt.",
+   "stufe": 4,
+   "bitcoin": "mittel"
   },
   {
    "id": "d82ed0133523",
@@ -217,8 +221,8 @@
      "link": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
     }
    ],
-   "titel": "Al-Jazeera-Kameramann bei Drohnenangriff im Sudan getötet",
-   "was": "Bei einem Drohnenangriff auf ein Hotel in der sudanesischen Stadt Gedaref wurde ein Al-Jazeera-Kameramann zusammen mit weiteren Zivilisten getötet. Der Vorfall ereignete sich inmitten wachsender militärischer Spannungen zwischen dem Sudan und Äthiopien.",
+   "titel": "Al-Jazeera-Kameramann im Sudan getötet",
+   "was": "Der Kameramann Eltayib Hassan wurde bei einem Drohnenangriff auf ein Hotel im Sudan getötet.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -280,7 +284,20 @@
  ],
  "fehler": "",
  "gesehen": [
+  "dd53a94c",
+  "f8195a17",
+  "d3f19b87",
   "e2b38de7",
+  "937c3333",
+  "201de138",
+  "c04a25fd",
+  "770f3a03",
+  "350a532b",
+  "58cb47aa",
+  "1dd87d29",
+  "173bb274",
+  "7a930ec9",
+  "ec9745af",
   "82a79990",
   "9355f5b9",
   "ef454db2",
@@ -293,7 +310,6 @@
   "c2774e20",
   "8314911c",
   "28858f80",
-  "7a930ec9",
   "8253e7c0",
   "6bf75247",
   "f7ccd8e1",
@@ -303,8 +319,6 @@
   "1448d8ae",
   "0c1fe03d",
   "eb4b58e4",
-  "dd53a94c",
-  "f8195a17",
   "026ab7dd",
   "5a1c95b3",
   "ed45accc",
@@ -312,9 +326,7 @@
   "42101da6",
   "422bd13d",
   "cd6612c0",
-  "201de138",
   "6cbe4322",
-  "58cb47aa",
   "5a73780b",
   "9a6fa192",
   "fbdac60c",
@@ -330,11 +342,7 @@
   "77b0856d",
   "6bcfb33d",
   "d6ecaac5",
-  "805157f5",
-  "d760c371",
-  "114ffa52",
-  "214d16d0",
-  "1a6f6e0b"
+  "805157f5"
  ],
- "stand": "2026-12-31T14:27:46+00:00"
+ "stand": "2026-12-31T15:24:36+00:00"
 }
