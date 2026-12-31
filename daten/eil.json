@@ -15,6 +15,24 @@
    "bitcoin": "gering"
   },
   {
+   "id": "10912b6190cf",
+   "zeit": "2026-12-31T20:46:16+00:00",
+   "quellen": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss"
+    },
+    {
+     "name": "Deutsche Welle",
+     "link": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf"
+    }
+   ],
+   "titel": "Schwere Kämpfe in Pakistan",
+   "was": "Bei Gefechten mit Rebellen in zwei pakistanischen Provinzen wurden Dutzende Soldaten und Kämpfer getötet.",
+   "stufe": 4,
+   "bitcoin": "gering"
+  },
+  {
    "id": "e2b38de76473",
    "zeit": "2026-12-31T07:57:00+00:00",
    "quellen": [
@@ -65,8 +83,8 @@
      "link": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
     }
    ],
-   "titel": "Katastrophaler Lawinenabgang in Kaschmir fordert Dutzende Todesopfer",
-   "was": "Eine schwere Lawine hat ein abgelegenes Dorf im indisch kontrollierten Teil Kaschmirs verschüttet. Es wurden bereits mindestens 31 bis 65 Tote geborgen.",
+   "titel": "Lawinenunglück in Kaschmir",
+   "was": "Ein verheerender Lawinenabgang in Kaschmir hat Dutzende Menschen das Leben gekostet, ganze Dörfer wurden verschüttet.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -286,6 +304,7 @@
  ],
  "fehler": "",
  "gesehen": [
+  "f98e7f95",
   "8253e7c0",
   "0481d45d",
   "3a5b7fcc",
@@ -313,11 +332,7 @@
   "4faff8df",
   "62572db9",
   "6c7b69c7",
-  "3107503c",
-  "718fce58",
-  "2be14665",
-  "1dd87d29",
-  "4ca95e7a"
+  "3107503c"
  ],
- "stand": "2026-12-31T22:56:22+00:00"
+ "stand": "2026-12-31T23:38:11+00:00"
 }
