@@ -1,6 +1,56 @@
 {
  "ereignisse": [
   {
+   "id": "e2b38de76473",
+   "zeit": "2026-12-31T07:57:00+00:00",
+   "quellen": [
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html"
+    }
+   ],
+   "titel": "Hauseinsturz in Leverkusen",
+   "was": "Nach einem Hauseinsturz in Leverkusen mit acht Toten wurde Haftbefehl wegen Mordverdachts gegen einen 56-jährigen Hausbewohner erlassen.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
+   "id": "1d54f63a0fcc",
+   "zeit": "2026-12-31T07:46:48+00:00",
+   "quellen": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss"
+    }
+   ],
+   "titel": "Schwere Lawinen und Schneefälle in Kaschmir",
+   "was": "Die schwersten Schneefälle seit Jahrzehnten und Lawinenabgänge in Kaschmir haben mindestens 25 Menschen das Leben gekostet, darunter vier Soldaten.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
+   "id": "d299b0234e43",
+   "zeit": "2026-12-31T06:57:46+00:00",
+   "quellen": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html"
+    }
+   ],
+   "titel": "Schweres Busunglück in der Türkei",
+   "was": "Ein Reisebus kam in der Osttürkei auf glatter Fahrbahn von der Straße ab und stürzte ab. Mindestens 23 Menschen starben, zahlreiche weitere wurden verletzt.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "570a053cf0cf",
    "zeit": "2026-12-31T05:01:21+00:00",
    "quellen": [
@@ -149,64 +199,6 @@
    "was": "Als Reaktion auf US-Angriffe auf Kuba kündigte Machthaber Kim Jong-un den beschleunigten Ausbau des nordkoreanischen Raketen- und Nukleararsenals an.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "a018bc8157ac",
-   "zeit": "2026-12-30T15:40:00+00:00",
-   "quellen": [
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html"
-    }
-   ],
-   "titel": "Schwerer Wintersturm trifft Kalifornien mit Fluten und Stromausfällen",
-   "was": "Ein heftiger Wintersturm hat in Kalifornien zu Sturzfluten, Stromausfällen, Evakuierungen und Absagen von Neujahrsfeiern geführt.",
-   "stufe": 4,
-   "bitcoin": "gering"
-  },
-  {
-   "id": "18877b4eeb80",
-   "zeit": "2026-12-30T15:35:16+00:00",
-   "quellen": [
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "titel": "Mehr als 30 Christen bei Angriffen in Mosambik getötet",
-   "was": "Bei schweren Angriffen mutmaßlicher Extremisten in Mosambik wurden nach Angaben eines Bischofs mehr als 30 Christen enthauptet.",
-   "stufe": 3,
-   "bitcoin": "gering"
-  },
-  {
-   "id": "0c1fe03dee3d",
-   "zeit": "2026-12-30T13:25:09+00:00",
-   "quellen": [
-    {
-     "name": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html"
-    }
-   ],
-   "titel": "Krypto-Handel eingeschränkt",
-   "was": "Ein US-Gericht hat die Zulassung von bestimmten Krypto-Termingeschäften vorerst gestoppt.",
-   "stufe": 3,
-   "bitcoin": "hoch"
   }
  ],
  "quellen": [
@@ -224,11 +216,22 @@
  ],
  "fehler": "",
  "gesehen": [
+  "147efabe",
+  "7d526d18",
+  "e2b38de7",
+  "1d54f63a",
+  "3c5e334f",
+  "705ee249",
+  "82a69608",
+  "8314911c",
+  "9a70c5bf",
   "d299b023",
   "201de138",
+  "9e719320",
+  "01c23240",
   "1e6b3f29",
+  "2af29ef7",
   "c74071ac",
-  "8314911c",
   "bb9e6736",
   "570a053c",
   "d9a5cbfd",
@@ -246,12 +249,7 @@
   "f67b1456",
   "c5e85a43",
   "686b23e7",
-  "422bd13d",
-  "84dd989f",
-  "64abe42c",
-  "b8248b61",
-  "48cb750d",
-  "18877b4e"
+  "422bd13d"
  ],
- "stand": "2026-12-31T07:10:21+00:00"
+ "stand": "2026-12-31T08:23:24+00:00"
 }
