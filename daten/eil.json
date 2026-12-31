@@ -9,8 +9,8 @@
      "link": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html"
     }
    ],
-   "titel": "IS-Kämpfer enthaupten Dutzende Katholiken in Mosambik",
-   "was": "Milizen des Islamischen Staats haben bei einem verheerenden Überfall im Norden Mosambiks mindestens 34 Katholiken ermordet. Die Region leidet unter einer Serie gezielter Angriffe auf Kirchengemeinden.",
+   "titel": "IS-Terroristen enthaupten Dutzende Katholiken in Mosambik",
+   "was": "Im Norden Mosambiks haben Extremisten des Islamischen Staats bei Angriffen auf Kirchen 34 Katholiken enthauptet.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -66,7 +66,7 @@
     }
    ],
    "titel": "Schwere Lawinenkatastrophe in Kaschmir fordert zahlreiche Todesopfer",
-   "was": "Nach heftigen Schneefällen hat eine gewaltige Lawine im indisch kontrollierten Teil Kaschmirs ein Bergdorf verschüttet. Behörden befürchten mindestens 65 Todesopfer, während Rettungskräfte nach Vermissten suchen.",
+   "was": "Bei einem gewaltigen Lawinenabgang im indisch kontrollierten Teil Kaschmirs wurde ein ganzes Dorf verschüttet. Es werden mindestens 65 Todesopfer befürchtet.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -296,11 +296,14 @@
  ],
  "fehler": "",
  "gesehen": [
+  "3a5b7fcc",
+  "8314911c",
+  "6bcfb33d",
+  "3b4e4555",
+  "0481d45d",
   "09a05b91",
   "214d16d0",
   "9f6f8dcc",
-  "8314911c",
-  "6bcfb33d",
   "16f7530a",
   "fbdac60c",
   "10912b61",
@@ -327,17 +330,7 @@
   "084a9f34",
   "5955bfb8",
   "4007efcd",
-  "4220444a",
-  "7b9ad0ea",
-  "4ecc7c51",
-  "fd6efd79",
-  "2c1593c8",
-  "8253e7c0",
-  "0d864e6d",
-  "5b3d46b3",
-  "44d5f9b3",
-  "47c4284c",
-  "f47d0c48"
+  "4220444a"
  ],
- "stand": "2026-12-31T21:24:26+00:00"
+ "stand": "2026-12-31T22:14:08+00:00"
 }
