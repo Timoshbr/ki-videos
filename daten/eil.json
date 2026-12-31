@@ -51,8 +51,8 @@
      "link": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
     }
    ],
-   "titel": "Schwere Lawinenkatastrophe in Kaschmir fordert Dutzende Todesopfer",
-   "was": "Nach heftigen Schneefällen hat eine gewaltige Lawine ein abgelegenes Dorf im Gurez-Tal im indisch kontrollierten Teil Kaschmirs verschüttet. Behörden befürchten mindestens 65 Tote.",
+   "titel": "Schwere Lawinenkatastrophe in Kaschmir fordert zahlreiche Todesopfer",
+   "was": "Im indisch kontrollierten Teil von Kaschmir hat eine gewaltige Lawine ein ganzes Dorf im Gurez-Tal unter Schneemassen begraben. Behörden und Rettungskräfte befürchten mindestens 65 Tote, viele Bewohner werden noch vermisst.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -107,8 +107,8 @@
      "link": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes"
     }
    ],
-   "titel": "Iran droht den USA angesichts möglicher neuer Angriffe mit Krieg",
-   "was": "Der iranische Außenminister hat erklärt, sein Land sei nach Berichten über erneute US-Militärpläne kriegsbereit und voll einsatzfähig.",
+   "titel": "Iran droht den USA angesichts drohender Angriffe mit Krieg",
+   "was": "Der iranische Außenminister hat erklärt, sein Land sei voll einsatzbereit und gerüstet für einen Krieg, sollten die USA unter Präsident Trump erneute Militärschläge ausführen.",
    "stufe": 5,
    "bitcoin": "mittel"
   },
@@ -296,13 +296,15 @@
  ],
  "fehler": "",
  "gesehen": [
+  "7a930ec9",
+  "62572db9",
+  "eb4b58e4",
   "6c7b69c7",
   "8314911c",
   "6bcfb33d",
   "7d9ea583",
   "3107503c",
   "718fce58",
-  "7a930ec9",
   "2be14665",
   "1dd87d29",
   "4ca95e7a",
@@ -318,7 +320,6 @@
   "0d864e6d",
   "5b3d46b3",
   "44d5f9b3",
-  "dd041fd1",
   "47c4284c",
   "f47d0c48",
   "0182f539",
@@ -339,15 +340,7 @@
   "a794d30b",
   "6ad1c265",
   "c2774e20",
-  "28858f80",
-  "6bf75247",
-  "f7ccd8e1",
-  "5285df45",
-  "8a2a7ea2",
-  "147efabe",
-  "1448d8ae",
-  "0c1fe03d",
-  "eb4b58e4"
+  "28858f80"
  ],
- "stand": "2026-12-31T18:17:07+00:00"
+ "stand": "2026-12-31T19:11:23+00:00"
 }
