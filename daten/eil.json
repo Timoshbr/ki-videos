@@ -9,8 +9,8 @@
      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html"
     }
    ],
-   "titel": "Hauseinsturz in Leverkusen",
-   "was": "Nach einem Hauseinsturz in Leverkusen mit acht Toten wurde Haftbefehl wegen Mordverdachts gegen einen 56-jährigen Hausbewohner erlassen.",
+   "titel": "Mordermittlungen nach Hauseinsturz in Leverkusen",
+   "was": "Nach dem Hauseinsturz mit acht Toten in Leverkusen hat die Staatsanwaltschaft Haftbefehl wegen des dringenden Tatverdachts auf achtfachen Mord gegen einen Hausbewohner erwirkt.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -21,10 +21,18 @@
     {
      "name": "Al Jazeera",
      "link": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Schwere Lawinen und Schneefälle in Kaschmir",
-   "was": "Die schwersten Schneefälle seit Jahrzehnten und Lawinenabgänge in Kaschmir haben mindestens 25 Menschen das Leben gekostet, darunter vier Soldaten.",
+   "titel": "Rund 60 Tote nach schwerer Lawine in Kaschmir befürchtet",
+   "was": "Nach den heftigsten Schneefällen seit Jahrzehnten hat eine Lawine im indisch verwalteten Teil Kaschmirs ein Dorf verschüttet. Behörden befürchten mindestens 60 Todesopfer.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -43,10 +51,14 @@
     {
      "name": "Tagesschau",
      "link": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html"
     }
    ],
-   "titel": "Schweres Busunglück in der Türkei",
-   "was": "Ein Reisebus kam in der Osttürkei auf glatter Fahrbahn von der Straße ab und stürzte ab. Mindestens 23 Menschen starben, zahlreiche weitere wurden verletzt.",
+   "titel": "Mindestens 23 Tote bei schwerem Busunglück in der Türkei",
+   "was": "Ein mit Silvester-Urlaubern besetzter Reisebus ist im Osten der Türkei bei Glätte von der Straße abgekommen und einen Abhang hinabgestürzt. Mindestens 23 Menschen kamen ums Leben, 25 weitere wurden verletzt.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -79,10 +91,14 @@
     {
      "name": "New York Times",
      "link": "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Kubanische Führung schwört Widerstand nach US-Angriff",
-   "was": "Kubas Präsident Díaz-Canel und weitere Regierungsvertreter kündigen entschlossenen Widerstand gegen die US-Forderungen nach einem Machtwechsel an.",
+   "titel": "Kubas Führung kündigt nach US-Angriffen anhaltenden Widerstand an",
+   "was": "Nach US-Luftangriffen auf Havanna hat Kubas Präsident Miguel Díaz-Canel bekräftigt, niemals vor den USA zu kapitulieren, während die US-Regierung Amerikaner zur Ausreise auffordert.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -113,8 +129,8 @@
      "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks"
     }
    ],
-   "titel": "Woolworths beziffert Schäden durch Cyberangriffe auf hunderte Millionen",
-   "was": "Der australische Handelskonzern Woolworths meldet enorme Umsatzausfälle infolge jüngster Hackerangriffe auf seine Systeme.",
+   "titel": "Woolworths beziffert Umsatzverluste durch Cyberangriffe auf eine Milliarde Dollar",
+   "was": "Der australische Einzelhändler Woolworths meldet nach zwei schweren Cyberangriffen Umsatzausfälle von rund einer Milliarde Dollar.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -133,10 +149,18 @@
     {
      "name": "BBC",
      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
     }
    ],
    "titel": "48-stündige Silvester-Waffenruhe zwischen Russland und der Ukraine",
-   "was": "Zwischen Russland und der Ukraine ist über den Jahreswechsel eine zweitägige Feuerpause in Kraft getreten, die nach ersten Berichten weitgehend hält.",
+   "was": "Zwischen Russland und der Ukraine hat über den Jahreswechsel eine zweitägige Feuerpause begonnen, begleitet von weiteren Gefangenenaustauschen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -154,7 +178,7 @@
     }
    ],
    "titel": "Al-Jazeera-Kameramann bei Drohnenangriff im Sudan getötet",
-   "was": "Ein Kameramann des Senders Al Jazeera ist bei einem Drohnenangriff auf ein Hotel in der sudanesischen Stadt Gedaref ums Leben gekommen.",
+   "was": "Bei einem Drohnenangriff auf ein Hotel in der sudanesischen Stadt Gedaref ist ein Kameramann des Senders Al Jazeera ums Leben gekommen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -211,22 +235,29 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "1e6b3f29",
+  "3ce00327",
+  "90d879b2",
+  "9ef3835b",
+  "77b0856d",
+  "6bcfb33d",
+  "d6ecaac5",
+  "e2b38de7",
+  "805157f5",
+  "3107503c",
+  "8314911c",
   "5285df45",
   "58cb47aa",
-  "3107503c",
   "d760c371",
   "114ffa52",
   "214d16d0",
   "1a6f6e0b",
-  "8314911c",
   "147efabe",
   "7d526d18",
-  "e2b38de7",
   "1d54f63a",
   "3c5e334f",
   "705ee249",
@@ -237,22 +268,17 @@
   "c5f17a58",
   "9e719320",
   "01c23240",
-  "1e6b3f29",
   "2af29ef7",
   "c74071ac",
   "bb9e6736",
   "570a053c",
   "1dd87d29",
   "a517b619",
-  "e3a40508",
   "70a379d5",
   "388747f2",
   "3261b271",
   "c48be65b",
-  "f9ed10d2",
-  "bb80ecd4",
-  "4f75d718",
-  "83f21760"
+  "f9ed10d2"
  ],
- "stand": "2026-12-31T09:26:10+00:00"
+ "stand": "2026-12-31T10:25:34+00:00"
 }
