@@ -9,9 +9,9 @@
      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
     }
    ],
-   "titel": "Brennende Öltanker nach Minentreffern in der Straße von Hormus",
-   "was": "In der Straße von Hormus sind nach Minentreffern weitere Öltanker in Brand geraten.",
-   "stufe": 4,
+   "titel": "Brennende Öltanker in der Straße von Hormus nach Minentreffern",
+   "was": "In der Straße von Hormus stehen nach Treffern durch Seeminen weitere Öltanker in Brand.",
+   "stufe": 5,
    "bitcoin": "hoch"
   },
   {
@@ -23,9 +23,9 @@
      "link": "https://www.zdfheute.de/panorama/cyberattacke-hacker-angriffe-europa-100.html"
     }
    ],
-   "titel": "Welle von Cyberangriffen trifft europäische Banken",
-   "was": "Hackerangriffe auf europäische Behörden und Finanzinstitute dauern an, betroffen ist unter anderem auch eine Online-Bank in Deutschland.",
-   "stufe": 3,
+   "titel": "Zahlreiche Cyberattacken auf europäische Banken",
+   "was": "In Europa sind erneut Behörden und Finanzinstitute, darunter eine deutsche Online-Bank, von Hackerangriffen betroffen.",
+   "stufe": 4,
    "bitcoin": "mittel"
   },
   {
@@ -37,10 +37,10 @@
      "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html"
     }
    ],
-   "titel": "Nordkorea kündigt Ausbau von Langstreckenraketen nach US-Angriffen auf Kuba an",
-   "was": "Als Reaktion auf US-Luftangriffe auf Kuba hat Machthaber Kim Jong-un angekündigt, das nordkoreanische Nukleararsenal aufzustocken und weitere Langstreckenraketen zu stationieren.",
+   "titel": "Nordkorea kündigt Ausbau von Langstreckenraketen an",
+   "was": "Als Reaktion auf US-Angriffe auf Kuba kündigte Machthaber Kim Jong-un den beschleunigten Ausbau des nordkoreanischen Raketen- und Nukleararsenals an.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "a018bc8157ac",
@@ -77,8 +77,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Dutzende Tote bei Angriffen auf Christen in Mosambik",
-   "was": "Bei den jüngsten Terrorangriffen auf Christen in Mosambik wurden nach Angaben eines Bischofs mehr als 30 Menschen enthauptet.",
+   "titel": "Schwere Angriffe auf Christen in Mosambik",
+   "was": "Bei Terrorangriffen in Mosambik wurden nach Angaben eines Bischofs mehr als 30 Christen enthauptet.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -150,9 +150,9 @@
     }
    ],
    "titel": "Huthi-Rebellen greifen saudi-arabische Infrastruktur an",
-   "was": "Die jemenitischen Huthi-Rebellen haben Angriffe auf saudi-arabische Häfen, einen Flughafen und ein Kraftwerk für sich reklamiert.",
+   "was": "Die Huthi-Rebellen haben mehrere Ziele in Saudi-Arabien attackiert, darunter zwei Häfen, einen Flughafen und ein Kraftwerk.",
    "stufe": 4,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "f223ace9aaaa",
@@ -187,8 +187,8 @@
      "link": "https://www.zdfheute.de/politik/ausland/trump-putin-telefonat-ukraine-gefangenenaustausch-100.html"
     }
    ],
-   "titel": "Massive russische Luftangriffe auf Ukraine vor Neujahrs-Waffenruhe",
-   "was": "Kurz vor Inkrafttreten der 48-stündigen Silvester-Feuerpause hat Russland die Ukraine erneut mit schweren Raketen- und Drohnenangriffen überzogen.",
+   "titel": "Massive russische Luftangriffe auf die Ukraine vor Feuerpause",
+   "was": "Kurz vor dem geplanten Beginn einer 48-stündigen Neujahrs-Waffenruhe hat Russland ukrainische Städte mit schweren Raketen- und Drohnenangriffen überzogen.",
    "stufe": 5,
    "bitcoin": "gering"
   },
@@ -252,7 +252,14 @@
  ],
  "fehler": "",
  "gesehen": [
+  "c5e85a43",
+  "686b23e7",
+  "422bd13d",
+  "bcb2dd2a",
+  "84dd989f",
   "64abe42c",
+  "a517b619",
+  "b8248b61",
   "4f75d718",
   "48cb750d",
   "18877b4e",
@@ -260,6 +267,7 @@
   "00af7407",
   "dffe6115",
   "d82ed013",
+  "8794a449",
   "6bcfb33d",
   "9ee2fe3d",
   "bf638d1f",
@@ -277,12 +285,7 @@
   "d66526ec",
   "7d33856e",
   "7e54d1f9",
-  "201de138",
-  "0a6749b8",
-  "482d4e76",
-  "8314911c",
-  "32ab5fef",
-  "11eaa064"
+  "201de138"
  ],
- "stand": "2026-12-31T01:59:34+00:00"
+ "stand": "2026-12-31T02:53:42+00:00"
 }
