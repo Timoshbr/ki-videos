@@ -25,12 +25,16 @@
     {
      "name": "The Guardian",
      "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html"
     }
    ],
-   "titel": "Kubanische Führung reagiert nach US-Angriff auf Havanna",
-   "was": "Nach einem US-Angriff auf Havanna hat Kubas Präsident Miguel Díaz-Canel erklärt, sein Land werde sich niemals unterwerfen. Die US-Regierung rief US-Bürger zum Verlassen der Insel auf.",
+   "titel": "Kubanische Führung schwört Widerstand nach US-Angriff",
+   "was": "Kubas Präsident Díaz-Canel und weitere Regierungsvertreter kündigen entschlossenen Widerstand gegen die US-Forderungen nach einem Machtwechsel an.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "83f217604e80",
@@ -41,10 +45,10 @@
      "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
     }
    ],
-   "titel": "Rekordschäden durch Kryptohacks im Jahr 2026",
-   "was": "Die Verluste durch Krypto-Hacks haben sich 2026 auf einen Rekordwert von 9,1 Milliarden Dollar beziehungsweise insgesamt 10 Milliarden verdreifacht, wobei Binance den Großteil ausmachte.",
+   "titel": "Verluste durch Krypto-Hacks erreichen 2026 Rekordniveau",
+   "was": "Im Jahr 2026 stiegen die Schäden durch Cyberangriffe auf Krypto-Plattformen auf ein Rekordhoch von bis zu zehn Milliarden Dollar.",
    "stufe": 4,
-   "bitcoin": "hoch"
+   "bitcoin": "mittel"
   },
   {
    "id": "b8248b618db0",
@@ -59,9 +63,31 @@
      "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks"
     }
    ],
-   "titel": "Cyberangriffe auf Woolworths verursachen enorme Schäden",
-   "was": "Der Handelsriese Woolworths hat infolge von Cyberangriffen Schäden durch Umsatzeinbußen in Höhe von einer Milliarde beziehungsweise 647 Millionen Dollar beziffert.",
+   "titel": "Woolworths beziffert Schäden durch Cyberangriffe auf hunderte Millionen",
+   "was": "Der australische Handelskonzern Woolworths meldet enorme Umsatzausfälle infolge jüngster Hackerangriffe auf seine Systeme.",
    "stufe": 4,
+   "bitcoin": "gering"
+  },
+  {
+   "id": "48cb750d7942",
+   "zeit": "2026-12-31T01:19:00+00:00",
+   "quellen": [
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "titel": "48-stündige Silvester-Waffenruhe zwischen Russland und der Ukraine",
+   "was": "Zwischen Russland und der Ukraine ist über den Jahreswechsel eine zweitägige Feuerpause in Kraft getreten, die nach ersten Berichten weitgehend hält.",
+   "stufe": 3,
    "bitcoin": "gering"
   },
   {
@@ -77,8 +103,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Al-Jazeera-Kameramann bei Drohnenangriff in Sudan getötet",
-   "was": "Der Al-Jazeera-Kameramann Al-Tayeb Hassan (Eltayib Hassan) wurde bei einem Drohnenangriff auf ein Hotel in der sudanesischen Stadt Gedaref getötet.",
+   "titel": "Al-Jazeera-Kameramann bei Drohnenangriff im Sudan getötet",
+   "was": "Ein Kameramann des Senders Al Jazeera ist bei einem Drohnenangriff auf ein Hotel in der sudanesischen Stadt Gedaref ums Leben gekommen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -149,8 +175,8 @@
      "link": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html"
     }
    ],
-   "titel": "Rekordsturm in Kalifornien sorgt für Evakuierungen",
-   "was": "Ein historisch schwerer Wintersturm bringt Sturzfluten und Schneefall nach Kalifornien, führt zu Stromausfällen und erfordert Evakuierungen.",
+   "titel": "Schwerer Wintersturm trifft Kalifornien mit Fluten und Stromausfällen",
+   "was": "Ein heftiger Wintersturm hat in Kalifornien zu Sturzfluten, Stromausfällen, Evakuierungen und Absagen von Neujahrsfeiern geführt.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -163,8 +189,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Grausame Angriffe auf Christen in Mosambik",
-   "was": "Bei neuen gewaltsamen Übergriffen in Mosambik sind nach Angaben eines Bischofs mehr als 30 Christen enthauptet worden.",
+   "titel": "Mehr als 30 Christen bei Angriffen in Mosambik getötet",
+   "was": "Bei schweren Angriffen mutmaßlicher Extremisten in Mosambik wurden nach Angaben eines Bischofs mehr als 30 Christen enthauptet.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -181,32 +207,6 @@
    "was": "Ein US-Gericht hat die Zulassung von bestimmten Krypto-Termingeschäften vorerst gestoppt.",
    "stufe": 3,
    "bitcoin": "hoch"
-  },
-  {
-   "id": "d269b609a337",
-   "zeit": "2026-12-30T11:30:30+00:00",
-   "quellen": [
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse"
-    }
-   ],
-   "titel": "Haftbefehl wegen Mordverdachts nach Hauseinsturz in Leverkusen",
-   "was": "Nach dem Einsturz eines Wohnhauses in Leverkusen mit acht Toten wurde Haftbefehl wegen Mordverdachts gegen einen 56-jährigen Bewohner erlassen.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -224,17 +224,23 @@
  ],
  "fehler": "",
  "gesehen": [
+  "d299b023",
+  "201de138",
+  "1e6b3f29",
+  "c74071ac",
+  "8314911c",
+  "bb9e6736",
+  "570a053c",
+  "d9a5cbfd",
   "1dd87d29",
   "a517b619",
   "e3a40508",
-  "570a053c",
   "70a379d5",
   "388747f2",
   "3261b271",
   "c48be65b",
   "f9ed10d2",
   "bb80ecd4",
-  "1e6b3f29",
   "4f75d718",
   "83f21760",
   "f67b1456",
@@ -245,17 +251,7 @@
   "64abe42c",
   "b8248b61",
   "48cb750d",
-  "18877b4e",
-  "481f9ccc",
-  "00af7407",
-  "dffe6115",
-  "d82ed013",
-  "8794a449",
-  "6bcfb33d",
-  "9ee2fe3d",
-  "bf638d1f",
-  "b4e14c22",
-  "bdfc6f5e"
+  "18877b4e"
  ],
- "stand": "2026-12-31T05:55:07+00:00"
+ "stand": "2026-12-31T07:10:21+00:00"
 }
