@@ -51,8 +51,8 @@
      "link": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
     }
    ],
-   "titel": "Schwere Lawinenkatastrophe in Kaschmir fordert zahlreiche Todesopfer",
-   "was": "Im indisch kontrollierten Teil von Kaschmir hat eine gewaltige Lawine ein ganzes Dorf im Gurez-Tal unter Schneemassen begraben. Behörden und Rettungskräfte befürchten mindestens 65 Tote, viele Bewohner werden noch vermisst.",
+   "titel": "Schwere Lawinenkatastrophe in Kaschmir fordert Dutzende Menschenleben",
+   "was": "Im indisch kontrollierten Teil von Kaschmir hat eine gewaltige Lawine ein ganzes Dorf verschüttet. Behörden befürchten mindestens 65 Todesopfer, während Rettungs- und Bergungsarbeiten andauern.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -107,8 +107,8 @@
      "link": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes"
     }
    ],
-   "titel": "Iran droht den USA angesichts drohender Angriffe mit Krieg",
-   "was": "Der iranische Außenminister hat erklärt, sein Land sei voll einsatzbereit und gerüstet für einen Krieg, sollten die USA unter Präsident Trump erneute Militärschläge ausführen.",
+   "titel": "Iran droht den USA angesichts möglicher neuer Angriffe mit Kriegsbereitschaft",
+   "was": "Nach Berichten über vom US-Präsidenten erwogene Militärschläge hat Irans Außenminister erklärt, sein Land sei feuerbereit und gerüstet für einen Krieg.",
    "stufe": 5,
    "bitcoin": "mittel"
   },
@@ -211,8 +211,8 @@
      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
     }
    ],
-   "titel": "Russland und Ukraine tauschen hunderte Gefangene während Waffenruhe aus",
-   "was": "Zum Jahreswechsel haben beide Kriegsparteien im Rahmen einer vereinbarten Feuerpause 700 Kriegsgefangene ausgetauscht, werfen sich jedoch gegenseitig Verstöße vor.",
+   "titel": "Russland und Ukraine tauschen hunderte Kriegsgefangene aus",
+   "was": "Beide Kriegsparteien haben zum Jahreswechsel einen großen Gefangenenaustausch von rund 700 Soldaten abgeschlossen. Zugleich werfen sich beide Seiten Brüche der vereinbarten Waffenruhe vor.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -296,12 +296,17 @@
  ],
  "fehler": "",
  "gesehen": [
-  "7a930ec9",
-  "62572db9",
-  "eb4b58e4",
-  "6c7b69c7",
+  "baef86e3",
   "8314911c",
   "6bcfb33d",
+  "91393f87",
+  "49be52e8",
+  "f8195a17",
+  "eb4b58e4",
+  "7a930ec9",
+  "4faff8df",
+  "62572db9",
+  "6c7b69c7",
   "7d9ea583",
   "3107503c",
   "718fce58",
@@ -324,7 +329,6 @@
   "f47d0c48",
   "0182f539",
   "e6628fd0",
-  "f8195a17",
   "e2b38de7",
   "937c3333",
   "201de138",
@@ -332,15 +336,7 @@
   "770f3a03",
   "350a532b",
   "58cb47aa",
-  "ec9745af",
-  "9355f5b9",
-  "ef454db2",
-  "6c56d0cc",
-  "0fe143c7",
-  "a794d30b",
-  "6ad1c265",
-  "c2774e20",
-  "28858f80"
+  "ec9745af"
  ],
- "stand": "2026-12-31T19:11:23+00:00"
+ "stand": "2026-12-31T19:59:10+00:00"
 }
