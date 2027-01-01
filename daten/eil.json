@@ -87,20 +87,6 @@
    "was": "US-Präsident Donald Trump hat neue Zölle auf kanadische Fahrzeuge angeordnet. Die Maßnahme bedeutet eine weitere Eskalation im Handelskonflikt zwischen den beiden Ländern.",
    "stufe": 3,
    "bitcoin": "gering"
-  },
-  {
-   "id": "9f6f8dccdddc",
-   "zeit": "2026-12-31T21:10:22+00:00",
-   "quellen": [
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html"
-    }
-   ],
-   "titel": "IS-Kämpfer enthaupten Dutzende Christen in Mosambik",
-   "was": "Kämpfer des Islamischen Staats haben im Norden von Mosambik mindestens 34 Katholiken enthauptet. In den vergangenen Wochen kam es in der Region wiederholt zu Übergriffen auf Kirchen.",
-   "stufe": 3,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -118,6 +104,9 @@
  ],
  "fehler": "",
  "gesehen": [
+  "26ac3264",
+  "88b3a8ee",
+  "d8783dea",
   "56bedb17",
   "7e5e3792",
   "8314911c",
@@ -127,9 +116,7 @@
   "12d2b727",
   "83ff28f5",
   "a7e4a9dd",
-  "88b3a8ee",
   "73b1531c",
-  "26ac3264",
   "4b2b49f2",
   "9bc3f06c",
   "ec0b6eaa",
@@ -147,12 +134,7 @@
   "614c0a7d",
   "04cdca03",
   "3393f2b7",
-  "7d95a6f7",
-  "297b7806",
-  "45cfb516",
-  "397bc49c",
-  "415ee4c1",
-  "9244f34d"
+  "7d95a6f7"
  ],
- "stand": "2027-01-01T20:58:39+00:00"
+ "stand": "2027-01-01T21:39:15+00:00"
 }
