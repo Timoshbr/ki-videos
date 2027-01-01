@@ -9,8 +9,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Lawinenunglück in Kaschmir",
-   "was": "Mehr als 30 Tote und Dutzende Vermisste nach einem Lawinenabgang in einem abgelegenen Dorf im Gurez-Tal in Kaschmir.",
+   "titel": "Zahl der Toten nach Lawinenunglück in Kaschmir steigt",
+   "was": "Bei dem schweren Lawinenabgang im Kaschmir-Tal sind inzwischen mehr als 30 Menschen ums Leben gekommen, Dutzende weitere werden noch vermisst.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -27,8 +27,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "USA erhöhen Autozölle gegen Kanada weiter",
-   "was": "US-Präsident Trump hat im Rahmen des Handelskonflikts die Importzölle auf Automobile aus Kanada weiter angehoben.",
+   "titel": "USA erhöhen Autozölle gegen Kanada",
+   "was": "US-Präsident Trump hat im Rahmen des Handelskonflikts die US-Autozölle auf Importe aus Kanada weiter angehoben.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -80,7 +80,13 @@
  ],
  "fehler": "",
  "gesehen": [
+  "c0d55c4f",
+  "17e737b3",
+  "c70c9daf",
+  "bb353413",
+  "bcdd2a52",
   "e044c176",
+  "260ea118",
   "ca89afa2",
   "baef86e3",
   "dd97d186",
@@ -93,16 +99,11 @@
   "218513f4",
   "d3747858",
   "17dae0af",
-  "04bb3262",
   "cd0241f9",
   "a127aa2c",
   "5c06a71a",
   "f98e7f95",
-  "7d008125",
-  "f33bc302",
-  "8dfcec0a",
-  "51592bf7",
-  "7719453b"
+  "7d008125"
  ],
- "stand": "2027-01-01T07:58:16+00:00"
+ "stand": "2027-01-01T08:53:41+00:00"
 }
