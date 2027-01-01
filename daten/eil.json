@@ -7,10 +7,14 @@
     {
      "name": "BBC",
      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss"
     }
    ],
-   "titel": "Zahl der Toten nach Lawinenunglück in Kaschmir steigt",
-   "was": "Bei dem schweren Lawinenabgang im Kaschmir-Tal sind inzwischen mehr als 30 Menschen ums Leben gekommen, Dutzende weitere werden noch vermisst.",
+   "titel": "Opferzahl nach verheerender Lawine in Kaschmir steigt",
+   "was": "Nach einem schweren Lawinenunglück in einem abgelegenen Dorf im Kaschmir-Tal wurden mehr als 30 Tote geborgen. Dutzende Menschen werden noch vermisst.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -28,9 +32,9 @@
     }
    ],
    "titel": "USA erhöhen Autozölle gegen Kanada",
-   "was": "US-Präsident Trump hat im Rahmen des Handelskonflikts die US-Autozölle auf Importe aus Kanada weiter angehoben.",
+   "was": "US-Präsident Trump hat die Zölle auf kanadische Autoimporte angehoben und damit den Handelskonflikt in Nordamerika weiter verschärft.",
    "stufe": 3,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "9f6f8dccdddc",
@@ -75,11 +79,15 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "feb06bde",
+  "4391957a",
+  "a1098dd6",
+  "1ad82fc1",
+  "14ebb02e",
   "c0d55c4f",
   "17e737b3",
   "c70c9daf",
@@ -102,8 +110,7 @@
   "cd0241f9",
   "a127aa2c",
   "5c06a71a",
-  "f98e7f95",
-  "7d008125"
+  "f98e7f95"
  ],
- "stand": "2027-01-01T08:53:41+00:00"
+ "stand": "2027-01-01T09:51:57+00:00"
 }
