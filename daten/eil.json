@@ -101,24 +101,6 @@
    "was": "Kämpfer des Islamischen Staats haben im Norden von Mosambik mindestens 34 Katholiken enthauptet. In den vergangenen Wochen kam es in der Region wiederholt zu Übergriffen auf Kirchen.",
    "stufe": 3,
    "bitcoin": "gering"
-  },
-  {
-   "id": "10912b6190cf",
-   "zeit": "2026-12-31T20:46:16+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss"
-    },
-    {
-     "name": "Deutsche Welle",
-     "link": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf"
-    }
-   ],
-   "titel": "Dutzende Tote bei Gefechten zwischen Militär und Rebellen in Pakistan",
-   "was": "Bei Angriffen von belutschischen Rebellen auf einen Armeeposten sowie weiteren Gefechten in Grenznähe zu Afghanistan wurden mindestens 23 Soldaten und 45 Aufständische getötet.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -136,18 +118,22 @@
  ],
  "fehler": "",
  "gesehen": [
-  "26ac3264",
   "56bedb17",
-  "4b2b49f2",
+  "7e5e3792",
   "8314911c",
   "6bcfb33d",
-  "9bc3f06c",
+  "1a82df21",
+  "b03f61a6",
+  "12d2b727",
+  "83ff28f5",
+  "a7e4a9dd",
   "88b3a8ee",
+  "73b1531c",
+  "26ac3264",
+  "4b2b49f2",
+  "9bc3f06c",
   "ec0b6eaa",
   "85e3859a",
-  "1a82df21",
-  "73b1531c",
-  "12d2b727",
   "eff78115",
   "a97fed93",
   "2f9d3486",
@@ -158,7 +144,6 @@
   "de438d86",
   "f33bc302",
   "8d60ee47",
-  "b03f61a6",
   "614c0a7d",
   "04cdca03",
   "3393f2b7",
@@ -167,16 +152,7 @@
   "45cfb516",
   "397bc49c",
   "415ee4c1",
-  "9244f34d",
-  "a0071b49",
-  "02bb7b1c",
-  "d5338e9c",
-  "685b4655",
-  "43472f95",
-  "f9a914f6",
-  "5cc433e5",
-  "0fc7728c",
-  "81504489"
+  "9244f34d"
  ],
- "stand": "2027-01-01T19:32:42+00:00"
+ "stand": "2027-01-01T20:58:39+00:00"
 }
