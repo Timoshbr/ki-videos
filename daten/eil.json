@@ -235,62 +235,6 @@
    "was": "Der australische Einzelhandelsriese Woolworths hat infolge von zwei Cyberangriffen Umsatzeinbußen in Höhe von rund einer Milliarde Dollar bekanntgegeben.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "48cb750d7942",
-   "zeit": "2026-12-31T01:19:00+00:00",
-   "quellen": [
-    {
-     "name": "ZDFheute",
-     "link": "https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
-    },
-    {
-     "name": "NPR",
-     "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
-    }
-   ],
-   "titel": "Großer Gefangenenaustausch zwischen Russland und der Ukraine",
-   "was": "Russland und die Ukraine haben während einer kurzzeitigen Neujahrs-Waffenruhe jeweils etwa 350 Kriegsgefangene ausgetauscht.",
-   "stufe": 4,
-   "bitcoin": "gering"
-  },
-  {
-   "id": "d82ed0133523",
-   "zeit": "2026-12-31T00:40:46+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
-    }
-   ],
-   "titel": "Al-Jazeera-Kameramann bei Drohnenangriff im Sudan getötet",
-   "was": "Ein Drohnenangriff auf ein Hotel im Sudan tötete einen Al-Jazeera-Kameramann und zwei weitere Zivilisten. Die UN verurteilten den Angriff.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -303,10 +247,16 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "f3b31d0d",
+  "0182f539",
+  "63975b2f",
+  "32b2aa97",
+  "3ba7fa6b",
   "cc9654d3",
   "f98e7f95",
   "986330f9",
@@ -327,16 +277,8 @@
   "8dd57117",
   "201de138",
   "7d9ea583",
-  "0182f539",
   "80a57830",
-  "baef86e3",
-  "91393f87",
-  "49be52e8",
-  "f8195a17",
-  "eb4b58e4",
-  "7a930ec9",
-  "4faff8df",
-  "62572db9"
+  "baef86e3"
  ],
- "stand": "2027-01-01T00:22:34+00:00"
+ "stand": "2027-01-01T01:48:02+00:00"
 }
