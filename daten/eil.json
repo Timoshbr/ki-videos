@@ -1,6 +1,20 @@
 {
  "ereignisse": [
   {
+   "id": "685b4655ed9e",
+   "zeit": "2027-01-01T14:33:31+00:00",
+   "quellen": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models"
+    }
+   ],
+   "titel": "Diebstahl von Google-KI-Modellen durch Hacker",
+   "was": "Google hat bekannt gegeben, dass Kopien des Quellcodes von zwei seiner fortschrittlichsten Gemini-KI-Modellen von Hackern gestohlen wurden.",
+   "stufe": 4,
+   "bitcoin": "mittel"
+  },
+  {
    "id": "e044c17659b4",
    "zeit": "2027-01-01T07:50:49+00:00",
    "quellen": [
@@ -87,8 +101,18 @@
  ],
  "fehler": "",
  "gesehen": [
-  "81504489",
+  "685b4655",
   "12d2b727",
+  "43472f95",
+  "1a82df21",
+  "47de9aa4",
+  "8314911c",
+  "6bcfb33d",
+  "5cc433e5",
+  "0fc7728c",
+  "73b1531c",
+  "81504489",
+  "5e46dc99",
   "51dbe227",
   "8c34f32a",
   "15398b2c",
@@ -99,15 +123,12 @@
   "20f0ea2f",
   "49cc5435",
   "1b57f4e5",
-  "6bcfb33d",
-  "8314911c",
   "ec0b6eaa",
   "1d093f2f",
   "ca89afa2",
   "52142699",
   "097da07f",
   "263d1e21",
-  "1a82df21",
   "e71eeae4",
   "0a23f370",
   "b03f61a6",
@@ -119,20 +140,14 @@
   "be1b4c36",
   "85a7ce2b",
   "304d7c45",
-  "ac62b037",
-  "43472f95",
+  "52eb9bbd",
   "e6cf4287",
   "a16ac39c",
   "1fd0178c",
   "feb06bde",
   "4391957a",
   "a1098dd6",
-  "14ebb02e",
-  "c0d55c4f",
-  "17e737b3",
-  "c70c9daf",
-  "bb353413",
-  "bcdd2a52"
+  "14ebb02e"
  ],
- "stand": "2027-01-01T13:36:55+00:00"
+ "stand": "2027-01-01T14:37:22+00:00"
 }
