@@ -14,7 +14,7 @@
     }
    ],
    "titel": "USA erhöhen Autozölle gegen Kanada weiter",
-   "was": "US-Präsident Trump hat die Zölle auf kanadische Automobilimporte angehoben und damit den Handelskonflikt in Nordamerika verschärft.",
+   "was": "US-Präsident Trump hat im Rahmen des Handelskonflikts die Importzölle auf Automobile aus Kanada weiter angehoben.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -102,7 +102,7 @@
     }
    ],
    "titel": "Mindestens 60 Tote bei schwerem Lawinenabgang in Kaschmir",
-   "was": "Ein verheerender Lawinenabgang hat ein Dorf in Kaschmir verschüttet und mindestens 60 Menschen getötet. Die Bergungsarbeiten gestalten sich wegen der extremen Wetterbedingungen schwierig.",
+   "was": "Ein verheerender Lawinenabgang hat ein Dorf in Kaschmir verschüttet, wobei mindestens 60 Menschen ums Leben kamen.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -155,18 +155,25 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "14f4647d",
+  "34336453",
+  "250edab4",
+  "218513f4",
+  "d3747858",
+  "ca89afa2",
   "17dae0af",
   "04bb3262",
   "cd0241f9",
   "5d9a8dda",
   "a127aa2c",
   "5c06a71a",
-  "ca89afa2",
   "f98e7f95",
+  "7d008125",
   "f33bc302",
   "8dfcec0a",
   "51592bf7",
@@ -175,11 +182,7 @@
   "f3b31d0d",
   "0182f539",
   "63975b2f",
-  "32b2aa97",
-  "755a75d5",
-  "3ba7fa6b",
-  "cc9654d3",
-  "986330f9"
+  "32b2aa97"
  ],
- "stand": "2027-01-01T05:44:10+00:00"
+ "stand": "2027-01-01T06:44:05+00:00"
 }
