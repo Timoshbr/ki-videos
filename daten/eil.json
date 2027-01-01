@@ -29,10 +29,14 @@
     {
      "name": "The Guardian",
      "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days"
     }
    ],
-   "titel": "Opferzahl nach Lawinenunglück in Kaschmir steigt weiter",
-   "was": "Nach schweren Lawinenabgängen im indisch verwalteten Kaschmir befürchten die Behörden inzwischen mindestens 73 Tote. Die Rettungsarbeiten werden durch tiefen Schnee und extrem kalte Temperaturen erschwert.",
+   "titel": "Zahl der Todesopfer nach schweren Lawinen in Kaschmir steigt auf über 70",
+   "was": "Bei verheerenden Lawinenabgängen im von Indien kontrollierten Teil Kaschmirs sind mindestens 72 Menschen ums Leben gekommen. Starke Schneefälle und extreme Kälte erschweren die Rettungsarbeiten in den verschütteten Dörfern.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -105,10 +109,19 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "9bc3f06c",
+  "ec0b6eaa",
+  "85e3859a",
+  "1a82df21",
+  "73b1531c",
+  "12d2b727",
+  "eff78115",
+  "a97fed93",
   "2f9d3486",
   "7de7483a",
   "8314911c",
@@ -117,7 +130,6 @@
   "0c01467e",
   "c72b7d12",
   "de438d86",
-  "9bc3f06c",
   "f33bc302",
   "8d60ee47",
   "b03f61a6",
@@ -134,25 +146,16 @@
   "02bb7b1c",
   "d5338e9c",
   "685b4655",
-  "12d2b727",
   "43472f95",
   "f9a914f6",
-  "1a82df21",
   "47de9aa4",
   "5cc433e5",
   "0fc7728c",
-  "73b1531c",
   "81504489",
   "5e46dc99",
   "51dbe227",
   "8c34f32a",
-  "74905583",
-  "6b22f654",
-  "4ad020d5",
-  "f6bfa43f",
-  "20f0ea2f",
-  "49cc5435",
-  "1b57f4e5"
+  "74905583"
  ],
- "stand": "2027-01-01T17:56:50+00:00"
+ "stand": "2027-01-01T18:49:02+00:00"
 }
