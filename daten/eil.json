@@ -11,10 +11,14 @@
     {
      "name": "Al Jazeera",
      "link": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
     }
    ],
-   "titel": "Opferzahl nach verheerender Lawine in Kaschmir steigt weiter",
-   "was": "Nach der schweren Lawine im Kaschmir-Tal sind inzwischen mehr als 40 Tote geborgen worden. Dutzende Menschen werden in den verschütteten Dörfern noch vermisst.",
+   "titel": "Opferzahl nach Lawinenunglück in Kaschmir steigt weiter",
+   "was": "Nach dem verheerenden Lawinenabgang im indisch verwalteten Kaschmir ist die Zahl der Todesopfer auf mindestens 65 gestiegen. Die Rettungsarbeiten im verschütteten Dorf dauern unter schwierigen Bedingungen an.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -84,10 +88,20 @@
  ],
  "fehler": "",
  "gesehen": [
+  "f6bfa43f",
+  "20f0ea2f",
+  "49cc5435",
+  "1b57f4e5",
+  "6bcfb33d",
+  "8314911c",
+  "e044c176",
+  "ec0b6eaa",
+  "1d093f2f",
+  "ca89afa2",
+  "263d1e21",
+  "1a82df21",
   "e71eeae4",
   "0a23f370",
-  "8314911c",
-  "6bcfb33d",
   "b03f61a6",
   "3393f2b7",
   "260ea118",
@@ -98,7 +112,6 @@
   "85a7ce2b",
   "42334843",
   "304d7c45",
-  "e044c176",
   "ac62b037",
   "43472f95",
   "e6cf4287",
@@ -113,15 +126,9 @@
   "c70c9daf",
   "bb353413",
   "bcdd2a52",
-  "ca89afa2",
   "baef86e3",
   "dd97d186",
-  "5d9a8dda",
-  "14f4647d",
-  "34336453",
-  "250edab4",
-  "218513f4",
-  "d3747858"
+  "5d9a8dda"
  ],
- "stand": "2027-01-01T11:33:48+00:00"
+ "stand": "2027-01-01T12:21:11+00:00"
 }
