@@ -15,11 +15,27 @@
     {
      "name": "BBC",
      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
     }
    ],
-   "titel": "Berichte über Explosionen in iranischen Großstädten",
-   "was": "In mehreren iranischen Städten, darunter Teheran und Maschhad, wurden am Freitagabend Explosionen gemeldet. Zuvor hatte Großbritannien sein Botschaftspersonal vorsorglich abgezogen, während US-Präsident Trump Sicherheitsberatungen über mögliche Angriffe abhielt.",
-   "stufe": 4,
+   "titel": "USA und Israel starten Luftangriffe auf den Iran",
+   "was": "Die USA und Israel haben großangelegte Luft- und Drohnenangriffe auf Ziele im Iran gestartet. Der Iran reagierte mit Raketenangriffen auf Israel und sperrte den eigenen Luftraum.",
+   "stufe": 5,
    "bitcoin": "hoch"
   },
   {
@@ -83,32 +99,6 @@
    "was": "Bei verheerenden Lawinenabgängen im von Indien kontrollierten Teil Kaschmirs sind mindestens 72 Menschen ums Leben gekommen. Starke Schneefälle und extreme Kälte erschweren die Rettungsarbeiten in den verschütteten Dörfern.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "8020f86b46e2",
-   "zeit": "2026-12-31T23:20:27+00:00",
-   "quellen": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
-    }
-   ],
-   "titel": "USA verschärfen Autozölle gegen Kanada",
-   "was": "US-Präsident Donald Trump hat neue Zölle auf kanadische Fahrzeuge angeordnet. Die Maßnahme bedeutet eine weitere Eskalation im Handelskonflikt zwischen den beiden Ländern.",
-   "stufe": 3,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -126,9 +116,21 @@
  ],
  "fehler": "",
  "gesehen": [
-  "c61786db",
+  "064f15ea",
+  "72558440",
+  "0d9faad1",
+  "41eb0e4d",
+  "f247b8fe",
+  "12d2b727",
+  "f2224ab3",
+  "c2e4a3de",
+  "da899d9f",
+  "30561caf",
   "5bb84ed3",
+  "07f25cd2",
   "3f648994",
+  "0e73b417",
+  "ad676ea8",
   "6bcfb33d",
   "8314911c",
   "debe8cc4",
@@ -147,7 +149,6 @@
   "56bedb17",
   "7e5e3792",
   "1a82df21",
-  "12d2b727",
   "83ff28f5",
   "a7e4a9dd",
   "73b1531c",
@@ -155,12 +156,7 @@
   "9bc3f06c",
   "ec0b6eaa",
   "85e3859a",
-  "eff78115",
-  "a97fed93",
-  "2f9d3486",
-  "7de7483a",
-  "713a4353",
-  "0c01467e"
+  "eff78115"
  ],
- "stand": "2027-01-01T23:09:25+00:00"
+ "stand": "2027-01-01T23:53:12+00:00"
 }
