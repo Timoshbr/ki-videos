@@ -1,6 +1,20 @@
 {
  "ereignisse": [
   {
+   "id": "e044c17659b4",
+   "zeit": "2027-01-01T07:50:49+00:00",
+   "quellen": [
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "titel": "Lawinenunglück in Kaschmir",
+   "was": "Mehr als 30 Tote und Dutzende Vermisste nach einem Lawinenabgang in einem abgelegenen Dorf im Gurez-Tal in Kaschmir.",
+   "stufe": 4,
+   "bitcoin": "gering"
+  },
+  {
    "id": "8020f86b46e2",
    "zeit": "2026-12-31T23:20:27+00:00",
    "quellen": [
@@ -49,100 +63,6 @@
    "was": "Bei Angriffen von belutschischen Rebellen auf einen Armeeposten sowie weiteren Gefechten in Grenznähe zu Afghanistan wurden mindestens 23 Soldaten und 45 Aufständische getötet.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "e2b38de76473",
-   "zeit": "2026-12-31T07:57:00+00:00",
-   "quellen": [
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html"
-    }
-   ],
-   "titel": "Haftbefehl wegen Mordverdachts nach Hauseinsturz in Leverkusen",
-   "was": "Nach dem Einsturz eines Wohnhauses in Leverkusen mit acht Toten wurde Haftbefehl wegen achtfachen Mordes gegen einen 56-jährigen Bewohner erlassen.",
-   "stufe": 3,
-   "bitcoin": "gering"
-  },
-  {
-   "id": "1d54f63a0fcc",
-   "zeit": "2026-12-31T07:46:48+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "NPR",
-     "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
-    },
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
-    },
-    {
-     "name": "ZDFheute",
-     "link": "https://www.zdfheute.de/video/panorama-indien-lawine-kaschmir-video-100.html"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
-    }
-   ],
-   "titel": "Mindestens 60 Tote bei schwerem Lawinenabgang in Kaschmir",
-   "was": "Ein verheerender Lawinenabgang hat ein Dorf in Kaschmir verschüttet, wobei mindestens 60 Menschen ums Leben kamen.",
-   "stufe": 4,
-   "bitcoin": "gering"
-  },
-  {
-   "id": "d299b0234e43",
-   "zeit": "2026-12-31T06:57:46+00:00",
-   "quellen": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss"
-    },
-    {
-     "name": "Tagesschau",
-     "link": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html"
-    },
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html"
-    },
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people"
-    },
-    {
-     "name": "ZDFheute",
-     "link": "https://www.zdfheute.de/video/panorama-tuerkei-busunglueck-tote-video-100.html"
-    }
-   ],
-   "titel": "Schweres Busunglück im Osten der Türkei fordert 23 Menschenleben",
-   "was": "Bei einem Verkehrsunfall mit einem Bus sind in der Osttürkei 23 Menschen ums Leben gekommen und 25 weitere verletzt worden.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -160,16 +80,21 @@
  ],
  "fehler": "",
  "gesehen": [
+  "e044c176",
+  "ca89afa2",
+  "baef86e3",
+  "dd97d186",
+  "5d9a8dda",
+  "8314911c",
+  "6bcfb33d",
   "14f4647d",
   "34336453",
   "250edab4",
   "218513f4",
   "d3747858",
-  "ca89afa2",
   "17dae0af",
   "04bb3262",
   "cd0241f9",
-  "5d9a8dda",
   "a127aa2c",
   "5c06a71a",
   "f98e7f95",
@@ -177,12 +102,7 @@
   "f33bc302",
   "8dfcec0a",
   "51592bf7",
-  "7719453b",
-  "e044c176",
-  "f3b31d0d",
-  "0182f539",
-  "63975b2f",
-  "32b2aa97"
+  "7719453b"
  ],
- "stand": "2027-01-01T06:44:05+00:00"
+ "stand": "2027-01-01T07:58:16+00:00"
 }
