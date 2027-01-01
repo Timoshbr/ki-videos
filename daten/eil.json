@@ -13,8 +13,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "USA erhöhen Autozölle gegen Kanada auf 35 Prozent",
-   "was": "US-Präsident Trump hat die Zölle auf Pkw und Autoteile aus Kanada von 25 auf 35 Prozent angehoben. Der Schritt markiert eine erhebliche Eskalation im Handelskonflikt der beiden Nachbarstaaten.",
+   "titel": "USA erhöhen Autozölle gegen Kanada weiter",
+   "was": "US-Präsident Trump hat die Zölle auf kanadische Automobilimporte angehoben und damit den Handelskonflikt in Nordamerika verschärft.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -101,8 +101,8 @@
      "link": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
     }
    ],
-   "titel": "Mindestens 60 Tote nach verheerendem Lawinenabgang in Kaschmir",
-   "was": "Eine schwere Lawine hat ein Dorf im indischen Teil Kaschmirs verschüttet. Behörden meldeten mindestens 60 Todesopfer, während schwierige Wetterbedingungen die Bergungsarbeiten behindern.",
+   "titel": "Mindestens 60 Tote bei schwerem Lawinenabgang in Kaschmir",
+   "was": "Ein verheerender Lawinenabgang hat ein Dorf in Kaschmir verschüttet und mindestens 60 Menschen getötet. Die Bergungsarbeiten gestalten sich wegen der extremen Wetterbedingungen schwierig.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -143,32 +143,6 @@
    "was": "Bei einem Verkehrsunfall mit einem Bus sind in der Osttürkei 23 Menschen ums Leben gekommen und 25 weitere verletzt worden.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "570a053cf0cf",
-   "zeit": "2026-12-31T05:01:21+00:00",
-   "quellen": [
-    {
-     "name": "New York Times",
-     "link": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss"
-    }
-   ],
-   "titel": "Iran erklärt Kriegsbereitschaft inmitten von Spannungen mit den USA",
-   "was": "Der iranische Außenminister hat erklärt, Teheran sei im Falle neuer US-Angriffe kriegsbereit. Donald Trump erklärte unterdessen, es stehe derzeit kein unmittelbarer Angriff bevor, während Washington Handlungsoptionen prüft.",
-   "stufe": 5,
-   "bitcoin": "mittel"
   }
  ],
  "quellen": [
@@ -181,12 +155,18 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "17dae0af",
+  "04bb3262",
+  "cd0241f9",
+  "5d9a8dda",
+  "a127aa2c",
+  "5c06a71a",
   "ca89afa2",
+  "f98e7f95",
   "f33bc302",
   "8dfcec0a",
   "51592bf7",
@@ -199,15 +179,7 @@
   "755a75d5",
   "3ba7fa6b",
   "cc9654d3",
-  "f98e7f95",
-  "986330f9",
-  "8020f86b",
-  "8253e7c0",
-  "0481d45d",
-  "3a5b7fcc",
-  "8314911c",
-  "6bcfb33d",
-  "3b4e4555"
+  "986330f9"
  ],
- "stand": "2027-01-01T04:44:20+00:00"
+ "stand": "2027-01-01T05:44:10+00:00"
 }
