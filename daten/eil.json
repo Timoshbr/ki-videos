@@ -32,7 +32,7 @@
     }
    ],
    "titel": "Opferzahl nach Lawinenunglück in Kaschmir steigt weiter",
-   "was": "Nach dem verheerenden Lawinenabgang im indisch verwalteten Kaschmir ist die Zahl der Todesopfer auf mindestens 65 gestiegen. Die Rettungsarbeiten im verschütteten Dorf dauern unter schwierigen Bedingungen an.",
+   "was": "Nach schweren Lawinenabgängen im indisch verwalteten Kaschmir befürchten die Behörden inzwischen mindestens 73 Tote. Die Rettungsarbeiten werden durch tiefen Schnee und extrem kalte Temperaturen erschwert.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -47,12 +47,20 @@
     {
      "name": "BBC",
      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
     }
    ],
-   "titel": "USA erhöhen Autozölle gegen Kanada",
-   "was": "US-Präsident Trump hat die Zölle auf kanadische Autoimporte angehoben und damit den Handelskonflikt in Nordamerika weiter verschärft.",
+   "titel": "USA verschärfen Autozölle gegen Kanada",
+   "was": "US-Präsident Donald Trump hat neue Zölle auf kanadische Fahrzeuge angeordnet. Die Maßnahme bedeutet eine weitere Eskalation im Handelskonflikt zwischen den beiden Ländern.",
    "stufe": 3,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "9f6f8dccdddc",
@@ -102,14 +110,20 @@
  ],
  "fehler": "",
  "gesehen": [
+  "b03f61a6",
+  "9bc3f06c",
+  "614c0a7d",
+  "04cdca03",
+  "3393f2b7",
+  "7d95a6f7",
+  "297b7806",
   "45cfb516",
+  "397bc49c",
   "415ee4c1",
   "9244f34d",
-  "614c0a7d",
   "f382961d",
   "a0071b49",
   "02bb7b1c",
-  "ca323609",
   "d5338e9c",
   "685b4655",
   "12d2b727",
@@ -126,7 +140,6 @@
   "5e46dc99",
   "51dbe227",
   "8c34f32a",
-  "15398b2c",
   "74905583",
   "6b22f654",
   "4ad020d5",
@@ -142,19 +155,10 @@
   "263d1e21",
   "e71eeae4",
   "0a23f370",
-  "b03f61a6",
-  "3393f2b7",
   "260ea118",
-  "04cdca03",
   "a2f575b7",
   "54ae0edf",
-  "be1b4c36",
-  "85a7ce2b",
-  "304d7c45",
-  "52eb9bbd",
-  "e6cf4287",
-  "a16ac39c",
-  "1fd0178c"
+  "be1b4c36"
  ],
- "stand": "2027-01-01T15:36:07+00:00"
+ "stand": "2027-01-01T16:32:37+00:00"
 }
