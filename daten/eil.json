@@ -13,8 +13,8 @@
      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "USA eskalieren Handelskrieg und erhöhen Autozölle gegen Kanada auf 35 Prozent",
-   "was": "US-Präsident Donald Trump hat die Zölle auf kanadische Autos und Autoteile von 25 auf 35 Prozent angehoben. Der Schritt droht die nordamerikanische Automobilindustrie massiv zu belasten.",
+   "titel": "USA erhöhen Autozölle gegen Kanada auf 35 Prozent",
+   "was": "US-Präsident Trump hat die Zölle auf Pkw und Autoteile aus Kanada von 25 auf 35 Prozent angehoben. Der Schritt markiert eine erhebliche Eskalation im Handelskonflikt der beiden Nachbarstaaten.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -27,8 +27,8 @@
      "link": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html"
     }
    ],
-   "titel": "IS-Kämpfer ermorden Dutzende Christen in Mosambik",
-   "was": "Kämpfer des Islamischen Staates haben im Norden Mosambiks mindestens 34 Katholiken enthauptet.",
+   "titel": "IS-Kämpfer enthaupten Dutzende Christen in Mosambik",
+   "was": "Kämpfer des Islamischen Staats haben im Norden von Mosambik mindestens 34 Katholiken enthauptet. In den vergangenen Wochen kam es in der Region wiederholt zu Übergriffen auf Kirchen.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -45,8 +45,8 @@
      "link": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "Dutzende Tote bei schwerem Gefecht in Pakistan",
-   "was": "Bei Angriffen von Aufständischen und anschließenden Gefechten im Grenzgebiet zu Afghanistan wurden 23 Soldaten und 45 Rebellen getötet.",
+   "titel": "Dutzende Tote bei Gefechten zwischen Militär und Rebellen in Pakistan",
+   "was": "Bei Angriffen von belutschischen Rebellen auf einen Armeeposten sowie weiteren Gefechten in Grenznähe zu Afghanistan wurden mindestens 23 Soldaten und 45 Aufständische getötet.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -101,8 +101,8 @@
      "link": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
     }
    ],
-   "titel": "Zahlreiche Tote nach verheerendem Lawinenabgang in Kaschmir",
-   "was": "Eine gewaltige Lawine hat im indisch kontrollierten Kaschmir ein Dorf verschüttet. Behörden befürchten mindestens 65 Todesopfer.",
+   "titel": "Mindestens 60 Tote nach verheerendem Lawinenabgang in Kaschmir",
+   "was": "Eine schwere Lawine hat ein Dorf im indischen Teil Kaschmirs verschüttet. Behörden meldeten mindestens 60 Todesopfer, während schwierige Wetterbedingungen die Bergungsarbeiten behindern.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -159,10 +159,14 @@
     {
      "name": "France 24",
      "link": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss"
     }
    ],
-   "titel": "Iran droht den USA angesichts möglicher neuer Angriffe mit Kriegsbereitschaft",
-   "was": "Nach Berichten über vom US-Präsidenten erwogene Militärschläge hat Irans Außenminister erklärt, sein Land sei feuerbereit und gerüstet für einen Krieg.",
+   "titel": "Iran erklärt Kriegsbereitschaft inmitten von Spannungen mit den USA",
+   "was": "Der iranische Außenminister hat erklärt, Teheran sei im Falle neuer US-Angriffe kriegsbereit. Donald Trump erklärte unterdessen, es stehe derzeit kein unmittelbarer Angriff bevor, während Washington Handlungsoptionen prüft.",
    "stufe": 5,
    "bitcoin": "mittel"
   },
@@ -217,24 +221,6 @@
    "was": "Im Jahr 2026 stiegen die Schäden durch Cyberangriffe auf Krypto-Plattformen auf ein Rekordhoch von bis zu zehn Milliarden Dollar.",
    "stufe": 4,
    "bitcoin": "mittel"
-  },
-  {
-   "id": "b8248b618db0",
-   "zeit": "2026-12-31T01:52:39+00:00",
-   "quellen": [
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks"
-    }
-   ],
-   "titel": "Woolworths beziffert Umsatzverluste durch Cyberangriffe auf eine Milliarde Dollar",
-   "was": "Der australische Einzelhandelsriese Woolworths hat infolge von zwei Cyberangriffen Umsatzeinbußen in Höhe von rund einer Milliarde Dollar bekanntgegeben.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -252,10 +238,14 @@
  ],
  "fehler": "",
  "gesehen": [
+  "7719453b",
+  "ca89afa2",
+  "e044c176",
   "f3b31d0d",
   "0182f539",
   "63975b2f",
   "32b2aa97",
+  "755a75d5",
   "3ba7fa6b",
   "cc9654d3",
   "f98e7f95",
@@ -272,13 +262,7 @@
   "9f6f8dcc",
   "16f7530a",
   "fbdac60c",
-  "10912b61",
-  "b87586ce",
-  "8dd57117",
-  "201de138",
-  "7d9ea583",
-  "80a57830",
-  "baef86e3"
+  "10912b61"
  ],
- "stand": "2027-01-01T01:48:02+00:00"
+ "stand": "2027-01-01T02:39:03+00:00"
 }
