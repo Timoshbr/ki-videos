@@ -1,6 +1,28 @@
 {
  "ereignisse": [
   {
+   "id": "297b78062d69",
+   "zeit": "2027-01-01T15:30:23+00:00",
+   "quellen": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriff-revolution-trump-100.html"
+    }
+   ],
+   "titel": "US-Militärschlag gegen Kuba: Trump schließt Invasion nicht aus",
+   "was": "Nach US-Angriffen auf militärische Drohnenanlagen in Kuba hat die kubanische Führung zu Geschlossenheit aufgerufen. US-Präsident Trump fordert das Verlassen der Insel durch die Castro-Familie und schließt eine militärische Invasion nicht aus.",
+   "stufe": 4,
+   "bitcoin": "mittel"
+  },
+  {
    "id": "685b4655ed9e",
    "zeit": "2027-01-01T14:33:31+00:00",
    "quellen": [
@@ -114,7 +136,13 @@
  ],
  "fehler": "",
  "gesehen": [
+  "26ac3264",
+  "56bedb17",
+  "4b2b49f2",
+  "8314911c",
+  "6bcfb33d",
   "9bc3f06c",
+  "88b3a8ee",
   "ec0b6eaa",
   "85e3859a",
   "1a82df21",
@@ -124,8 +152,6 @@
   "a97fed93",
   "2f9d3486",
   "7de7483a",
-  "8314911c",
-  "6bcfb33d",
   "713a4353",
   "0c01467e",
   "c72b7d12",
@@ -148,14 +174,9 @@
   "685b4655",
   "43472f95",
   "f9a914f6",
-  "47de9aa4",
   "5cc433e5",
   "0fc7728c",
-  "81504489",
-  "5e46dc99",
-  "51dbe227",
-  "8c34f32a",
-  "74905583"
+  "81504489"
  ],
- "stand": "2027-01-01T18:49:02+00:00"
+ "stand": "2027-01-01T19:32:42+00:00"
 }
