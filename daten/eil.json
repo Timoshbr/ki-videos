@@ -207,20 +207,6 @@
    "was": "Nach den jüngsten US-Luftangriffen hat die kubanische Armee Flugabwehrgeschütze im Zentrum Havannas postiert, ruft aber zugleich zum Dialog mit Washington auf.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "83f217604e80",
-   "zeit": "2026-12-31T03:26:20+00:00",
-   "quellen": [
-    {
-     "name": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
-    }
-   ],
-   "titel": "Verluste durch Krypto-Hacks erreichen 2026 Rekordniveau",
-   "was": "Im Jahr 2026 stiegen die Schäden durch Cyberangriffe auf Krypto-Plattformen auf ein Rekordhoch von bis zu zehn Milliarden Dollar.",
-   "stufe": 4,
-   "bitcoin": "mittel"
   }
  ],
  "quellen": [
@@ -238,8 +224,11 @@
  ],
  "fehler": "",
  "gesehen": [
-  "7719453b",
   "ca89afa2",
+  "f33bc302",
+  "8dfcec0a",
+  "51592bf7",
+  "7719453b",
   "e044c176",
   "f3b31d0d",
   "0182f539",
@@ -256,13 +245,7 @@
   "3a5b7fcc",
   "8314911c",
   "6bcfb33d",
-  "3b4e4555",
-  "09a05b91",
-  "214d16d0",
-  "9f6f8dcc",
-  "16f7530a",
-  "fbdac60c",
-  "10912b61"
+  "3b4e4555"
  ],
- "stand": "2027-01-01T02:39:03+00:00"
+ "stand": "2027-01-01T03:40:09+00:00"
 }
