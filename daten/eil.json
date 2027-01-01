@@ -1,6 +1,24 @@
 {
  "ereignisse": [
   {
+   "id": "8020f86b46e2",
+   "zeit": "2026-12-31T23:20:27+00:00",
+   "quellen": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "titel": "USA eskalieren Handelskrieg und erhöhen Autozölle gegen Kanada auf 35 Prozent",
+   "was": "US-Präsident Donald Trump hat die Zölle auf kanadische Autos und Autoteile von 25 auf 35 Prozent angehoben. Der Schritt droht die nordamerikanische Automobilindustrie massiv zu belasten.",
+   "stufe": 3,
+   "bitcoin": "gering"
+  },
+  {
    "id": "9f6f8dccdddc",
    "zeit": "2026-12-31T21:10:22+00:00",
    "quellen": [
@@ -9,8 +27,8 @@
      "link": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html"
     }
    ],
-   "titel": "IS-Terroristen enthaupten Dutzende Katholiken in Mosambik",
-   "was": "Im Norden Mosambiks haben Kämpfer des Islamischen Staats 34 Katholiken bei Angriffen auf Kirchen enthauptet.",
+   "titel": "IS-Kämpfer ermorden Dutzende Christen in Mosambik",
+   "was": "Kämpfer des Islamischen Staates haben im Norden Mosambiks mindestens 34 Katholiken enthauptet.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -27,8 +45,8 @@
      "link": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "Schwere Kämpfe in Pakistan",
-   "was": "Bei Gefechten mit Rebellen in zwei pakistanischen Provinzen wurden Dutzende Soldaten und Kämpfer getötet.",
+   "titel": "Dutzende Tote bei schwerem Gefecht in Pakistan",
+   "was": "Bei Angriffen von Aufständischen und anschließenden Gefechten im Grenzgebiet zu Afghanistan wurden 23 Soldaten und 45 Rebellen getötet.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -83,8 +101,8 @@
      "link": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
     }
    ],
-   "titel": "Lawinenunglück in Kaschmir",
-   "was": "Ein verheerender Lawinenabgang in Kaschmir hat Dutzende Menschen das Leben gekostet, ganze Dörfer wurden verschüttet.",
+   "titel": "Zahlreiche Tote nach verheerendem Lawinenabgang in Kaschmir",
+   "was": "Eine gewaltige Lawine hat im indisch kontrollierten Kaschmir ein Dorf verschüttet. Behörden befürchten mindestens 65 Todesopfer.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -121,8 +139,8 @@
      "link": "https://www.zdfheute.de/video/panorama-tuerkei-busunglueck-tote-video-100.html"
     }
    ],
-   "titel": "Zahlreiche Tote bei schwerem Busunglück in der Türkei",
-   "was": "Im Osten der Türkei sind bei einem Busunglück mindestens 23 Menschen ums Leben gekommen und 25 weitere verletzt worden.",
+   "titel": "Schweres Busunglück im Osten der Türkei fordert 23 Menschenleben",
+   "was": "Bei einem Verkehrsunfall mit einem Bus sind in der Osttürkei 23 Menschen ums Leben gekommen und 25 weitere verletzt worden.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -181,10 +199,10 @@
      "link": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "Spannungen zwischen Kuba und den USA halten nach Luftangriffen an",
-   "was": "Nach US-Militärschlägen gegen Havanna hat Kuba Flugabwehrgeschütze in der Hauptstadt postiert und ruft gleichzeitig zum Dialog auf. Die USA bemühen sich unterdessen um die Ausreise gestrandeter US-Bürger.",
+   "titel": "Kuba stellt nach US-Angriffen Flugabwehrgeschütze in Havanna auf",
+   "was": "Nach den jüngsten US-Luftangriffen hat die kubanische Armee Flugabwehrgeschütze im Zentrum Havannas postiert, ruft aber zugleich zum Dialog mit Washington auf.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "83f217604e80",
@@ -248,7 +266,7 @@
     }
    ],
    "titel": "Großer Gefangenenaustausch zwischen Russland und der Ukraine",
-   "was": "Russland und die Ukraine haben ungeachtet gegenseitiger Vorwürfe von Verstößen gegen die Neujahrswaffenruhe jeweils 350 Kriegsgefangene ausgetauscht.",
+   "was": "Russland und die Ukraine haben während einer kurzzeitigen Neujahrs-Waffenruhe jeweils etwa 350 Kriegsgefangene ausgetauscht.",
    "stufe": 4,
    "bitcoin": "gering"
   },
@@ -270,23 +288,9 @@
     }
    ],
    "titel": "Al-Jazeera-Kameramann bei Drohnenangriff im Sudan getötet",
-   "was": "Ein Kameramann des Nachrichtensenders Al Jazeera ist bei einem Drohnenangriff auf ein Hotel im Sudan getötet worden. Die UNO verurteilte den Angriff.",
+   "was": "Ein Drohnenangriff auf ein Hotel im Sudan tötete einen Al-Jazeera-Kameramann und zwei weitere Zivilisten. Die UN verurteilten den Angriff.",
    "stufe": 4,
    "bitcoin": "gering"
-  },
-  {
-   "id": "bdfc6f5e807e",
-   "zeit": "2026-12-31T00:00:00+00:00",
-   "quellen": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
-    }
-   ],
-   "titel": "Weitere Öltanker in Straße von Hormus in Brand geraten",
-   "was": "In der Straße von Hormus brennen nach Treffern durch Seeminen weitere Öltanker.",
-   "stufe": 5,
-   "bitcoin": "hoch"
   }
  ],
  "quellen": [
@@ -299,12 +303,14 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "cc9654d3",
   "f98e7f95",
+  "986330f9",
+  "8020f86b",
   "8253e7c0",
   "0481d45d",
   "3a5b7fcc",
@@ -330,9 +336,7 @@
   "eb4b58e4",
   "7a930ec9",
   "4faff8df",
-  "62572db9",
-  "6c7b69c7",
-  "3107503c"
+  "62572db9"
  ],
- "stand": "2026-12-31T23:38:11+00:00"
+ "stand": "2027-01-01T00:22:34+00:00"
 }
