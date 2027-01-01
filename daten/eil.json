@@ -1,6 +1,28 @@
 {
  "ereignisse": [
   {
+   "id": "dd134aaf5d81",
+   "zeit": "2027-01-01T22:23:00+00:00",
+   "quellen": [
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/politik/ausland/iran-grossbritannien-botschaft-personal-abzug-usa-angriff-100.html"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "titel": "Berichte über Explosionen in iranischen Großstädten",
+   "was": "In mehreren iranischen Städten, darunter Teheran und Maschhad, wurden am Freitagabend Explosionen gemeldet. Zuvor hatte Großbritannien sein Botschaftspersonal vorsorglich abgezogen, während US-Präsident Trump Sicherheitsberatungen über mögliche Angriffe abhielt.",
+   "stufe": 4,
+   "bitcoin": "hoch"
+  },
+  {
    "id": "297b78062d69",
    "zeit": "2027-01-01T15:30:23+00:00",
    "quellen": [
@@ -99,13 +121,19 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
-  "b03f61a6",
-  "8314911c",
+  "c61786db",
+  "5bb84ed3",
+  "3f648994",
   "6bcfb33d",
+  "8314911c",
+  "debe8cc4",
+  "dd134aaf",
+  "b03f61a6",
   "b0837269",
   "95fee147",
   "812e4b17",
@@ -116,7 +144,6 @@
   "26ac3264",
   "f8233e43",
   "88b3a8ee",
-  "dd134aaf",
   "56bedb17",
   "7e5e3792",
   "1a82df21",
@@ -133,9 +160,7 @@
   "2f9d3486",
   "7de7483a",
   "713a4353",
-  "0c01467e",
-  "c72b7d12",
-  "de438d86"
+  "0c01467e"
  ],
- "stand": "2027-01-01T22:21:33+00:00"
+ "stand": "2027-01-01T23:09:25+00:00"
 }
