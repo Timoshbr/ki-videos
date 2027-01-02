@@ -13,8 +13,8 @@
      "link": "https://www.zdfheute.de/politik/ausland/waffenruhe-ende-luftalarm-krieg-russland-100.html"
     }
    ],
-   "titel": "Waffenruhe zwischen Russland und der Ukraine offiziell beendet",
-   "was": "Nach dem Auslaufen der Neujahrs-Feuerpause heulen in der Ukraine wieder landesweit die Sirenen. Kiew meldet unmittelbare Drohnen- und Raketenangriffe nach offiziellem Ende der Waffenruhe.",
+   "titel": "Ende der Waffenruhe in der Ukraine und neue Luftangriffe",
+   "was": "Nach dem offiziellen Auslaufen der Neujahrs-Feuerpause zwischen Russland und der Ukraine wurden wieder landesweit Luft- und Raketenalarme ausgelöst sowie neue Angriffe gemeldet.",
    "stufe": 4,
    "bitcoin": "mittel"
   },
@@ -59,8 +59,8 @@
      "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
     }
    ],
-   "titel": "Massive Eskalation: US-israelische Angriffe auf Iran und Gegenangriffe in der Region",
-   "was": "Die USA und Israel setzen ihre schweren Angriffe auf Ziele und Führungskräfte in Iran fort, unter anderem mit dem Abwurf der stärksten konventionellen US-Bombe. Iran reagiert mit massiven Gegenangriffen im gesamten Nahen Osten; in Saudi-Arabien wurde die US-Botschaft in Riad von Drohnen getroffen.",
+   "titel": "Massive Eskalation: US-israelische Angriffe auf Iran und Vergeltungsschläge",
+   "was": "Die USA und Israel haben ihre Angriffswelle gegen Iran fortgesetzt und dabei unter anderem die schwerste nicht-nukleare Bombe (MOAB) eingesetzt. Teheran reagierte mit Raketen- und Drohnenangriffen in mehreren Golfstaaten, wobei unter anderem die US-Botschaft in Riad getroffen worden sein soll.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -116,32 +116,40 @@
  ],
  "fehler": "",
  "gesehen": [
+  "710fbaf8",
   "7c2f0d99",
-  "450fd2e2",
+  "20ac2577",
+  "f247b8fe",
+  "81f3f488",
+  "7559ba32",
+  "6bcfb33d",
+  "9da7163d",
+  "de41f45e",
+  "bc3e4108",
+  "6bb41275",
+  "28a4dd49",
+  "2ddba383",
   "9b600d45",
   "847f2a77",
   "5d1769c5",
-  "f247b8fe",
   "8eecc4f2",
   "c4143cef",
-  "6bcfb33d",
   "e9cbfe1e",
   "4fd48955",
   "c2e4a3de",
-  "2ddba383",
-  "710fbaf8",
   "35938366",
   "eabfe628",
   "ce016713",
+  "5869c52c",
   "f96cba1b",
   "5ff1128b",
   "0f1d68b9",
   "f1086f50",
+  "1a514a04",
   "4a78d1d7",
   "9937a1da",
   "cbe005a5",
   "91b8f3ff",
-  "9da7163d",
   "fa898e85",
   "8211df9d",
   "f0ce3064",
@@ -157,11 +165,7 @@
   "c39129f1",
   "25f1b77d",
   "802fda94",
-  "b00e54fa",
-  "e4f9e28f",
-  "d8705d37",
-  "7a713a9c",
-  "f3dafb2e"
+  "b00e54fa"
  ],
- "stand": "2027-01-02T09:23:56+00:00"
+ "stand": "2027-01-02T10:11:50+00:00"
 }
