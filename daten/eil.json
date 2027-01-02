@@ -1,6 +1,24 @@
 {
  "ereignisse": [
   {
+   "id": "0584f0494738",
+   "zeit": "2027-01-02T05:47:44+00:00",
+   "quellen": [
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html"
+    },
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/politik/ausland/waffenruhe-ende-luftalarm-krieg-russland-100.html"
+    }
+   ],
+   "titel": "Waffenruhe zwischen Russland und der Ukraine beendet",
+   "was": "Nach dem offiziellen Ablauf der Neujahrs-Waffenruhe sind in der Ukraine wieder Raketenalarm und Luftangriffe gemeldet worden.",
+   "stufe": 4,
+   "bitcoin": "mittel"
+  },
+  {
    "id": "dd134aaf5d81",
    "zeit": "2027-01-01T22:23:00+00:00",
    "quellen": [
@@ -41,8 +59,8 @@
      "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
     }
    ],
-   "titel": "USA und Israel starten massive neue Angriffswelle gegen den Iran",
-   "was": "Die USA und Israel haben erneut großangelegte Luft- und Drohnenangriffe auf Ziele im Iran durchgeführt, bei denen unter anderem die stärkste nicht-nukleare Bombe der USA (MOAB) eingesetzt wurde. Die Angriffe richteten sich auch gegen die Führungsriege und Atomanlagen des Landes, woraufhin Teheran mit Gegenangriffen reagierte.",
+   "titel": "Massive US-israelische Angriffe auf den Iran und regionale Gegenangriffe",
+   "was": "Die USA und Israel haben eine massive neue Angriffswelle gegen den Iran gestartet, bei der unter anderem die Atomanlage Fordo bombardiert und der oberste Führer ins Visier genommen wurde. Der Iran reagierte mit landesweiten Gegenangriffen, Raketenfeuer in der Region und einem Drohnenangriff auf die US-Botschaft in Riad.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -93,22 +111,31 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
-  "2ddba383",
   "7c2f0d99",
-  "710fbaf8",
-  "5ff1128b",
+  "450fd2e2",
   "f247b8fe",
-  "0f1d68b9",
   "6bcfb33d",
+  "e9cbfe1e",
+  "4fd48955",
+  "c2e4a3de",
+  "2ddba383",
+  "710fbaf8",
+  "35938366",
+  "eabfe628",
+  "ce016713",
+  "f96cba1b",
+  "5ff1128b",
+  "0f1d68b9",
   "f1086f50",
+  "4a78d1d7",
   "9937a1da",
   "cbe005a5",
   "91b8f3ff",
-  "c2e4a3de",
   "9da7163d",
   "fa898e85",
   "8211df9d",
@@ -131,12 +158,7 @@
   "f3dafb2e",
   "2f26173c",
   "bfda42e6",
-  "ddc9c12f",
-  "584dd51f",
-  "7ebcc502",
-  "5bb84ed3",
-  "5684cb20",
-  "4f0cbd8d"
+  "ddc9c12f"
  ],
- "stand": "2027-01-02T07:54:59+00:00"
+ "stand": "2027-01-02T08:46:23+00:00"
 }
