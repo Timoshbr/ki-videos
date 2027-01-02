@@ -41,8 +41,8 @@
      "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
     }
    ],
-   "titel": "Massive US-israelische Angriffe auf Iran und iranischer Gegenschlag",
-   "was": "Die USA und Israel haben eine neue Welle massiver Luftangriffe auf den Iran gestartet, bei denen unter anderem der Oberste Führer Modschtaba Chamenei ins Visier genommen wurde. Der Iran reagierte mit Raketenangriffen auf Israel sowie Ziele in der Golfregion.",
+   "titel": "Massive neue Welle US-israelischer Luftangriffe auf den Iran",
+   "was": "Die USA und Israel haben erneut schwere Luft- und Raketenangriffe auf Ziele im Iran gestartet, Berichten zufolge unter Einsatz schwerster Bunkerbrecher und mutmaßlich gerichtet gegen die Führung des Landes. Der Iran reagierte mit Raketenbeschuss auf Israel und Regionen im Nahen Osten.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -123,16 +123,19 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
+  "c2e4a3de",
+  "0584f049",
+  "c41eb783",
   "7c2f0d99",
   "f247b8fe",
+  "8211df9d",
   "7422e6c9",
   "85594ffb",
-  "0584f049",
-  "c2e4a3de",
   "c39129f1",
   "25f1b77d",
   "802fda94",
@@ -140,7 +143,6 @@
   "e4f9e28f",
   "d8705d37",
   "7a713a9c",
-  "8211df9d",
   "2f26173c",
   "5ff1128b",
   "bfda42e6",
@@ -170,15 +172,7 @@
   "e83dbf62",
   "d7f36407",
   "258c9fce",
-  "3752d495",
-  "b66063ef",
-  "d7a9e2ab",
-  "0d9faad1",
-  "7e5931b2",
-  "064f15ea",
-  "12d2b727",
-  "f2224ab3",
-  "da899d9f"
+  "3752d495"
  ],
- "stand": "2027-01-02T05:20:41+00:00"
+ "stand": "2027-01-02T06:04:51+00:00"
 }
