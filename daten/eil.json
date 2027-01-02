@@ -37,8 +37,8 @@
      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
     }
    ],
-   "titel": "Massiver Schlagabtausch zwischen den USA, Israel und dem Iran",
-   "was": "Die USA und Israel haben erneute großflächige Luft- und Drohnenangriffe auf den Iran durchgeführt, bei denen unter anderem Führungsbunker und militärische Anlagen getroffen wurden. Der Iran schoss daraufhin zahlreiche Raketen auf Israel ab und verhängte einen fast vollständigen Internet-Blackout.",
+   "titel": "USA und Israel fliegen Angriffe auf Iran – Gegenreaktion Teherans",
+   "was": "Die USA und Israel haben erneut umfassende Luft- und Raketenangriffe auf militärische Einrichtungen, Nuklearanlagen und Führungskader im Iran durchgeführt. Der Iran hat daraufhin Raketen auf Israel sowie weitere Ziele in der Region abgefeuert.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -97,10 +97,14 @@
     {
      "name": "France 24",
      "link": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas"
     }
    ],
-   "titel": "Zahl der Todesopfer nach schweren Lawinen in Kaschmir steigt auf über 70",
-   "was": "Bei verheerenden Lawinenabgängen im von Indien kontrollierten Teil Kaschmirs sind mindestens 72 Menschen ums Leben gekommen. Starke Schneefälle und extreme Kälte erschweren die Rettungsarbeiten in den verschütteten Dörfern.",
+   "titel": "Zahlreiche Tote nach schweren Lawinen im indischen Himalaya",
+   "was": "Nach schweren Lawinen im indischen Teil des Himalaya sind in einem abgelegenen Dorf im Gurez-Tal etliche Menschen getötet worden oder werden vermisst.",
    "stufe": 4,
    "bitcoin": "gering"
   }
@@ -120,25 +124,38 @@
  ],
  "fehler": "",
  "gesehen": [
-  "710fbaf8",
-  "dd134aaf",
-  "f247b8fe",
   "1e2574b8",
+  "b89baa1e",
+  "c39129f1",
+  "504fe88b",
+  "27515bbc",
+  "404bb060",
+  "710fbaf8",
+  "54bc9362",
+  "2f26173c",
+  "f247b8fe",
+  "5684cb20",
+  "28e9294c",
+  "b26c846d",
+  "83528320",
+  "7422e6c9",
   "b99d3362",
+  "dd134aaf",
+  "c1d1d09f",
+  "6bcfb33d",
+  "d5149438",
+  "5ff1128b",
+  "056aea15",
   "5bb84ed3",
-  "87951d6b",
   "30561caf",
   "07f25cd2",
   "cb8d1491",
   "e83dbf62",
-  "5ff1128b",
   "d7f36407",
   "258c9fce",
-  "54bc9362",
   "3752d495",
   "bfda42e6",
   "c2e4a3de",
-  "2f26173c",
   "b66063ef",
   "d7a9e2ab",
   "0d9faad1",
@@ -150,7 +167,6 @@
   "3f648994",
   "0e73b417",
   "ad676ea8",
-  "6bcfb33d",
   "8314911c",
   "debe8cc4",
   "b03f61a6",
@@ -167,9 +183,7 @@
   "56bedb17",
   "7e5e3792",
   "1a82df21",
-  "83ff28f5",
-  "a7e4a9dd",
-  "4b2b49f2"
+  "83ff28f5"
  ],
- "stand": "2027-01-02T00:57:34+00:00"
+ "stand": "2027-01-02T01:56:45+00:00"
 }
