@@ -29,8 +29,38 @@
      "link": "https://www.dw.com/en/who-is-mojtaba-khamenei-and-what-role-did-he-play-in-iran/a-80336259?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "Trump verkündet Tod von Irans Oberstem Führer Modschtaba Chamenei",
-   "was": "US-Präsident Donald Trump und die israelische Führung haben erklärt, dass der oberste Führer Irans, Modschtaba Chamenei, zusammen mit hochrangigen Generälen bei Luftangriffen getötet wurde. Eine Bestätigung aus Teheran steht noch aus.",
+   "titel": "USA und Israel vermelden Tötung von Irans Oberstem Führer Chamenei",
+   "was": "US-Präsident Trump und Israels Premier Eisenkot haben den Tod von Ayatollah Modschtaba Chamenei bei Luftangriffen verkündet. Teheran hat die Tötung bislang nicht offiziell bestätigt.",
+   "stufe": 5,
+   "bitcoin": "hoch"
+  },
+  {
+   "id": "5ff1128b818a",
+   "zeit": "2027-01-02T14:50:00+00:00",
+   "quellen": [
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/politik/ausland/iran-explosion-teheran-maschhad-usa-israel-100.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html"
+    }
+   ],
+   "titel": "Massive Eskalation im Nahen Osten nach US-israelischen Angriffen und iranischen Gegenschlägen",
+   "was": "Nach schweren Luftschlägen der USA und Israels auf Ziele in Iran hat Teheran mit Vergeltungsangriffen auf Stützpunkte und US-Einrichtungen in mehreren Golfstaaten und im Irak reagiert. Mehr als 270 Menschen wurden in der Region getötet.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -43,8 +73,8 @@
      "link": "https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html"
     }
    ],
-   "titel": "Milliardenverluste nach Kollaps türkischer Investmentfonds",
-   "was": "Ein mutmaßlicher Marktmanipulationsskandal hat zum Zusammenbruch türkischer Investmentfonds mit einem Verlust von 18 Milliarden Dollar geführt.",
+   "titel": "Milliardenschwerer Kollaps türkischer Investmentfonds",
+   "was": "Durch den Zusammenbruch türkischer Investmentfonds infolge eines mutmaßlichen massiven Marktmanipulationsskandals haben Anleger rund 18 Milliarden US-Dollar verloren.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -116,7 +146,7 @@
     }
    ],
    "titel": "Iran greift Militärbasis auf Zypern an",
-   "was": "Irans Revolutionsgarden haben eine Militärbasis auf der EU-Insel Zypern mit Raketen beschossen. Die Geschosse wurden abgefangen, europäische Partnerstaaten sagten Beistand zu.",
+   "was": "Irans Revolutionsgarden haben Raketen auf eine Militärbasis im EU-Mitgliedstaat Zypern abgefeuert, die abgefangen wurden. Mehrere europäische Staaten sagten Unterstützung zu.",
    "stufe": 5,
    "bitcoin": "mittel"
   }
@@ -135,19 +165,25 @@
  ],
  "fehler": "",
  "gesehen": [
-  "2ddba383",
-  "7c2f0d99",
   "81f3f488",
+  "7c2f0d99",
+  "b50e271c",
+  "f247b8fe",
+  "6bcfb33d",
+  "7fd5f9ef",
+  "cb5c1897",
+  "f7dba764",
+  "60b7bf6a",
+  "2ddba383",
   "52c88f45",
+  "3254dc66",
   "17a0282e",
   "98c41783",
-  "f247b8fe",
   "7dcae15a",
   "23f08976",
   "97e80fab",
   "b1925667",
   "e228b012",
-  "6bcfb33d",
   "957c1dfc",
   "ccf41a69",
   "1aca1ff0",
@@ -155,9 +191,7 @@
   "c16c5d32",
   "db7d8c22",
   "cc8aa03c",
-  "b50e271c",
   "de41f45e",
-  "cb5c1897",
   "f53bc753",
   "8314911c",
   "ea668d63",
@@ -170,7 +204,6 @@
   "44883976",
   "36c9bda0",
   "573e048c",
-  "c9c2198a",
   "e47d427e",
   "199abec4",
   "28558200",
@@ -197,10 +230,7 @@
   "9da7163d",
   "cadcf550",
   "5ff1128b",
-  "d38117f5",
-  "25f1b77d",
-  "7b82fd11",
-  "01d8ffc5"
+  "25f1b77d"
  ],
- "stand": "2027-01-02T19:25:41+00:00"
+ "stand": "2027-01-02T20:06:20+00:00"
 }
