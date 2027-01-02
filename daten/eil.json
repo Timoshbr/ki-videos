@@ -27,10 +27,14 @@
     {
      "name": "Deutsche Welle",
      "link": "https://www.dw.com/en/who-is-mojtaba-khamenei-and-what-role-did-he-play-in-iran/a-80336259?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds"
     }
    ],
    "titel": "USA und Israel vermelden Tötung von Irans Oberstem Führer Chamenei",
-   "was": "US-Präsident Trump und Israels Premier Eisenkot haben den Tod von Ayatollah Modschtaba Chamenei bei Luftangriffen verkündet. Teheran hat die Tötung bislang nicht offiziell bestätigt.",
+   "was": "US-Präsident Donald Trump und die israelische Führung erklärten, dass Irans Oberster Führer Modschtaba Chamenei sowie weitere hochrangige Generäle bei Luftangriffen getötet wurden. Eine offizielle Bestätigung aus Teheran steht noch aus.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -57,10 +61,22 @@
     {
      "name": "Tagesschau",
      "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/trump-says-war-only-ends-when-us-has-destroyed-iran-s-war-machine"
+    },
+    {
+     "name": "CNBC",
+     "link": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html"
+    },
+    {
+     "name": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "titel": "Massive Eskalation im Nahen Osten nach US-israelischen Angriffen und iranischen Gegenschlägen",
-   "was": "Nach schweren Luftschlägen der USA und Israels auf Ziele in Iran hat Teheran mit Vergeltungsangriffen auf Stützpunkte und US-Einrichtungen in mehreren Golfstaaten und im Irak reagiert. Mehr als 270 Menschen wurden in der Region getötet.",
+   "titel": "Wiederaufnahme und schwere Eskalation der Angriffe im Nahen Osten",
+   "was": "Die USA und Israel haben eine massive neue Welle von Luftangriffen auf Ziele im gesamten Iran gestartet. Teheran reagierte mit Vergeltungsschlägen auf US-Stützpunkte und Ziele in mehreren Staaten der Region, wobei hunderte Menschen getötet wurden.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -74,7 +90,7 @@
     }
    ],
    "titel": "Milliardenschwerer Kollaps türkischer Investmentfonds",
-   "was": "Durch den Zusammenbruch türkischer Investmentfonds infolge eines mutmaßlichen massiven Marktmanipulationsskandals haben Anleger rund 18 Milliarden US-Dollar verloren.",
+   "was": "Ein mutmaßliches System von Aktienmanipulationen führte zum Zusammenbruch türkischer Investmentfonds, bei dem Anleger rund 18 Milliarden US-Dollar verloren.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -146,7 +162,7 @@
     }
    ],
    "titel": "Iran greift Militärbasis auf Zypern an",
-   "was": "Irans Revolutionsgarden haben Raketen auf eine Militärbasis im EU-Mitgliedstaat Zypern abgefeuert, die abgefangen wurden. Mehrere europäische Staaten sagten Unterstützung zu.",
+   "was": "Irans Revolutionsgarden haben Raketen auf eine Militärbasis im EU-Staat Zypern abgefeuert. Nach Regierungsangaben konnten die Flugkörper abgefangen werden.",
    "stufe": 5,
    "bitcoin": "mittel"
   }
@@ -167,8 +183,17 @@
  "gesehen": [
   "81f3f488",
   "7c2f0d99",
-  "b50e271c",
+  "ec3bbe31",
   "f247b8fe",
+  "1f2e2b09",
+  "957c1dfc",
+  "b00e54fa",
+  "66bdad4e",
+  "1c546c2b",
+  "1c5431ae",
+  "c8cd2e11",
+  "b50e271c",
+  "83e0f7d7",
   "6bcfb33d",
   "7fd5f9ef",
   "cb5c1897",
@@ -184,7 +209,6 @@
   "97e80fab",
   "b1925667",
   "e228b012",
-  "957c1dfc",
   "ccf41a69",
   "1aca1ff0",
   "85ebf644",
@@ -198,6 +222,7 @@
   "e781401d",
   "d4ec2d38",
   "427d9c80",
+  "25f1b77d",
   "540d7bb1",
   "1d2888b3",
   "08488b5e",
@@ -225,12 +250,7 @@
   "e18f25a6",
   "1dff73d2",
   "d06fa73d",
-  "11ecd766",
-  "b5d96aca",
-  "9da7163d",
-  "cadcf550",
-  "5ff1128b",
-  "25f1b77d"
+  "11ecd766"
  ],
- "stand": "2027-01-02T20:06:20+00:00"
+ "stand": "2027-01-02T20:55:07+00:00"
 }
