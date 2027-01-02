@@ -42,7 +42,7 @@
     }
    ],
    "titel": "Massive Eskalation: USA und Israel fliegen schwere Angriffe auf Iran – Teheran feuert Raketen",
-   "was": "Die USA und Israel haben großangelegte Luft- und Raketenangriffe auf Ziele in ganz Iran gestartet, die Berichten zufolge auch den obersten Führer Modschtaba Chamenei ins Visier nahmen. Iran reagierte mit umfassendem Raketenbeschuss auf Israel sowie Berichten über Angriffe in der Region.",
+   "was": "Die USA und Israel haben umfassende Luft- und Raketenangriffe auf iranische Atomanlagen, Militärbasen und Führungsbunker gestartet, bei denen mutmaßlich auch der Oberste Führer Ziel war. Iran reagierte mit Raketenbeschuss auf Israel sowie Ziele in der Golfregion.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -107,8 +107,8 @@
      "link": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas"
     }
    ],
-   "titel": "Zahlreiche Tote nach schweren Lawinen im indischen Himalaya",
-   "was": "Nach schweren Lawinen im indischen Teil des Himalaya sind in einem abgelegenen Dorf im Gurez-Tal etliche Menschen getötet worden oder werden vermisst.",
+   "titel": "Dutzende Tote nach schweren Lawinen im indischen Himalaya",
+   "was": "Im Gurez-Tal im indischen Teil des Himalayas hat eine Serie von Lawinen ein abgelegenes Dorf verschüttet. Dutzende Menschen starben oder gelten als vermisst.",
    "stufe": 4,
    "bitcoin": "gering"
   }
@@ -123,21 +123,22 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "b99d3362",
+  "2f26173c",
   "f247b8fe",
   "5ff1128b",
+  "bfda42e6",
+  "ddc9c12f",
   "7ebcc502",
-  "b99d3362",
   "5bb84ed3",
   "6bcfb33d",
   "5684cb20",
   "4f0cbd8d",
   "c2e4a3de",
-  "bfda42e6",
   "1e2574b8",
   "b89baa1e",
   "c39129f1",
@@ -146,7 +147,6 @@
   "404bb060",
   "710fbaf8",
   "54bc9362",
-  "2f26173c",
   "28e9294c",
   "b26c846d",
   "83528320",
@@ -180,12 +180,7 @@
   "95fee147",
   "812e4b17",
   "f33bc302",
-  "30998ff8",
-  "d8783dea",
-  "dfd11751",
-  "26ac3264",
-  "f8233e43",
-  "88b3a8ee"
+  "30998ff8"
  ],
- "stand": "2027-01-02T02:49:24+00:00"
+ "stand": "2027-01-02T03:33:02+00:00"
 }
