@@ -13,8 +13,8 @@
      "link": "https://www.zdfheute.de/politik/ausland/waffenruhe-ende-luftalarm-krieg-russland-100.html"
     }
    ],
-   "titel": "Waffenruhe zwischen Russland und der Ukraine beendet",
-   "was": "Nach dem offiziellen Ablauf der Neujahrs-Waffenruhe sind in der Ukraine wieder Raketenalarm und Luftangriffe gemeldet worden.",
+   "titel": "Waffenruhe zwischen Russland und der Ukraine offiziell beendet",
+   "was": "Nach dem Auslaufen der Neujahrs-Feuerpause heulen in der Ukraine wieder landesweit die Sirenen. Kiew meldet unmittelbare Drohnen- und Raketenangriffe nach offiziellem Ende der Waffenruhe.",
    "stufe": 4,
    "bitcoin": "mittel"
   },
@@ -59,8 +59,8 @@
      "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
     }
    ],
-   "titel": "Massive US-israelische Angriffe auf den Iran und regionale Gegenangriffe",
-   "was": "Die USA und Israel haben eine massive neue Angriffswelle gegen den Iran gestartet, bei der unter anderem die Atomanlage Fordo bombardiert und der oberste Führer ins Visier genommen wurde. Der Iran reagierte mit landesweiten Gegenangriffen, Raketenfeuer in der Region und einem Drohnenangriff auf die US-Botschaft in Riad.",
+   "titel": "Massive Eskalation: US-israelische Angriffe auf Iran und Gegenangriffe in der Region",
+   "was": "Die USA und Israel setzen ihre schweren Angriffe auf Ziele und Führungskräfte in Iran fort, unter anderem mit dem Abwurf der stärksten konventionellen US-Bombe. Iran reagiert mit massiven Gegenangriffen im gesamten Nahen Osten; in Saudi-Arabien wurde die US-Botschaft in Riad von Drohnen getroffen.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -118,7 +118,12 @@
  "gesehen": [
   "7c2f0d99",
   "450fd2e2",
+  "9b600d45",
+  "847f2a77",
+  "5d1769c5",
   "f247b8fe",
+  "8eecc4f2",
+  "c4143cef",
   "6bcfb33d",
   "e9cbfe1e",
   "4fd48955",
@@ -141,6 +146,7 @@
   "8211df9d",
   "f0ce3064",
   "8314911c",
+  "c9c2198a",
   "9d337095",
   "c33b9f84",
   "c33e5952",
@@ -155,10 +161,7 @@
   "e4f9e28f",
   "d8705d37",
   "7a713a9c",
-  "f3dafb2e",
-  "2f26173c",
-  "bfda42e6",
-  "ddc9c12f"
+  "f3dafb2e"
  ],
- "stand": "2027-01-02T08:46:23+00:00"
+ "stand": "2027-01-02T09:23:56+00:00"
 }
