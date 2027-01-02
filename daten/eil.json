@@ -71,10 +71,14 @@
     {
      "name": "France 24",
      "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
+    },
+    {
+     "name": "Deutsche Welle",
+     "link": "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-world-4025-rdf"
     }
    ],
    "titel": "Massive US-israelische Luftangriffe auf den Iran und regionale Gegenschläge",
-   "was": "Die USA und Israel haben großflächige Angriffe auf Ziele im Iran durchgeführt, darunter nukleare Anlagen und Führungsfiguren, und setzten dabei auch die MOAB-Großbombe ein. Teheran reagierte mit Raketenangriffen auf Stützpunkte und Ziele in mehreren Staaten der Golfregion.",
+   "was": "Die USA und Israel haben schwere Luftangriffe auf Ziele im gesamten Iran geflogen, darunter auch unter Einsatz der konventionellen Großbombe GBU-43. Teheran reagierte mit Raketenangriffen auf US-Ziele und Stützpunkte in mehreren Golfstaaten.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -99,20 +103,6 @@
    "was": "Nach US-Angriffen auf militärische Drohnenanlagen in Kuba hat die kubanische Führung zu Geschlossenheit aufgerufen. US-Präsident Trump fordert das Verlassen der Insel durch die Castro-Familie und schließt eine militärische Invasion nicht aus.",
    "stufe": 4,
    "bitcoin": "mittel"
-  },
-  {
-   "id": "685b4655ed9e",
-   "zeit": "2027-01-01T14:33:31+00:00",
-   "quellen": [
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models"
-    }
-   ],
-   "titel": "Diebstahl von Google-KI-Modellen durch Hacker",
-   "was": "Google hat bekannt gegeben, dass Kopien des Quellcodes von zwei seiner fortschrittlichsten Gemini-KI-Modellen von Hackern gestohlen wurden.",
-   "stufe": 4,
-   "bitcoin": "mittel"
   }
  ],
  "quellen": [
@@ -130,17 +120,21 @@
  ],
  "fehler": "",
  "gesehen": [
+  "ecd63b4b",
   "81f3f488",
   "7c2f0d99",
+  "f247b8fe",
+  "2ddba383",
+  "1aca1ff0",
+  "86d597e8",
+  "7b82fd11",
+  "aaf6cd1c",
   "01d8ffc5",
   "6bcfb33d",
   "710fbaf8",
-  "f247b8fe",
-  "2ddba383",
   "98c41783",
   "7dcae15a",
   "7ad5dedd",
-  "1aca1ff0",
   "635c3a2f",
   "cc16a3f6",
   "e8114760",
@@ -179,7 +173,7 @@
   "cb5c1897",
   "d318ff88",
   "20ac2577",
-  "7559ba32",
+  "f7dba764",
   "dae4ed87",
   "bc3e4108",
   "6bb41275",
@@ -188,12 +182,7 @@
   "847f2a77",
   "5d1769c5",
   "8eecc4f2",
-  "c4143cef",
-  "e9cbfe1e",
-  "4fd48955",
-  "c2e4a3de",
-  "35938366",
-  "eabfe628"
+  "c4143cef"
  ],
- "stand": "2027-01-02T13:59:44+00:00"
+ "stand": "2027-01-02T14:38:17+00:00"
 }
