@@ -9,8 +9,8 @@
      "link": "https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html"
     }
    ],
-   "titel": "Milliardenkollaps türkischer Investmentfonds erschüttert Finanzmarkt",
-   "was": "Der Zusammenbruch türkischer Investmentfonds infolge massiver Marktmanipulationen hat zu Verlusten von rund 18 Milliarden Dollar geführt. Unter den Verdächtigen befinden sich Finanzaufseher und Mitglieder der Regierungspartei.",
+   "titel": "Milliardenverluste nach Kollaps türkischer Investmentfonds",
+   "was": "Ein mutmaßlicher Marktmanipulationsskandal hat zum Zusammenbruch türkischer Investmentfonds mit einem Verlust von 18 Milliarden Dollar geführt.",
    "stufe": 3,
    "bitcoin": "gering"
   },
@@ -27,10 +27,10 @@
      "link": "https://www.zdfheute.de/politik/ausland/waffenruhe-ende-luftalarm-krieg-russland-100.html"
     }
    ],
-   "titel": "Kämpfe in der Ukraine nach Ende der Waffenruhe wieder aufgenommen",
-   "was": "Nach dem offiziellen Ablauf der brüchigen Neujahrs-Feuerpause haben Russland und die Ukraine ihre gegenseitigen Angriffe wieder voll aufgenommen. Unter anderem gab es Drohnenangriffe auf Kiew und Einschläge in Sumy.",
+   "titel": "Kämpfe in der Ukraine nach Ablauf der Waffenruhe wieder voll entflammt",
+   "was": "Nach dem offiziellen Ende der Neujahrs-Feuerpause haben Russland und die Ukraine die Angriffe wieder voll aufgenommen, unter anderem mit Drohnenangriffen auf Kiew und Sumy.",
    "stufe": 4,
-   "bitcoin": "gering"
+   "bitcoin": "mittel"
   },
   {
    "id": "dd134aaf5d81",
@@ -73,8 +73,8 @@
      "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
     }
    ],
-   "titel": "Massive Eskalation im Nahen Osten nach US-israelischen Angriffen auf Iran",
-   "was": "Die USA und Israel haben großflächige Luftangriffe auf iranische Führungs- und Atomanlagen gestartet, bei denen mindestens 97 Menschen getötet und erstmals die MOAB-Großbombe eingesetzt wurden. Teheran reagiert mit Raketen- und Drohnenangriffen auf Stützpunkte und Ziele in mehreren Golfstaaten.",
+   "titel": "Massive US-israelische Luftangriffe auf den Iran und regionale Gegenschläge",
+   "was": "Die USA und Israel haben großflächige Angriffe auf Ziele im Iran durchgeführt, darunter nukleare Anlagen und Führungsfiguren, und setzten dabei auch die MOAB-Großbombe ein. Teheran reagierte mit Raketenangriffen auf Stützpunkte und Ziele in mehreren Staaten der Golfregion.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -130,21 +130,29 @@
  ],
  "fehler": "",
  "gesehen": [
-  "7c2f0d99",
-  "710fbaf8",
-  "01d8ffc5",
   "81f3f488",
+  "7c2f0d99",
+  "01d8ffc5",
+  "6bcfb33d",
+  "710fbaf8",
+  "f247b8fe",
+  "2ddba383",
+  "98c41783",
+  "7dcae15a",
+  "7ad5dedd",
+  "1aca1ff0",
+  "635c3a2f",
+  "cc16a3f6",
+  "e8114760",
   "758cab94",
   "de41f45e",
-  "f247b8fe",
   "2bc70d71",
   "cc8aa03c",
   "9da7163d",
-  "6bcfb33d",
+  "62194d4e",
   "8be94e3c",
   "94dff533",
   "0c570504",
-  "2ddba383",
   "5ff1128b",
   "6f78c9d2",
   "0584f049",
@@ -154,13 +162,11 @@
   "1dff73d2",
   "b08c3229",
   "c4984857",
-  "1aca1ff0",
   "25f1b77d",
   "dcf0258d",
   "f0ce3064",
   "5f489fd8",
   "74c69e45",
-  "7dcae15a",
   "66cb3f01",
   "0eddcf34",
   "5e84b80d",
@@ -187,11 +193,7 @@
   "4fd48955",
   "c2e4a3de",
   "35938366",
-  "eabfe628",
-  "ce016713",
-  "5869c52c",
-  "f96cba1b",
-  "0f1d68b9"
+  "eabfe628"
  ],
- "stand": "2027-01-02T13:17:09+00:00"
+ "stand": "2027-01-02T13:59:44+00:00"
 }
