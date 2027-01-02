@@ -13,8 +13,8 @@
      "link": "https://www.zdfheute.de/politik/ausland/waffenruhe-ende-luftalarm-krieg-russland-100.html"
     }
    ],
-   "titel": "Ende der Waffenruhe in der Ukraine und neue Luftangriffe",
-   "was": "Nach dem offiziellen Auslaufen der Neujahrs-Feuerpause zwischen Russland und der Ukraine wurden wieder landesweit Luft- und Raketenalarme ausgelöst sowie neue Angriffe gemeldet.",
+   "titel": "Waffenruhe in der Ukraine offiziell beendet – erneut Luftangriffe",
+   "was": "Nach dem Auslaufen der brüchigen Neujahrs-Waffenruhe ist in der Ukraine wieder landesweiter Raketenalarm ausgelöst worden. Kiew meldet neue russische Drohnen- und Raketenangriffe.",
    "stufe": 4,
    "bitcoin": "mittel"
   },
@@ -59,8 +59,8 @@
      "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
     }
    ],
-   "titel": "Massive Eskalation: US-israelische Angriffe auf Iran und Vergeltungsschläge",
-   "was": "Die USA und Israel haben ihre Angriffswelle gegen Iran fortgesetzt und dabei unter anderem die schwerste nicht-nukleare Bombe (MOAB) eingesetzt. Teheran reagierte mit Raketen- und Drohnenangriffen in mehreren Golfstaaten, wobei unter anderem die US-Botschaft in Riad getroffen worden sein soll.",
+   "titel": "Massive US-israelische Angriffe auf den Iran und regionale Vergeltung",
+   "was": "Die USA und Israel haben umfassende Angriffe auf Ziele und Führungspersonen im Iran gestartet und dabei unter anderem die schwerste konventionelle Bombe MOAB eingesetzt. Der Iran reagiert mit massiven Gegenangriffen in der gesamten Golfregion, unter anderem wurde das Gelände der US-Botschaft in Riad getroffen.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -116,15 +116,24 @@
  ],
  "fehler": "",
  "gesehen": [
-  "710fbaf8",
-  "7c2f0d99",
-  "20ac2577",
-  "f247b8fe",
   "81f3f488",
+  "7c2f0d99",
+  "cc8aa03c",
+  "93808281",
+  "c456ba2f",
+  "e461e920",
+  "710fbaf8",
+  "dbe01772",
+  "de41f45e",
+  "f247b8fe",
+  "67719de2",
+  "cb5c1897",
+  "d318ff88",
+  "20ac2577",
   "7559ba32",
+  "dae4ed87",
   "6bcfb33d",
   "9da7163d",
-  "de41f45e",
   "bc3e4108",
   "6bb41275",
   "28a4dd49",
@@ -161,11 +170,7 @@
   "0584f049",
   "c41eb783",
   "7422e6c9",
-  "85594ffb",
-  "c39129f1",
-  "25f1b77d",
-  "802fda94",
-  "b00e54fa"
+  "85594ffb"
  ],
- "stand": "2027-01-02T10:11:50+00:00"
+ "stand": "2027-01-02T10:53:52+00:00"
 }
