@@ -1,6 +1,24 @@
 {
  "ereignisse": [
   {
+   "id": "f247b8fef856",
+   "zeit": "2027-01-02T17:35:47+00:00",
+   "quellen": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes"
+    }
+   ],
+   "titel": "US-Präsident Trump meldet Tod des iranischen Obersten Führers",
+   "was": "Präsident Donald Trump gab in sozialen Medien bekannt, dass der iranische Oberste Führer Mojtaba Khamenei sowie mehrere hochrangige Generäle bei den laufenden US-israelischen Angriffen getötet wurden.",
+   "stufe": 5,
+   "bitcoin": "hoch"
+  },
+  {
    "id": "7559ba32bfce",
    "zeit": "2027-01-02T10:00:50+00:00",
    "quellen": [
@@ -75,10 +93,14 @@
     {
      "name": "Deutsche Welle",
      "link": "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+     "name": "UN News",
+     "link": "https://news.un.org/feed/view/en/story/2027/01/1169100"
     }
    ],
-   "titel": "Iran führt Vergeltungsschläge nach US-israelischen Angriffen aus",
-   "was": "Nach den massiven US-israelischen Luftangriffen hat der Iran mit Raketen- und Drohnenangriffen auf US-Botschaften und Militärziele in der Region reagiert. Die USA setzten unter anderem die schwerste konventionelle Bombe GBU-43 ein, während die Zahl der Opfer im Iran weiter steigt.",
+   "titel": "Dramatische Eskalation des Krieges gegen Iran",
+   "was": "Nach massiven US-israelischen Luftangriffen auf Ziele in ganz Iran, darunter Atomanlagen, reagiert Teheran mit Vergeltungsschlägen gegen US-Botschaften und Militärbasen in der Region. Hunderte Tote werden aus Iran, dem Irak und den Golfstaaten gemeldet.",
    "stufe": 5,
    "bitcoin": "hoch"
   }
@@ -93,26 +115,36 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC"
+  "CNBC",
+  "UN News"
  ],
  "fehler": "",
  "gesehen": [
-  "de41f45e",
+  "81f3f488",
+  "2ddba383",
+  "b50e271c",
+  "d4ec2d38",
+  "f247b8fe",
+  "540d7bb1",
+  "cb5c1897",
   "7c2f0d99",
+  "1d2888b3",
+  "52c88f45",
+  "08488b5e",
+  "44883976",
+  "1aca1ff0",
+  "c16c5d32",
+  "de41f45e",
   "36c9bda0",
   "8314911c",
-  "c16c5d32",
+  "573e048c",
   "c9c2198a",
-  "f247b8fe",
   "78bce86c",
-  "aec2aef5",
   "e47d427e",
   "199abec4",
-  "e8114760",
   "28558200",
   "5b63a267",
   "936af912",
-  "2ddba383",
   "8bdb5016",
   "aefff296",
   "2a91c353",
@@ -121,7 +153,6 @@
   "ca7cb490",
   "6bcfb33d",
   "9814c0f6",
-  "cb5c1897",
   "28cee106",
   "e49edb3b",
   "044d79f6",
@@ -138,20 +169,17 @@
   "cc8aa03c",
   "5ff1128b",
   "d38117f5",
+  "25f1b77d",
   "19f63f9b",
   "505d2204",
   "1ca0eaa6",
   "cc394919",
-  "1aca1ff0",
   "86d597e8",
   "7b82fd11",
-  "aaf6cd1c",
   "01d8ffc5",
   "98c41783",
   "7dcae15a",
-  "7ad5dedd",
   "635c3a2f",
-  "52c88f45",
   "758cab94",
   "2bc70d71",
   "8be94e3c",
@@ -160,10 +188,7 @@
   "6f78c9d2",
   "0584f049",
   "6ea0f9b5",
-  "c4984857",
-  "25f1b77d",
-  "dcf0258d",
-  "f0ce3064"
+  "9fc3b427"
  ],
- "stand": "2027-01-02T17:18:16+00:00"
+ "stand": "2027-01-02T17:52:22+00:00"
 }
