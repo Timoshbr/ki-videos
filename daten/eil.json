@@ -1,6 +1,20 @@
 {
  "ereignisse": [
   {
+   "id": "7559ba32bfce",
+   "zeit": "2027-01-02T10:00:50+00:00",
+   "quellen": [
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html"
+    }
+   ],
+   "titel": "Kollaps türkischer Investmentfonds führt zu Milliardenverlusten",
+   "was": "Ein großangelegter Börsenmanipulationsskandal hat zum Zusammenbruch türkischer Investmentfonds geführt. Anleger verloren dabei geschätzte 18 Milliarden US-Dollar.",
+   "stufe": 3,
+   "bitcoin": "mittel"
+  },
+  {
    "id": "0584f0494738",
    "zeit": "2027-01-02T05:47:44+00:00",
    "quellen": [
@@ -13,10 +27,10 @@
      "link": "https://www.zdfheute.de/politik/ausland/waffenruhe-ende-luftalarm-krieg-russland-100.html"
     }
    ],
-   "titel": "Waffenruhe in der Ukraine offiziell beendet – erneut Luftangriffe",
-   "was": "Nach dem Auslaufen der brüchigen Neujahrs-Waffenruhe ist in der Ukraine wieder landesweiter Raketenalarm ausgelöst worden. Kiew meldet neue russische Drohnen- und Raketenangriffe.",
+   "titel": "Waffenruhe in der Ukraine offiziell beendet",
+   "was": "Nach Ablauf der vorübergehenden Neujahrs-Feuerpause haben Russland und die Ukraine die gegenseitigen Angriffe wieder aufgenommen.",
    "stufe": 4,
-   "bitcoin": "mittel"
+   "bitcoin": "gering"
   },
   {
    "id": "dd134aaf5d81",
@@ -59,8 +73,8 @@
      "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
     }
    ],
-   "titel": "Massive US-israelische Angriffe auf den Iran und regionale Vergeltung",
-   "was": "Die USA und Israel haben umfassende Angriffe auf Ziele und Führungspersonen im Iran gestartet und dabei unter anderem die schwerste konventionelle Bombe MOAB eingesetzt. Der Iran reagiert mit massiven Gegenangriffen in der gesamten Golfregion, unter anderem wurde das Gelände der US-Botschaft in Riad getroffen.",
+   "titel": "Massive US-israelische Angriffe auf den Iran und regionale Vergeltungsschläge",
+   "was": "Die USA und Israel haben erneut umfassende Luftangriffe auf den Iran durchgeführt und dabei unter anderem schwerste konventionelle Munition eingesetzt. Der Iran antwortete mit Raketen- und Drohnenangriffen auf Ziele in mehreren Nachbarländern sowie auf US-Stützpunkte und Einrichtungen.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -118,26 +132,34 @@
  "gesehen": [
   "81f3f488",
   "7c2f0d99",
+  "710fbaf8",
+  "1aca1ff0",
+  "de41f45e",
+  "74c69e45",
   "cc8aa03c",
+  "2ddba383",
+  "f247b8fe",
+  "7dcae15a",
+  "66cb3f01",
+  "0eddcf34",
+  "5e84b80d",
+  "1881940c",
+  "6bcfb33d",
+  "c311ba4f",
   "93808281",
   "c456ba2f",
   "e461e920",
-  "710fbaf8",
   "dbe01772",
-  "de41f45e",
-  "f247b8fe",
   "67719de2",
   "cb5c1897",
   "d318ff88",
   "20ac2577",
   "7559ba32",
   "dae4ed87",
-  "6bcfb33d",
   "9da7163d",
   "bc3e4108",
   "6bb41275",
   "28a4dd49",
-  "2ddba383",
   "9b600d45",
   "847f2a77",
   "5d1769c5",
@@ -167,10 +189,7 @@
   "9d337095",
   "c33b9f84",
   "c33e5952",
-  "0584f049",
-  "c41eb783",
-  "7422e6c9",
-  "85594ffb"
+  "0584f049"
  ],
- "stand": "2027-01-02T10:53:52+00:00"
+ "stand": "2027-01-02T11:36:27+00:00"
 }
