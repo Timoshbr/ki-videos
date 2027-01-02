@@ -11,10 +11,22 @@
     {
      "name": "New York Times",
      "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes"
+    },
+    {
+     "name": "ZDFheute",
+     "link": "https://www.zdfheute.de/politik/ausland/trump-modschtaba-chamenei-tod-100.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss"
+    },
+    {
+     "name": "Tagesschau",
+     "link": "https://www.tagesschau.de/ausland/amerika/trump-meldet-tod-chamenei-100.html"
     }
    ],
-   "titel": "US-Präsident Trump meldet Tod des iranischen Obersten Führers",
-   "was": "Präsident Donald Trump gab in sozialen Medien bekannt, dass der iranische Oberste Führer Mojtaba Khamenei sowie mehrere hochrangige Generäle bei den laufenden US-israelischen Angriffen getötet wurden.",
+   "titel": "Berichte über Tod von Irans Oberstem Führer Chamenei",
+   "was": "US-Präsident Donald Trump und Israels Premier haben den Tod von Irans Oberstem Führer Modschtaba Chamenei durch Luftangriffe verkündet. Eine offizielle Bestätigung aus Teheran steht noch aus.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -99,8 +111,8 @@
      "link": "https://news.un.org/feed/view/en/story/2027/01/1169100"
     }
    ],
-   "titel": "Dramatische Eskalation des Krieges gegen Iran",
-   "was": "Nach massiven US-israelischen Luftangriffen auf Ziele in ganz Iran, darunter Atomanlagen, reagiert Teheran mit Vergeltungsschlägen gegen US-Botschaften und Militärbasen in der Region. Hunderte Tote werden aus Iran, dem Irak und den Golfstaaten gemeldet.",
+   "titel": "Massive Eskalation und regionale Ausweitung des Iran-Kriegs",
+   "was": "Nach schweren Luftangriffen der USA und Israels mit über 200 Toten in Iran schlägt Teheran regional zurück und attackiert Ziele in mehreren Ländern sowie auf Zypern. Frankreich und Italien kündigten die Entsendung von Kriegsschiffen zur Verteidigung Zyperns an.",
    "stufe": 5,
    "bitcoin": "hoch"
   }
@@ -120,23 +132,33 @@
  ],
  "fehler": "",
  "gesehen": [
-  "81f3f488",
-  "2ddba383",
-  "b50e271c",
-  "d4ec2d38",
-  "f247b8fe",
-  "540d7bb1",
-  "cb5c1897",
   "7c2f0d99",
+  "f247b8fe",
+  "23f08976",
+  "81f3f488",
+  "c16c5d32",
+  "1aca1ff0",
+  "db7d8c22",
+  "cc8aa03c",
+  "b50e271c",
+  "de41f45e",
+  "cb5c1897",
+  "e228b012",
+  "f53bc753",
+  "6bcfb33d",
+  "8314911c",
+  "ea668d63",
+  "98c41783",
+  "e781401d",
+  "2ddba383",
+  "d4ec2d38",
+  "427d9c80",
+  "540d7bb1",
   "1d2888b3",
   "52c88f45",
   "08488b5e",
   "44883976",
-  "1aca1ff0",
-  "c16c5d32",
-  "de41f45e",
   "36c9bda0",
-  "8314911c",
   "573e048c",
   "c9c2198a",
   "78bce86c",
@@ -151,7 +173,6 @@
   "88914140",
   "37a26bb8",
   "ca7cb490",
-  "6bcfb33d",
   "9814c0f6",
   "28cee106",
   "e49edb3b",
@@ -166,29 +187,17 @@
   "11ecd766",
   "b5d96aca",
   "cadcf550",
-  "cc8aa03c",
   "5ff1128b",
   "d38117f5",
   "25f1b77d",
   "19f63f9b",
   "505d2204",
-  "1ca0eaa6",
-  "cc394919",
-  "86d597e8",
   "7b82fd11",
   "01d8ffc5",
-  "98c41783",
   "7dcae15a",
   "635c3a2f",
   "758cab94",
-  "2bc70d71",
-  "8be94e3c",
-  "94dff533",
-  "0c570504",
-  "6f78c9d2",
-  "0584f049",
-  "6ea0f9b5",
-  "9fc3b427"
+  "2bc70d71"
  ],
- "stand": "2027-01-02T17:52:22+00:00"
+ "stand": "2027-01-02T18:44:59+00:00"
 }
