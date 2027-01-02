@@ -41,8 +41,8 @@
      "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
     }
    ],
-   "titel": "Massive Angriffe der USA und Israels auf Iran – Führung im Visier",
-   "was": "Die USA und Israel haben erneut schwere Angriffe auf militärische und nukleare Ziele im Iran gestartet, bei denen Medienberichten zufolge auch die Führung um Ajatollah Modschtaba Chamenei ins Visier genommen wurde. Teheran reagierte mit umfangreichem Raketenbeschuss auf Israel und Ziele in der Golfregion.",
+   "titel": "Massive US-israelische Angriffe auf Iran und iranischer Gegenschlag",
+   "was": "Die USA und Israel haben eine neue Welle massiver Luftangriffe auf den Iran gestartet, bei denen unter anderem der Oberste Führer Modschtaba Chamenei ins Visier genommen wurde. Der Iran reagierte mit Raketenangriffen auf Israel sowie Ziele in der Golfregion.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -127,13 +127,20 @@
  ],
  "fehler": "",
  "gesehen": [
-  "b00e54fa",
+  "7c2f0d99",
   "f247b8fe",
+  "7422e6c9",
+  "85594ffb",
+  "0584f049",
+  "c2e4a3de",
+  "c39129f1",
+  "25f1b77d",
+  "802fda94",
+  "b00e54fa",
   "e4f9e28f",
   "d8705d37",
-  "b99d3362",
   "7a713a9c",
-  "2901fe1e",
+  "8211df9d",
   "2f26173c",
   "5ff1128b",
   "bfda42e6",
@@ -143,10 +150,8 @@
   "6bcfb33d",
   "5684cb20",
   "4f0cbd8d",
-  "c2e4a3de",
   "1e2574b8",
   "b89baa1e",
-  "c39129f1",
   "504fe88b",
   "27515bbc",
   "404bb060",
@@ -155,7 +160,6 @@
   "28e9294c",
   "b26c846d",
   "83528320",
-  "7422e6c9",
   "dd134aaf",
   "c1d1d09f",
   "d5149438",
@@ -174,12 +178,7 @@
   "064f15ea",
   "12d2b727",
   "f2224ab3",
-  "da899d9f",
-  "3f648994",
-  "0e73b417",
-  "ad676ea8",
-  "8314911c",
-  "debe8cc4"
+  "da899d9f"
  ],
- "stand": "2027-01-02T04:26:04+00:00"
+ "stand": "2027-01-02T05:20:41+00:00"
 }
