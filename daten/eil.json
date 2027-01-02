@@ -41,8 +41,8 @@
      "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
     }
    ],
-   "titel": "Massive neue Welle US-israelischer Luftangriffe auf den Iran",
-   "was": "Die USA und Israel haben schwere Luft- und Raketenangriffe auf Ziele im Iran gestartet, bei denen unter anderem die mächtigste konventionelle Bombe GBU-43 eingesetzt wurde. Die Angriffe galten mutmaßlich auch der Führungsebene um Religionsführer Mojtaba Khamenei; der Iran reagierte mit Raketenbeschuss auf Israel.",
+   "titel": "USA und Israel starten massive neue Angriffswelle gegen den Iran",
+   "was": "Die USA und Israel haben erneut großangelegte Luft- und Drohnenangriffe auf Ziele im Iran durchgeführt, bei denen unter anderem die stärkste nicht-nukleare Bombe der USA (MOAB) eingesetzt wurde. Die Angriffe richteten sich auch gegen die Führungsriege und Atomanlagen des Landes, woraufhin Teheran mit Gegenangriffen reagierte.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -81,36 +81,6 @@
    "was": "Google hat bekannt gegeben, dass Kopien des Quellcodes von zwei seiner fortschrittlichsten Gemini-KI-Modellen von Hackern gestohlen wurden.",
    "stufe": 4,
    "bitcoin": "mittel"
-  },
-  {
-   "id": "e044c17659b4",
-   "zeit": "2027-01-01T07:50:49+00:00",
-   "quellen": [
-    {
-     "name": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days"
-    },
-    {
-     "name": "NPR",
-     "link": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas"
-    }
-   ],
-   "titel": "Dutzende Tote nach schweren Lawinen im indischen Himalaya",
-   "was": "Im Gurez-Tal im indischen Teil des Himalayas hat eine Serie von Lawinen ein abgelegenes Dorf verschüttet. Dutzende Menschen starben oder gelten als vermisst.",
-   "stufe": 4,
-   "bitcoin": "gering"
   }
  ],
  "quellen": [
@@ -127,13 +97,19 @@
  ],
  "fehler": "",
  "gesehen": [
-  "f247b8fe",
-  "91b8f3ff",
+  "2ddba383",
   "7c2f0d99",
+  "710fbaf8",
+  "5ff1128b",
+  "f247b8fe",
+  "0f1d68b9",
+  "6bcfb33d",
+  "f1086f50",
+  "9937a1da",
+  "cbe005a5",
+  "91b8f3ff",
   "c2e4a3de",
   "9da7163d",
-  "6bcfb33d",
-  "2ddba383",
   "fa898e85",
   "8211df9d",
   "f0ce3064",
@@ -154,27 +130,13 @@
   "7a713a9c",
   "f3dafb2e",
   "2f26173c",
-  "5ff1128b",
   "bfda42e6",
   "ddc9c12f",
   "584dd51f",
   "7ebcc502",
   "5bb84ed3",
   "5684cb20",
-  "4f0cbd8d",
-  "1e2574b8",
-  "b89baa1e",
-  "504fe88b",
-  "27515bbc",
-  "404bb060",
-  "710fbaf8",
-  "54bc9362",
-  "28e9294c",
-  "b26c846d",
-  "83528320",
-  "dd134aaf",
-  "c1d1d09f",
-  "d5149438"
+  "4f0cbd8d"
  ],
- "stand": "2027-01-02T06:58:18+00:00"
+ "stand": "2027-01-02T07:54:59+00:00"
 }
