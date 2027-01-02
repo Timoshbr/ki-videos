@@ -35,10 +35,14 @@
     {
      "name": "CNBC",
      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
     }
    ],
-   "titel": "USA und Israel fliegen Angriffe auf Iran – Gegenreaktion Teherans",
-   "was": "Die USA und Israel haben erneut umfassende Luft- und Raketenangriffe auf militärische Einrichtungen, Nuklearanlagen und Führungskader im Iran durchgeführt. Der Iran hat daraufhin Raketen auf Israel sowie weitere Ziele in der Region abgefeuert.",
+   "titel": "Massive Eskalation: USA und Israel fliegen schwere Angriffe auf Iran – Teheran feuert Raketen",
+   "was": "Die USA und Israel haben großangelegte Luft- und Raketenangriffe auf Ziele in ganz Iran gestartet, die Berichten zufolge auch den obersten Führer Modschtaba Chamenei ins Visier nahmen. Iran reagierte mit umfassendem Raketenbeschuss auf Israel sowie Berichten über Angriffe in der Region.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -124,6 +128,16 @@
  ],
  "fehler": "",
  "gesehen": [
+  "f247b8fe",
+  "5ff1128b",
+  "7ebcc502",
+  "b99d3362",
+  "5bb84ed3",
+  "6bcfb33d",
+  "5684cb20",
+  "4f0cbd8d",
+  "c2e4a3de",
+  "bfda42e6",
   "1e2574b8",
   "b89baa1e",
   "c39129f1",
@@ -133,20 +147,14 @@
   "710fbaf8",
   "54bc9362",
   "2f26173c",
-  "f247b8fe",
-  "5684cb20",
   "28e9294c",
   "b26c846d",
   "83528320",
   "7422e6c9",
-  "b99d3362",
   "dd134aaf",
   "c1d1d09f",
-  "6bcfb33d",
   "d5149438",
-  "5ff1128b",
   "056aea15",
-  "5bb84ed3",
   "30561caf",
   "07f25cd2",
   "cb8d1491",
@@ -154,8 +162,6 @@
   "d7f36407",
   "258c9fce",
   "3752d495",
-  "bfda42e6",
-  "c2e4a3de",
   "b66063ef",
   "d7a9e2ab",
   "0d9faad1",
@@ -179,11 +185,7 @@
   "dfd11751",
   "26ac3264",
   "f8233e43",
-  "88b3a8ee",
-  "56bedb17",
-  "7e5e3792",
-  "1a82df21",
-  "83ff28f5"
+  "88b3a8ee"
  ],
- "stand": "2027-01-02T01:56:45+00:00"
+ "stand": "2027-01-02T02:49:24+00:00"
 }
