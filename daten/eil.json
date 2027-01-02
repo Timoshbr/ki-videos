@@ -23,10 +23,14 @@
     {
      "name": "Tagesschau",
      "link": "https://www.tagesschau.de/ausland/amerika/trump-meldet-tod-chamenei-100.html"
+    },
+    {
+     "name": "Deutsche Welle",
+     "link": "https://www.dw.com/en/who-is-mojtaba-khamenei-and-what-role-did-he-play-in-iran/a-80336259?maca=en-rss-en-world-4025-rdf"
     }
    ],
-   "titel": "Berichte über Tod von Irans Oberstem Führer Chamenei",
-   "was": "US-Präsident Donald Trump und Israels Premier haben den Tod von Irans Oberstem Führer Modschtaba Chamenei durch Luftangriffe verkündet. Eine offizielle Bestätigung aus Teheran steht noch aus.",
+   "titel": "Trump verkündet Tod von Irans Oberstem Führer Modschtaba Chamenei",
+   "was": "US-Präsident Donald Trump und die israelische Führung haben erklärt, dass der oberste Führer Irans, Modschtaba Chamenei, zusammen mit hochrangigen Generälen bei Luftangriffen getötet wurde. Eine Bestätigung aus Teheran steht noch aus.",
    "stufe": 5,
    "bitcoin": "hoch"
   },
@@ -111,10 +115,10 @@
      "link": "https://news.un.org/feed/view/en/story/2027/01/1169100"
     }
    ],
-   "titel": "Massive Eskalation und regionale Ausweitung des Iran-Kriegs",
-   "was": "Nach schweren Luftangriffen der USA und Israels mit über 200 Toten in Iran schlägt Teheran regional zurück und attackiert Ziele in mehreren Ländern sowie auf Zypern. Frankreich und Italien kündigten die Entsendung von Kriegsschiffen zur Verteidigung Zyperns an.",
+   "titel": "Iran greift Militärbasis auf Zypern an",
+   "was": "Irans Revolutionsgarden haben eine Militärbasis auf der EU-Insel Zypern mit Raketen beschossen. Die Geschosse wurden abgefangen, europäische Partnerstaaten sagten Beistand zu.",
    "stufe": 5,
-   "bitcoin": "hoch"
+   "bitcoin": "mittel"
   }
  ],
  "quellen": [
@@ -127,41 +131,46 @@
   "NPR",
   "France 24",
   "Al Jazeera",
-  "CNBC",
-  "UN News"
+  "CNBC"
  ],
  "fehler": "",
  "gesehen": [
+  "2ddba383",
   "7c2f0d99",
-  "f247b8fe",
-  "23f08976",
   "81f3f488",
-  "c16c5d32",
+  "52c88f45",
+  "17a0282e",
+  "98c41783",
+  "f247b8fe",
+  "7dcae15a",
+  "23f08976",
+  "97e80fab",
+  "b1925667",
+  "e228b012",
+  "6bcfb33d",
+  "957c1dfc",
+  "ccf41a69",
   "1aca1ff0",
+  "85ebf644",
+  "c16c5d32",
   "db7d8c22",
   "cc8aa03c",
   "b50e271c",
   "de41f45e",
   "cb5c1897",
-  "e228b012",
   "f53bc753",
-  "6bcfb33d",
   "8314911c",
   "ea668d63",
-  "98c41783",
   "e781401d",
-  "2ddba383",
   "d4ec2d38",
   "427d9c80",
   "540d7bb1",
   "1d2888b3",
-  "52c88f45",
   "08488b5e",
   "44883976",
   "36c9bda0",
   "573e048c",
   "c9c2198a",
-  "78bce86c",
   "e47d427e",
   "199abec4",
   "28558200",
@@ -177,7 +186,6 @@
   "28cee106",
   "e49edb3b",
   "044d79f6",
-  "957c1dfc",
   "38823a54",
   "ecd63b4b",
   "880a3b37",
@@ -186,18 +194,13 @@
   "d06fa73d",
   "11ecd766",
   "b5d96aca",
+  "9da7163d",
   "cadcf550",
   "5ff1128b",
   "d38117f5",
   "25f1b77d",
-  "19f63f9b",
-  "505d2204",
   "7b82fd11",
-  "01d8ffc5",
-  "7dcae15a",
-  "635c3a2f",
-  "758cab94",
-  "2bc70d71"
+  "01d8ffc5"
  ],
- "stand": "2027-01-02T18:44:59+00:00"
+ "stand": "2027-01-02T19:25:41+00:00"
 }
